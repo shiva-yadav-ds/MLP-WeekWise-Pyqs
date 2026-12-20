@@ -1,0 +1,1657 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q2; One correct option}
+\noindent Analyze the following code block:
+
+\blockimg{445.0pt}{n_2026May_an_002-006.png}
+\noindent Which products are included in filtered\_df?
+
+\begin{options}
+  \item{} Laptop, Mouse, Monitor
+  \item{} Mouse, Keyboard
+  \item{} Laptop, Mouse
+  \item{} Laptop, Mouse, Cable
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{2}{Q9; Numerical answer}
+\noindent What is the output of the given code?
+
+\blockimg{445.0pt}{n_2026May_an_006-061.png}
+
+\srcans{70000}
+\end{qblock}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\begin{qblock}
+\qhead{3}{Q2; One correct option}
+\noindent Consider the following pandas DataFrame representing employee training records:
+
+\blockimg{445.0pt}{n_2026May_fn_002-006.png}
+\noindent We want to retrieve all records of employees who belong to departments where the average training score is strictly greater than 75. Which of the following code snippets correctly achieves this?
+
+\begin{options}
+  \item{} df[df['Score'] > 75]
+  \item{} df.groupby('Department').filter(lambda x: x['Score'].mean() > 75)
+  \item{} df[df.groupby('Department')['Score'].transform('mean') >= 75]
+  \item{} df.groupby('Department').apply(lambda x: x[x['Score'] > 75])
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{4}{Q8; Numerical answer}
+\noindent Suppose the orginal dataset has 10 rows (1 to 10) Which row/rows of the dataset will be printed if the following code is executed?
+
+\centredimg{363.0pt}{n_2026May_fn_006-043.png}
+\noindent Enter the line number (1,2...,10) of the printed row.
+
+\noindent If multiple lines are printed enter the sum of the row numbers (i.e. if line 1 and 2 are printed enter 3)
+
+\srcans{7}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q31; One correct option}
+\noindent A forecasting model achieves an R2 score of 0.98 on the test set. However, it was trained using a feature that contains the sales value of the next day. Which of the following is the most appropriate conclusion?
+
+\begin{options}
+  \item{} The model has low bias.
+  \item{} The model has successfully captured seasonality.
+  \item{} The evaluation is unreliable due to data leakage.
+  \item{} The model has underfit the data.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\begin{qblock}
+\qhead{6}{Q5; One correct option}
+\noindent Consider the following code snippet:
+
+\blockimg{445.0pt}{n_2026Jan_an_004-024.png}
+\noindent Which employees are included in filtered\_df?
+
+\begin{options}
+  \item{} Sara, Mike, Anna, Tom
+  \item{} Sara, Mike, Anna
+  \item{} Mike, Anna, Tom
+  \item{} Sara, Anna, Tom
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{7}{Q18; One or more correct options}
+\noindent Consider the following code snippet:
+
+\blockimg{445.0pt}{n_2026Jan_an_013-095.png}
+\noindent Identify the correct code snippet/s to retrive only employees from departments where the average salary > 65000.
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2026Jan_an_013-098.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2026Jan_an_014-100.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{404.2pt}{n_2026Jan_an_014-102.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2026Jan_an_014-105.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{8}{Q13; One correct option}
+\centredimg{344.2pt}{n_2026Jan_fn_011-080.png}
+
+\begin{options}
+  \item{} Column B in df is updated correctly
+  \item{} Column B in df remains unchanged
+  \item{} Pandas raises an error and stops execution
+  \item{} None of these
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{9}{Q16; One correct option}
+\blockimg{445.0pt}{n_2026Jan_fn_012-100.png}
+
+\begin{options}
+  \item{} 1000
+  \item{} 4000
+  \item{} 400
+  \item{} 3000
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (AN)}
+\begin{qblock}
+\qhead{10}{Q13; One correct option}
+\noindent Identify the datatypes of the two datasets given below: (Assume all library imports are correctly done)
+
+\centredimg{226.5pt}{n_2025Sep_an_008-048.png}
+
+\begin{options}
+  \item{} bunch , bunch
+  \item{} bunch , dataframe
+  \item{} dataframe , bunch
+  \item{} series, dataframe
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{11}{Q21; One correct option}
+\noindent Consider the following cases for splitting train and test data for some real world dataset.
+
+\blockimg{445.0pt}{n_2025Sep_an_015-089.png}
+\noindent Which of the following hold true?
+
+\begin{options}
+  \item{} The selected samples(rows) in X\_train will always be same for all the cases.
+  \item{} The selected samples(rows) in X\_train will always be different for all the cases.
+  \item{} The selected samples(rows) in X\_train will always be different for case 1 and case 2.
+  \item{} The selected samples(rows) in X\_train will always be different for case 1 and case 3.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{12}{Q24; One correct option}
+\noindent What does the following pandas code do ?
+
+\centredimg{300.0pt}{n_2025Sep_an_017-102.png}
+
+\begin{options}
+  \item{} All rows where Age < 18, sorted by Marks, index unchanged.
+  \item{} Only rows where Marks > 60, sorted by Age, and index reset.
+  \item{} All rows sorted first by Marks, then by Age.
+  \item{} Drops the Age column and sorts remaining data.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{13}{Q5; One correct option}
+\noindent Consider the following cases for splitting train and test data for some real world dataset.
+
+\blockimg{445.0pt}{n_2025Sep_fn_004-028.png}
+\noindent Which of the following hold true?
+
+\begin{options}
+  \item{} The selected samples(rows) in will always be same for all the cases. X\_train
+  \item{} The selected samples(rows) in will always be different for all the cases. X\_train
+  \item{} The selected samples(rows) in will always be same for case 1 and case 3. X\_train
+  \item{} The selected samples(rows) in will always be same for case 2 and case 3. X\_train
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (AN)}
+\begin{qblock}
+\qhead{14}{Q19; One or more correct options}
+\blockimg{434.2pt}{n_2025May_an_011-132.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{240.0pt}{n_2025May_an_011-133.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{177.8pt}{n_2025May_an_011-136.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{177.0pt}{n_2025May_an_011-138.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{180.8pt}{n_2025May_an_011-141.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{169.5pt}{n_2025May_an_011-143.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{15}{Q20; One correct option}
+\centredimg{229.5pt}{n_2025May_an_012-144.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{355.5pt}{n_2025May_an_012-147.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{354.0pt}{n_2025May_an_012-149.png}
+  \item{} \inlineimg{142.5pt}{n_2025May_an_012-151.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{353.2pt}{n_2025May_an_012-153.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{16}{Q21; One or more correct options}
+\centredimg{202.5pt}{n_2025May_an_012-154.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025May_an_012-157.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{408.0pt}{n_2025May_an_012-159.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025May_an_012-162.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{348.0pt}{n_2025May_an_012-164.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{17}{Q188; One or more correct options}
+\blockimg{445.0pt}{n_2025May_fn_011-154.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{159.8pt}{n_2025May_fn_012-155.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{281.2pt}{n_2025May_fn_012-158.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{300.8pt}{n_2025May_fn_012-161.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{288.8pt}{n_2025May_fn_012-163.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{249.8pt}{n_2025May_fn_012-165.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{18}{Q189; One correct option}
+\centredimg{192.0pt}{n_2025May_fn_012-166.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{196.5pt}{n_2025May_fn_012-169.png}
+  \item{} \inlineimg{147.0pt}{n_2025May_fn_012-171.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{177.8pt}{n_2025May_fn_012-173.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{126.0pt}{n_2025May_fn_012-175.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{19}{Q190; One or more correct options}
+\centredimg{204.0pt}{n_2025May_fn_012-176.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{233.2pt}{n_2025May_fn_013-179.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{188.2pt}{n_2025May_fn_013-182.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{179.2pt}{n_2025May_fn_013-184.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{199.5pt}{n_2025May_fn_013-187.png}
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (AN)}
+\begin{qblock}
+\qhead{20}{Q196; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_019-194.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{185.2pt}{n_2025Jan_an_019-195.png}
+
+\begin{options}
+  \item{} \inlineimg{123.0pt}{n_2025Jan_an_019-198.png}
+  \item{} \inlineimg{108.0pt}{n_2025Jan_an_019-200.png}
+  \item{} \inlineimg{94.5pt}{n_2025Jan_an_020-202.png}
+  \item{} \inlineimg{120.0pt}{n_2025Jan_an_020-204.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{21}{Q197; One correct option}
+\noindent Which option will help in filtering data to find \textbf{females who are alive} after titanic incident ?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{187.5pt}{n_2025Jan_an_020-207.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{176.2pt}{n_2025Jan_an_020-209.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{171.0pt}{n_2025Jan_an_020-211.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{173.2pt}{n_2025Jan_an_020-213.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{22}{Q198; One correct option}
+\noindent What is the given code below trying to accomplish for the given titanic dataset ?
+
+\centredimg{311.2pt}{n_2025Jan_an_020-214.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{167.2pt}{n_2025Jan_an_020-216.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{183.0pt}{n_2025Jan_an_021-218.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{228.0pt}{n_2025Jan_an_021-221.png}
+  \item{} \inlineimg{86.2pt}{n_2025Jan_an_021-223.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (FN)}
+\begin{qblock}
+\qhead{23}{Q67; One or more correct options}
+\blockimg{445.0pt}{n_2025Jan_fn_019-192.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{335.2pt}{n_2025Jan_fn_020-193.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{235.5pt}{n_2025Jan_fn_020-196.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{237.8pt}{n_2025Jan_fn_020-198.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{208.5pt}{n_2025Jan_fn_020-201.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{210.0pt}{n_2025Jan_fn_020-203.png}
+  \item{} \inlineimg{89.2pt}{n_2025Jan_fn_020-205.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{24}{Q68; Numerical answer}
+\centredimg{259.5pt}{n_2025Jan_fn_020-206.png}
+
+\srcans{120}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q69; Numerical answer}
+\centredimg{360.0pt}{n_2025Jan_fn_021-207.png}
+
+\srcans{-1}
+\end{qblock}
+\newpage
+\examheading{2025 Feb23 Quiz-1}
+\begin{qblock}
+\qhead{26}{Q147; One correct option}
+\noindent What is the primary risk of not performing a train-test split in a machine learning workflow?
+
+\begin{options}
+  \item{} The training time will increase.
+  \item{} The model might overfit the training data and perform poorly on new data.
+  \item{} The dataset may become unbalanced.
+  \item{} The model may fail to converge.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{27}{Q157; One or more correct options}
+\noindent Consider the given Table 1: Banking data for the given subquestions stored as pandas dataframe in variable df
+
+\blockimg{445.0pt}{n_2025Jan_q1_008-065.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent Which of the columns in the banking data are nominal features?
+
+\begin{options}
+  \item{} Job
+  \item{} Marital
+  \item{} Education
+  \item{} Housing
+  \item{} Contact
+\end{options}
+\srcans{A, B, D, E}
+\end{qblock}
+\begin{qblock}
+\qhead{28}{Q158; One correct option}
+\noindent Choose the correct option to find the number of null values (represented as nan) present in the Contact column
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{187.5pt}{n_2025Jan_q1_008-077.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{173.2pt}{n_2025Jan_q1_008-079.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{185.2pt}{n_2025Jan_q1_008-081.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{161.2pt}{n_2025Jan_q1_009-083.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{29}{Q159; One correct option}
+\noindent In \textbf{Contact} column which of the following statistical measures can be used to replace nan values?
+
+\begin{options}
+  \item{} Mean
+  \item{} Median
+  \item{} Mode
+  \item{} Variance
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{30}{Q160; One or more correct options}
+\noindent Which of the following options can be used to compute the median of the \textbf{Balance} column for each category in the \textbf{Marital} feature?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_q1_009-091.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{185.2pt}{n_2025Jan_q1_009-093.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{305.2pt}{n_2025Jan_q1_009-095.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{319.5pt}{n_2025Jan_q1_009-098.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{31}{Q161; Numerical answer}
+\centredimg{270.8pt}{n_2025Jan_q1_009-099.png}
+
+\srcans{35.5}
+\end{qblock}
+\begin{qblock}
+\qhead{32}{Q162; One correct option}
+\centredimg{269.2pt}{n_2025Jan_q1_010-100.png}
+
+\begin{options}
+  \item{} secondary
+  \item{} 329
+  \item{} 2859
+  \item{} Error: Datatype not matching
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{33}{Q334; One correct option}
+\noindent You have loaded a dataset with 1000 samples and 20 features into a Pandas DataFrame. Some samples have missing values for a few features. If you want to remove rows with fewer than 15 non-null values, what method would you use?
+
+\begin{options}
+  \item{} \inlineimg{125.2pt}{n_2024Sep_an_003-026.png}
+  \item{} \inlineimg{124.5pt}{n_2024Sep_an_003-029.png}
+  \item{} \inlineimg{117.8pt}{n_2024Sep_an_003-031.png}
+  \item{} \inlineimg{132.0pt}{n_2024Sep_an_003-033.png}
+  \item{} \inlineimg{125.2pt}{n_2024Sep_an_003-035.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{34}{Q366; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_021-267.png}
+\noindent Based on the above data, answer the given subquestions
+
+\noindent Which of the following commands will return the total sales across all regions?
+
+\begin{options}
+  \item{} \inlineimg{123.0pt}{n_2024Sep_an_021-270.png}
+  \item{} \inlineimg{132.0pt}{n_2024Sep_an_021-272.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{186.0pt}{n_2024Sep_an_021-274.png}
+  \item{} \inlineimg{147.0pt}{n_2024Sep_an_021-276.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{35}{Q367; One or more correct options}
+\noindent Which of the following commands will return the names of employees in the ”North” region?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{249.8pt}{n_2024Sep_an_022-279.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{279.8pt}{n_2024Sep_an_022-282.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{264.0pt}{n_2024Sep_an_022-285.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{251.2pt}{n_2024Sep_an_022-287.png}
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q368; One or more correct options}
+\noindent Which of the following methods can be used to find the employee(s) with the highest sales?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{257.2pt}{n_2024Sep_an_022-290.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{222.0pt}{n_2024Sep_an_022-292.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{201.0pt}{n_2024Sep_an_022-295.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{166.5pt}{n_2024Sep_an_022-298.png}
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{37}{Q369; One correct option}
+\centredimg{314.2pt}{n_2024Sep_an_022-299.png}
+
+\begin{options}
+  \item{} The total sales for each region.
+  \item{} The average sales for each month.
+  \item{} The average sales for each region.
+  \item{} None of these.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Oct27 Quiz-1}
+\begin{qblock}
+\qhead{38}{Q29; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_002-014.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent Which option will give the total count of canceled flights in the dataset?
+
+\begin{options}
+  \item{} \inlineimg{149.2pt}{n_2024Sep_q1_003-017.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{165.0pt}{n_2024Sep_q1_003-019.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{213.0pt}{n_2024Sep_q1_003-021.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{150.0pt}{n_2024Sep_q1_003-023.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{39}{Q30; One correct option}
+\noindent Which of the following code snippets will add a new column ’OnTime’ that shows True if the flight was not delayed, else False?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{273.8pt}{n_2024Sep_q1_003-026.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{273.0pt}{n_2024Sep_q1_003-028.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{281.2pt}{n_2024Sep_q1_003-030.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{271.5pt}{n_2024Sep_q1_003-032.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q31; One or more correct options}
+\noindent How can you filter the flights that have a delay due to ’Weather’?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{323.2pt}{n_2024Sep_q1_003-034.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{270.8pt}{n_2024Sep_q1_004-037.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{246.8pt}{n_2024Sep_q1_004-040.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{180.0pt}{n_2024Sep_q1_004-042.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{41}{Q32; One correct option}
+\noindent Which option will sort the flights first by `Airline` in ascending order, then by DelayMinutes in descending order?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_q1_004-045.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_q1_004-047.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_q1_004-049.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{381.8pt}{n_2024Sep_q1_004-051.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{42}{Q33; One correct option}
+\noindent Which option will give the count of flights that have a delay greater than the average delay?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_q1_004-054.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_q1_004-056.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{415.5pt}{n_2024Sep_q1_004-058.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_q1_004-060.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{43}{Q360; Numerical answer}
+\noindent Consider the following common data and answer the subquestion:
+
+\blockimg{445.0pt}{n_2024May_an_002-003.png}
+\noindent What is the output of the following code snippet:
+
+\centredimg{283.5pt}{n_2024May_an_003-018.png}
+\noindent Enter -1, if you think the above statement will generate an error.
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{44}{Q362; One correct option}
+\noindent What is the output of the following code snippet:
+
+\centredimg{123.0pt}{n_2024May_an_004-020.png}
+\noindent Choose correct options from following:
+
+\begin{options}
+  \item{} The number of rows will decrease in the dataset.
+  \item{} The number of columns will decrease in the dataset.
+  \item{} The number of columns and number of rows, both, will decrease in the dataset.
+  \item{} There will be no change.
+  \item{} Insufficient information.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{45}{Q363; One correct option}
+\noindent To load datasets from openml.org, which method will be appropriate?
+
+\begin{options}
+  \item{} load\_openml()
+  \item{} read\_openl()
+  \item{} read\_data()
+  \item{} fetch\_openml()
+  \item{} load\_data()
+  \item{} load\_csv()
+  \item{} fetch\_csv()
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{46}{Q381; One or more correct options}
+\blockimg{445.0pt}{n_2024May_an_013-155.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_an_013-158.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_an_013-160.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_an_013-162.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_an_013-165.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{47}{Q292; Numerical answer}
+\noindent Consider following common data and answer the subquestions:
+
+\blockimg{445.0pt}{n_2024May_fn_002-012.png}
+\noindent What will be the output of the following code snippet?
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{366.8pt}{n_2024May_fn_002-013.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{24}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q293; Numerical answer}
+\noindent What will be the output of the following code snippet?
+
+\centredimg{207.8pt}{n_2024May_fn_003-014.png}
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{49}{Q294; Numerical answer}
+\noindent What will be the output of the following code snippet?
+
+\centredimg{118.5pt}{n_2024May_fn_003-015.png}
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{34}
+\end{qblock}
+\begin{qblock}
+\qhead{50}{Q295; Numerical answer}
+\noindent How many columns have datatype as ”float64”?
+
+\srcans{2}
+\end{qblock}
+\begin{qblock}
+\qhead{51}{Q296; Numerical answer}
+\noindent What will be the output of the following code snippet?
+
+\centredimg{180.8pt}{n_2024May_fn_004-016.png}
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{64}
+\end{qblock}
+\begin{qblock}
+\qhead{52}{Q318; One or more correct options}
+\noindent Data snooping:
+
+\begin{options}
+  \item{} Leads to biased estimation on test sets
+  \item{} Increases the risk of false positives
+  \item{} Leads to better estimation on training sets
+  \item{} Reduces the risk of false positives
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\newpage
+\examheading{2024 July07 Quiz-1}
+\begin{qblock}
+\qhead{53}{Q134; Numerical answer}
+\noindent Consider following common data and answer the given subquestions:
+
+\centredimg{378.0pt}{n_2024May_q1_003-010.png}
+\noindent What will be the output of the following code snippet?
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{169.5pt}{n_2024May_q1_003-011.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{11}
+\end{qblock}
+\begin{qblock}
+\qhead{54}{Q135; Numerical answer}
+\noindent What will be the output of the following code snippet?
+
+\centredimg{295.5pt}{n_2024May_q1_003-012.png}
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{55}{Q136; Numerical answer}
+\noindent What will be the output of the following code snippet?
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{227.2pt}{n_2024May_q1_004-013.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{2}
+\end{qblock}
+\begin{qblock}
+\qhead{56}{Q137; Numerical answer}
+\noindent What will be the output of the following code snippet?
+
+\blockimg{435.8pt}{n_2024May_q1_004-014.png}
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{2}
+\end{qblock}
+\begin{qblock}
+\qhead{57}{Q138; One or more correct options}
+\noindent Given the data, which of the following options will provide the same output?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{198.8pt}{n_2024May_q1_005-017.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{184.5pt}{n_2024May_q1_005-020.png}
+  \item{} \inlineimg{77.2pt}{n_2024May_q1_005-023.png}
+  \item{} \inlineimg{84.8pt}{n_2024May_q1_005-026.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{362.2pt}{n_2024May_q1_005-029.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{244.5pt}{n_2024May_q1_005-031.png}
+\end{options}
+\srcans{A, B, C, D, E}
+\end{qblock}
+\begin{qblock}
+\qhead{58}{Q139; One or more correct options}
+\noindent If you would like to see the most frequent car manufacturers in the dataset, which of the following can be used?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{199.5pt}{n_2024May_q1_005-034.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{332.2pt}{n_2024May_q1_005-037.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{330.8pt}{n_2024May_q1_005-039.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{199.5pt}{n_2024May_q1_005-041.png}
+  \item{} \inlineimg{86.2pt}{n_2024May_q1_005-043.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{59}{Q141; One or more correct options}
+\noindent Which of the following options are true about Pearson correlation matrix ?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_q1_006-052.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_q1_006-054.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{414.8pt}{n_2024May_q1_006-057.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_q1_006-059.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{60}{Q142; One or more correct options}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_q1_006-060.png}
+
+\begin{options}
+  \item{} \inlineimg{122.2pt}{n_2024May_q1_006-062.png}
+  \item{} \inlineimg{88.5pt}{n_2024May_q1_006-065.png}
+  \item{} \inlineimg{52.5pt}{n_2024May_q1_006-067.png}
+  \item{} \inlineimg{125.2pt}{n_2024May_q1_006-070.png}
+  \item{} \inlineimg{136.5pt}{n_2024May_q1_006-072.png}
+  \item{} \inlineimg{31.5pt}{n_2024May_q1_006-074.png}
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{61}{Q257; One correct option}
+\blockimg{445.0pt}{n_2024Jan_fn_006-045.png}
+
+\begin{options}
+  \item{} Statement 1 is True and Statement 2 is False
+  \item{} Statement 2 is True and Statement 1 is False
+  \item{} Both the statements are True
+  \item{} Both the statements are False
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{62}{Q286; One or more correct options}
+\centredimg{399.0pt}{n_2024Jan_fn_027-214.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{319.5pt}{n_2024Jan_fn_028-215.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{234.8pt}{n_2024Jan_fn_028-218.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{235.5pt}{n_2024Jan_fn_028-220.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{209.2pt}{n_2024Jan_fn_028-223.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{210.0pt}{n_2024Jan_fn_028-225.png}
+  \item{} \inlineimg{97.5pt}{n_2024Jan_fn_028-227.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{63}{Q287; Numerical answer}
+\centredimg{272.2pt}{n_2024Jan_fn_028-228.png}
+
+\srcans{120}
+\end{qblock}
+\begin{qblock}
+\qhead{64}{Q288; Numerical answer}
+\centredimg{285.8pt}{n_2024Jan_fn_029-229.png}
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{65}{Q289; Numerical answer}
+\centredimg{345.0pt}{n_2024Jan_fn_030-230.png}
+
+\srcans{-1}
+\end{qblock}
+\begin{qblock}
+\qhead{66}{Q290; One correct option}
+\centredimg{252.0pt}{n_2024Jan_fn_030-231.png}
+
+\begin{options}
+  \item{} The number of rows will decrease in the dataset.
+  \item{} The number of columns will decrease in the dataset.
+  \item{} The number of columns and number of rows, both, will decrease in the dataset.
+  \item{} There will be no change.
+  \item{} Insufficient information. \textbf{System Commands}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Feb25 Quiz-1}
+\begin{qblock}
+\qhead{67}{Q194; One correct option}
+\blockimg{445.0pt}{n_2024Jan_q1_003-003.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent Choose the correct options to determine the count of NULL values in each column of a pandas DataFrame named ’df’
+
+\begin{options}
+  \item{} 
+  \item{} \inlineimg{108.0pt}{n_2024Jan_q1_004-008.png}
+  \item{} \inlineimg{94.5pt}{n_2024Jan_q1_004-010.png}
+  \item{} \inlineimg{117.8pt}{n_2024Jan_q1_004-012.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{68}{Q195; One correct option}
+\noindent Which option will help in selecting data of \textbf{odd indexed} columns only? (ie. age, parch are odd indexed 1 and 3 respectively)
+
+\begin{options}
+  \item{} \inlineimg{95.2pt}{n_2024Jan_q1_004-014.png}
+  \item{} \inlineimg{107.2pt}{n_2024Jan_q1_004-017.png}
+  \item{} \inlineimg{73.5pt}{n_2024Jan_q1_004-019.png}
+  \item{} \inlineimg{92.2pt}{n_2024Jan_q1_004-021.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{69}{Q196; One correct option}
+\noindent What is datatype of sex column in the given titanic dataset
+
+\begin{options}
+  \item{} number
+  \item{} bool
+  \item{} str
+  \item{} object
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{70}{Q200; One correct option}
+\noindent You are working on a machine learning project that aims to predict housing prices based on various features of the houses. As the first step, you decide to perform exploratory data analysis and visualize the data to understand its structure and relationships. Which of the following visualization techniques or principles is LEAST likely to provide meaningful insights for this kind of regression problem?
+
+\begin{options}
+  \item{} Plotting a heatmap of the correlation matrix to understand the linear relationship between the numeric features.
+  \item{} Using a scatter plot to visualize the relationship between the square footage of a house and its price.
+  \item{} Visualizing the distribution of housing prices using a pie chart.
+  \item{} Creating box plots for housing prices, grouped by the number of bedrooms, to detect outliers and understand the distribution across different categories.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{71}{Q201; One correct option}
+\noindent A company collects 40000 samples (examples) to build a Machine Learning model for an application. They decide to use 30\% of the total samples for testing (to be stored in the variable \textbf{testset}) and the rest 70\% for training (to be stored in the variable \textbf{trainset}). They also want to sample the same set of samples across multiple runs. Which of the following line (statement) achieves this task? Assume that all samples are stored in the variable \textbf{data}.
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_q1_008-062.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{409.5pt}{n_2024Jan_q1_008-064.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_q1_008-067.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{405.8pt}{n_2024Jan_q1_008-069.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{72}{Q202; One correct option}
+\noindent Choose the option based on the following statements:
+
+\noindent Statement 1: The train-test split allows us to simulate the model’s performance on new data by reserving a portion of the dataset for testing.
+
+\noindent Statement 2: Separating the dataset into training and testing sets helps prevent data leakage, where information from the test set unintentionally influences the model during training. This ensures a fair assessment of the model’s generalization capabilities.
+
+\begin{options}
+  \item{} Statement 1 is True and statement 2 is False
+  \item{} Statement 1 is False and statement 2 is True
+  \item{} Both the statements are False
+  \item{} Both the statements are True
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{73}{Q210; One or more correct options}
+\noindent Suppose that we plot the histogram of numerical features in a data set. This reveals which of the following information?
+
+\begin{options}
+  \item{} Scale of the features
+  \item{} (left or right) Skew of the distribution
+  \item{} Modes in the distribution
+  \item{} Missing values
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{74}{Q211; One or more correct options}
+\centredimg{355.5pt}{n_2024Jan_q1_018-134.png}
+
+\begin{options}
+  \item{} \textbf{house.data.shape} will give the count of number of rows and columns for features and labels(target) both
+  \item{} \textbf{house.target\_names} will give the name of the target column
+  \item{} \textbf{house.data.head()} will show last 5 rows of the data
+  \item{} \textbf{house.feature\_names} will give a list of names of the columns of the feature matrix
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{75}{Q176; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_003-013.png}
+
+\begin{options}
+  \item{} It calculates the total quantity for each category.
+  \item{} It calculates the average quantity for each category.
+  \item{} It groups the data by the ’Category’ column.
+  \item{} It filters out rows where the ’Quantity’ column is zero.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{76}{Q183; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_an_009-060.png}
+
+\begin{options}
+  \item{} \inlineimg{136.5pt}{n_2023Sep_an_009-063.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{154.5pt}{n_2023Sep_an_009-066.png}
+  \item{} \inlineimg{103.5pt}{n_2023Sep_an_009-068.png}
+  \item{} \inlineimg{135.8pt}{n_2023Sep_an_009-071.png}
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{77}{Q175; One correct option}
+\noindent Consider the following Python code using Pandas:
+
+\blockimg{445.0pt}{n_2023Sep_fn_003-007.png}
+\noindent What does the groupby operation in the code achieve?
+
+\begin{options}
+  \item{} It calculates the total price for each category.
+  \item{} It calculates the average price for each category.
+  \item{} It groups the data by the ’Category’ column.
+  \item{} It filters out rows where the ’Price’ column is zero.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{78}{Q197; One or more correct options}
+\noindent Consider a dataset representing various attributes of red wine, loaded into a Pandas DataFrame named data using the following code:
+
+\blockimg{445.0pt}{n_2023Sep_fn_020-153.png}
+\noindent Suppose we are interested in extracting the value of the chlorides attribute for the third sample in the dataset (2nd by index). Which of the following expressions correctly achieves this? chlorides is at the 4th index of columns.
+
+\begin{options}
+  \item{} data.chlorides[2]
+  \item{} data[’chlorides’][2]
+  \item{} data[2][4]
+  \item{} data.iloc[2, 4]
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\newpage
+\examheading{2023 Oct29 Quiz-1}
+\begin{qblock}
+\qhead{79}{Q182; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_003-010.png}
+
+\begin{options}
+  \item{} The highest score for each student.
+  \item{} A list of subjects sorted by their average scores.
+  \item{} The average score of each student across all subjects.
+  \item{} A DataFrame with the scores of all students for each subject.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{80}{Q187; One correct option}
+\noindent Imagine you’ve loaded a dataset with 1000 samples into a Pandas DataFrame, and each sample has 30 features. Unfortunately, some samples have missing values for a few features, and you want to remove samples with more than 3 null values present. Please select the method to accomplish this task.?
+
+\begin{options}
+  \item{} drop(how= 27)
+  \item{} drop(columns=[‘all’])
+  \item{} dropna(thresh = 27)
+  \item{} dropna(how=‘any’)
+  \item{} dropna(thresh=3)
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{81}{Q196; One or more correct options}
+\noindent While performing exploratory data analysis (EDA) on a dataset, you come across some columns with a high percentage of missing values. Along with that, a few categorical columns have a large number of unique categories. Which of the following actions would typically be a recommended initial approach during EDA? (Choose multiple correct options.)
+
+\begin{options}
+  \item{} Visualizing the data distribution of columns to understand their characteristics.
+  \item{} Using dimensionality reduction techniques, like PCA, to handle columns with many unique categories.
+  \item{} Visualizing the distribution of missing values across the dataset to ascertain any patterns or systematic missingness.
+  \item{} Removing columns that have more than 90\% missing values without any context.
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{82}{Q198; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_q1_016-121.png}
+
+\srcans{5}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{83}{Q254; One correct option}
+\blockimg{445.0pt}{n_2023May_an_008-041.png}
+
+\begin{options}
+  \item{} It ensures that the model will always produce the same predictions for any input data.
+  \item{} It guarantees that the model will converge to the global optimum during training.
+  \item{} It prevents overfitting by adding randomness to the model’s predictions.
+  \item{} It allows for reproducibility, ensuring consistent results across different runs.
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 July16 Quiz-1}
+\begin{qblock}
+\qhead{84}{Q183; One or more correct options}
+\noindent Which of the following things can be observed from a Histogram ?
+
+\begin{options}
+  \item{} The range of scale of a numerical feature in the data
+  \item{} The distribution of a numerical feature in the data
+  \item{} The null values present in a feature of the data
+  \item{} The correlation between features and labels in the data
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{85}{Q185; One or more correct options}
+\blockimg{445.0pt}{n_2023May_q1_004-015.png}
+
+\begin{options}
+  \item{} The training set will have 20\% of the data, which is a good practice.
+  \item{} The training set size is smaller than test set size.
+  \item{} The train and test samples are not scaled appropriately.
+  \item{} One of the fundamental assumption of Machine Learning, which is, training and test data belong to same distribution, is not upheld.
+\end{options}
+\srcans{B, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{86}{Q187; One or more correct options}
+\centredimg{366.8pt}{n_2023May_q1_005-030.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_q1_005-032.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{387.8pt}{n_2023May_q1_005-035.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{320.2pt}{n_2023May_q1_005-037.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_q1_005-040.png}
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{87}{Q191; One correct option}
+\noindent Which of the following is(are) true statements?
+
+\noindent Statement 1: A dataset is splitted into the train set and the test set to obtain the better performance for the unseen data statement 2 : We should not use the learning, observations and information gained from the test set while training the model
+
+\begin{options}
+  \item{} Statement 1 is True and statement 2 is False
+  \item{} Statement 1 is False and statement 2 is True
+  \item{} Statement 1 and statement 2 both are True
+  \item{} Both the statements are False
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{88}{Q199; One correct option}
+\noindent To see the distribution of the data along each numerical feature which of the following codes will show all the histograms?
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Variable name \textbf{df} contains all the data as pandas.core.frame.DataFrame type
+  \item Assume all the necessary imports are made
+\end{itemize}
+
+\begin{options}
+  \item{} df.hist()
+  \item{} df.histplot()
+  \item{} pandas.hist(df)
+  \item{} seaborn.histogram(df)
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{89}{Q256; One correct option}
+\noindent \_\_\_\_\_\_\_\_\_\_\_\_\_\_ generates a bunch of normally-distributed clusters of points with specific mean and standard deviations for each cluster.
+
+\begin{options}
+  \item{} sklearn.datasets.make\_clusters()
+  \item{} sklearn.datasets.make\_centers()
+  \item{} sklearn.datasets.make\_normal\_clusters()
+  \item{} sklearn.datasets.make\_blobs()
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{90}{Q282; One or more correct options}
+\noindent We wish to load the wine dataset from sklearn. Which of the following will throw an error?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{276.8pt}{n_2023Jan_an_023-194.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{279.8pt}{n_2023Jan_an_023-197.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{285.8pt}{n_2023Jan_an_023-199.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{274.5pt}{n_2023Jan_an_023-201.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (FN)}
+\begin{qblock}
+\qhead{91}{Q255; One correct option}
+\noindent To load datasets from openml.org, which method will be appropriate?
+
+\begin{options}
+  \item{} \inlineimg{96.0pt}{n_2023Jan_fn_002-010.png}
+  \item{} \inlineimg{102.8pt}{n_2023Jan_fn_003-012.png}
+  \item{} \inlineimg{77.2pt}{n_2023Jan_fn_003-014.png}
+  \item{} \inlineimg{94.5pt}{n_2023Jan_fn_003-017.png}
+  \item{} \inlineimg{72.8pt}{n_2023Jan_fn_003-019.png}
+  \item{} \inlineimg{68.2pt}{n_2023Jan_fn_003-021.png}
+  \item{} \inlineimg{73.5pt}{n_2023Jan_fn_003-023.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{92}{Q274; One or more correct options}
+\noindent Consider the following code:
+
+\blockimg{445.0pt}{n_2023Jan_fn_018-165.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{416.2pt}{n_2023Jan_fn_018-168.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{414.0pt}{n_2023Jan_fn_018-171.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_fn_018-174.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{414.8pt}{n_2023Jan_fn_019-177.png}
+\end{options}
+\srcans{A, B, C, D}
+\end{qblock}
+\newpage
+\examheading{2023 Feb26 Quiz-1}
+\begin{qblock}
+\qhead{93}{Q194; Numerical answer}
+\noindent [String Matching] Enter the sequence of steps to be followed, in general, in end to end machine learning project. Enter the answer as a 6-character string. For example, entering the answer as (without quotes) ‘BADCFE’ implies that the first step is B, followed by the second step A and so on. A. Select suitable model B. Train the model C. Pre-process the data D. Collect data E. Fine tune model F. Present your solution \textbf{Answers Case Sensitive :} No
+
+\srcans{DCABEF}
+\end{qblock}
+\begin{qblock}
+\qhead{94}{Q198; One correct option}
+\noindent Suppose that we load a data set that contains 1000 samples in a Pandas Dataframe. Each sample has 30 features. However, a few samples in the data set miss the values for all features. Therefore, those samples need to be dropped. Choose the method that removes such samples from the dataset?
+
+\begin{options}
+  \item{} drop(columns=[‘all’])
+  \item{} drop(how=‘all’)
+  \item{} dropna()
+  \item{} dropna(how=‘all’)
+  \item{} dropna.all()
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{95}{Q199; One correct option}
+\noindent The statement that each feature in the input data set has a (physical) meaning associated with it is
+
+\begin{options}
+  \item{} True, for all ML problems
+  \item{} True, for some ML problems
+  \item{} False, for all ML problems
+  \item{} can not be decided
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{96}{Q201; One correct option}
+\noindent Which of the following utilities of sklearn.datasets helps us to get the realworld data from the internet?
+
+\begin{options}
+  \item{} load\_
+  \item{} fetch\_
+  \item{} generate\_
+  \item{} get\_
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{97}{Q213; One or more correct options}
+\noindent (Multiple Select) Consider a data set shown below. The data set was loaded using Pandas and stored in the variable ‘data’ as a data frame.
+
+\blockimg{445.0pt}{n_2023Jan_q1_018-142.png}
+\noindent Suppose that we want to get the value of ‘chlorides‘ of the third sample (2nd by index). Which of the following lines of code does this?
+
+\begin{options}
+  \item{} data.chlorides[2]
+  \item{} data[‘chlorides’][2]
+  \item{} data[2][4]
+  \item{} data.iloc[2,4]
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{98}{Q214; One or more correct options}
+\noindent (MSQ) Suppose that we plot the histogram of numerical features in a data set. This reveals which of the following information?
+
+\begin{options}
+  \item{} Scale of the features
+  \item{} (left or right) Skew of the distribution
+  \item{} Modes in the distribution
+  \item{} Deduce total number of samples in the dataset
+\end{options}
+\srcans{A, B, C, D}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{99}{Q180; One correct option}
+\noindent What will be the shape of X and y?
+
+\blockimg{445.0pt}{n_2022Sep_an_002-003.png}
+
+\begin{options}
+  \item{} (120,90) and (120,)
+  \item{} (120,10) and (120,)
+  \item{} (90,120) and (90,)
+  \item{} (90,10) and (90,)
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{100}{Q181; One correct option}
+\noindent What will be the shape of the feature matrix (X.shape) and the label vector (y.shape) for the following block of code?
+
+\centredimg{339.0pt}{n_2022Sep_an_003-009.png}
+
+\begin{options}
+  \item{} (699, 1) and (599, 1)
+  \item{} (500, 1) and (500, 1)
+  \item{} (1, 500) and (1,500)
+  \item{} (599, 1) and (699, 1)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{101}{Q182; One correct option}
+\noindent What will be the output of the following code?
+
+\centredimg{390.8pt}{n_2022Sep_an_003-015.png}
+
+\begin{options}
+  \item{} Bunch, Tuple, DataFrame, DataFrame
+  \item{} Bunch, Tuple, DataFrame, Tuple
+  \item{} Bunch, Bunch, Bunch, Bunch
+  \item{} DataFrame, DataFrame, DataFrame, DataFrame
+  \item{} Bunch, Ndarray, Bunch, Ndarray
+  \item{} It will result into an error.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{102}{Q198; Numerical answer}
+\noindent Refer the dataframe(df) given below and enter the correct output (up to 2 decimal points) for the following block of code:
+
+\blockimg{445.0pt}{n_2022Sep_an_012-110.png}
+
+\srcans{22.95 to 23.05}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{103}{Q180; One correct option}
+\noindent We wish to load digit dataset from sklearn. Which of the following will result into an error?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{293.2pt}{n_2022Sep_fn_002-004.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{289.5pt}{n_2022Sep_fn_002-006.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{288.0pt}{n_2022Sep_fn_002-008.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{289.5pt}{n_2022Sep_fn_002-011.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{104}{Q197; Numerical answer}
+\noindent Enter the output (up to 2 decimal points) for the following block of code.
+
+\blockimg{445.0pt}{n_2022Sep_fn_012-115.png}
+
+\srcans{11.95 to 12.05}
+\end{qblock}
+\begin{qblock}
+\qhead{105}{Q208; Numerical answer}
+\noindent Refer the dataframe(df) given below and enter the correct output (up to 2 decimal points) for the following block of code:
+
+\blockimg{445.0pt}{n_2022Sep_fn_019-178.png}
+
+\srcans{15.95 to 16.05}
+\end{qblock}
+\newpage
+\examheading{2022 Oct16 Quiz-1}
+\begin{qblock}
+\qhead{106}{Q189; One correct option}
+\noindent What will be the output of the following code?
+
+\centredimg{285.8pt}{n_2022Sep_q1_003-010.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{216.8pt}{n_2022Sep_q1_003-012.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{175.5pt}{n_2022Sep_q1_003-015.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{217.5pt}{n_2022Sep_q1_003-017.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{153.8pt}{n_2022Sep_q1_003-019.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{107}{Q190; One correct option}
+\noindent Which of the following code blocks will generate a random n-class classification problem having a total number of features as 5 and 3 unique labels in the target variable?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{405.0pt}{n_2022Sep_q1_004-021.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{410.2pt}{n_2022Sep_q1_004-023.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{383.2pt}{n_2022Sep_q1_004-026.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{419.2pt}{n_2022Sep_q1_004-028.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{108}{Q191; One correct option}
+\noindent Go through the code snippet given below:
+
+\centredimg{220.5pt}{n_2022Sep_q1_004-029.png}
+\noindent What will be the shape of the feature matrix (X.shape) and the label vector (y.shape)?
+
+\begin{options}
+  \item{} (2000, 28) and (2000, 1)
+  \item{} (28, 2000) and (1505,1)
+  \item{} (500, 7) and (500,)
+  \item{} (2000, 7) and (1505,)
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{109}{Q193; One correct option}
+\noindent Consider the following code snippet:
+
+\centredimg{393.8pt}{n_2022Sep_q1_006-045.png}
+\noindent Above code returns (178, 13) as output. Which of the following would be the correct code(s) to split X and y such that you have exactly 36 samples for test data?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_006-047.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_006-049.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_006-052.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_006-054.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{110}{Q194; One correct option}
+\noindent In the figure 1, what are the names of classes arranged in the decreasing order of the median values?
+
+\centredimg{366.0pt}{n_2022Sep_q1_007-055.png}
+
+\begin{options}
+  \item{} First > Second > Third
+  \item{} Third > Second > First
+  \item{} Second < Third < First
+  \item{} Third > First > Second
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{111}{Q204; One or more correct options}
+\noindent Scikit-Learn’s API is remarkably well designed. The main design principles are:-
+
+\begin{options}
+  \item{} Nonproliferation of classes
+  \item{} Best Estimator
+  \item{} Proportion
+  \item{} Consistency
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{112}{Q237; One correct option}
+\noindent The similarity between loaders and fetchers of sklearn is -
+
+\begin{options}
+  \item{} Both loaders and fetchers generate controlled synthetic datasets
+  \item{} Both loaders and fetchers return a Bunch object, which is a dictionary with two keys
+  \item{} Both techniques load small standard datasets
+  \item{} None of these options are correct
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{113}{Q239; One correct option}
+\noindent What will be the output of the following block of code?
+
+\centredimg{288.0pt}{n_2022May_fn_003-024.png}
+
+\begin{options}
+  \item{} (10, 2)
+  \item{} (2, 10)
+  \item{} (10, 3)
+  \item{} (3, 10)
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{114}{Q240; One correct option}
+\noindent Which of the following options is the correct method to load the wine dataset and print its shape?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{175.5pt}{n_2022May_fn_004-031.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{275.2pt}{n_2022May_fn_004-033.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{274.5pt}{n_2022May_fn_004-035.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{273.8pt}{n_2022May_fn_004-038.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{115}{Q255; One or more correct options}
+\noindent Which of the following options represent the design philosophy of the sklearn API?
+
+\begin{options}
+  \item{} Nonproliferation of classes
+  \item{} Execution of all codes within 99.9 ms.
+  \item{} Sensible defaults
+  \item{} Direct accessibility of hyperparameters of all estimators
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\newpage
+\examheading{2022 Jun05 Quiz-1}
+\begin{qblock}
+\qhead{116}{Q197; One or more correct options}
+\blockimg{445.0pt}{n_2022May_q1_002-005.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_003-007.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_003-010.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_003-013.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_003-015.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{117}{Q198; One or more correct options}
+\blockimg{445.0pt}{n_2022May_q1_003-016.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{285.8pt}{n_2022May_q1_003-019.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{287.2pt}{n_2022May_q1_003-021.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{289.5pt}{n_2022May_q1_003-024.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{288.0pt}{n_2022May_q1_003-026.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{118}{Q199; One or more correct options}
+\blockimg{445.0pt}{n_2022May_q1_004-027.png}
+
+\begin{options}
+  \item{} Median petal\_length value is greater than median petal\_width.
+  \item{} Median sepal\_length value is smaller than the value of median petal\_width.
+  \item{} The range of petal\_length values is larger than the ranges of all three other features.
+  \item{} Only the feature sepal\_length has outliers.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{119}{Q201; One correct option}
+\blockimg{445.0pt}{n_2022May_q1_006-044.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{197.2pt}{n_2022May_q1_006-046.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{202.5pt}{n_2022May_q1_006-048.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{195.8pt}{n_2022May_q1_006-050.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{189.0pt}{n_2022May_q1_006-053.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{120}{Q202; One correct option}
+\centredimg{373.5pt}{n_2022May_q1_006-054.png}
+
+\begin{options}
+  \item{} (30,10) and (30,)
+  \item{} (30,20) and (30,)
+  \item{} (20,30) and (20,)
+  \item{} (20,10) and (20,)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{121}{Q212; One correct option}
+\centredimg{391.5pt}{n_2022May_q1_013-118.png}
+
+\begin{options}
+  \item{} Bunch, Tuple, DataFrame, DataFrame
+  \item{} Bunch, Tuple, DataFrame, Tuple
+  \item{} Bunch, Ndarray, Bunch, Ndarray
+  \item{} Ndarray, Tuple, Ndarray, Tuple
+  \item{} Bunch, Tuple, Bunch, Tuple
+  \item{} It will result in an error.
+\end{options}
+\srcans{E}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{122}{Q285; One correct option}
+\noindent What will be the type of data as per the following code?
+
+\centredimg{399.0pt}{n_2022Jan_fn_003-017.png}
+
+\begin{options}
+  \item{} numpy array
+  \item{} DataFrame
+  \item{} tuple
+  \item{} list
+  \item{} sklearn bunch
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{123}{Q296; One correct option}
+\noindent What will be the output of the following code?
+
+\centredimg{291.8pt}{n_2022Jan_fn_011-090.png}
+
+\begin{options}
+  \item{} (36, 2)
+  \item{} (10, 3)
+  \item{} (10, 2)
+  \item{} (36, 3)
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{124}{Q308; One correct option}
+\noindent We have run the following code. What do you think will be the output of the code?
+
+\blockimg{445.0pt}{n_2022Jan_fn_019-171.png}
+
+\begin{options}
+  \item{} There will be no error and we will get a score as the output.
+  \item{} The code will throw an error as we have not converted the data into a pandas dataframe.
+  \item{} Since the output label in the data is continuous, there will be an error.
+  \item{} Since the input feature variables are continuous, there will be an error.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2022 Jan-Term Quiz-1}
+\begin{qblock}
+\qhead{125}{Q187; One correct option}
+\centredimg{371.2pt}{n_2022Jan_q1_003-019.png}
+
+\begin{options}
+  \item{} \inlineimg{119.2pt}{n_2022Jan_q1_003-021.png}
+  \item{} \inlineimg{80.2pt}{n_2022Jan_q1_003-023.png}
+  \item{} \inlineimg{76.5pt}{n_2022Jan_q1_003-025.png}
+  \item{} \inlineimg{65.2pt}{n_2022Jan_q1_003-028.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{126}{Q188; One correct option}
+\blockimg{445.0pt}{n_2022Jan_q1_003-029.png}
+
+\begin{options}
+  \item{} (130, 3) (20, 1) (130, 3) (20, 1)
+  \item{} (120, 4) (30, 4) (120,) (30,)
+  \item{} (130, 4) (20, 4) (130,) (20,)
+  \item{} (120, 3) (30, 1) (120, 3) (30, 1)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{127}{Q193; One correct option}
+\blockimg{445.0pt}{n_2022Jan_q1_006-063.png}
+
+\begin{options}
+  \item{} clusters
+  \item{} labels
+  \item{} centers
+  \item{} classes
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{128}{Q199; One or more correct options}
+\noindent Consider the following box plots of features of iris data and select the correct options.
+
+\centredimg{270.0pt}{n_2022Jan_q1_010-104.png}
+
+\begin{options}
+  \item{} Petal length of data is left-skewed
+  \item{} Petal length of data is right-skewed
+  \item{} Median of petal width lies between 1 and 2
+  \item{} Median of petal length lies between 1 and 2
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{129}{Q204; One or more correct options}
+\noindent Consider the following code and select the correct options.
+
+\centredimg{359.2pt}{n_2022Jan_q1_012-139.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{331.5pt}{n_2022Jan_q1_013-141.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{347.2pt}{n_2022Jan_q1_013-144.png} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Jan_q1_013-147.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Jan_q1_013-149.png}
+  \item{} 
+\end{options}
+\srcans{B, C}
+\end{qblock}

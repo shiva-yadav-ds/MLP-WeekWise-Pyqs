@@ -1,0 +1,773 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q4; One correct option}
+\noindent Consider the following code:
+
+\centredimg{376.5pt}{n_2026May_an_003-024.png}
+\noindent After the model is fit \inlineimg{60.8pt}{n_2026May_an_003-025.png} raises an error. Why?
+
+\begin{options}
+  \item{} VotingRegressor deletes the original estimator.
+  \item{} VotingRegressor internally clones every estimator before fitting.
+  \item{} LinearRegression does not store coefficients.
+  \item{} VotingRegressor converts all models to RandomForest since it is the best model out of the 3 due to ensemble learning.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\begin{qblock}
+\qhead{2}{Q19; One correct option}
+\noindent Consider the following two ensemble regression architectures trained on the same dataset:
+
+\blockimg{445.0pt}{n_2026May_fn_012-093.png}
+\noindent How do these two models differ in their output strategy to produce the final prediction \inlineimg{7.5pt}{n_2026May_fn_012-094.png} for a given test instance, and how does adding more estimators affect them?
+
+\begin{options}
+  \item{} ensemble1 computes a weighted sum of predictions where later trees have higher weights; ensemble2 takes a simple arithmetic mean of all trees.
+  \item{} ensemble1 reduces variance by averaging independent predictions from 100 trees, meaning increasing n\_estimators to 500 will ideally not cause overfitting.
+  \item{} ensemble2 reduces bias sequentially, meaning increasing n\_estimators to 500 carries no risk of overfitting.
+  \item{} Both models output predictions by calculating the majority vote across the terminal leaf nodes of all individual base estimators.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{3}{Q21; One correct option}
+\noindent Consider the following assertion and reason. Select the correct option.
+
+\noindent Assertion (A): Increasing the number of estimators in AdaBoost can sometimes reduce the test accuracy, even though the training error continues to decrease.
+
+\noindent Reason (R): In AdaBoost, after each iteration, the weights of correctly classified training samples are increased so that future weak learners focus more on these correct samples. Choose the correct option:
+
+\begin{options}
+  \item{} Both A and R are true, and R is the correct explanation of A.
+  \item{} Both A and R are true, but R is not the correct explanation of A.
+  \item{} A is true, but R is false.
+  \item{} A is false, but R is true.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\begin{qblock}
+\qhead{4}{Q7; One or more correct options}
+\noindent Consider the following adaboost models:
+
+\centredimg{355.5pt}{n_2026Jan_an_006-031.png}
+\noindent Which of the following statements are MOST accurate?
+
+\begin{options}
+  \item{} adb1 is less likely to overfit than adb2 because its base trees are shallower.
+  \item{} Increasing n\_estimators always improves test accuracy for AdaBoost.
+  \item{} Learning rate affects the contribution of each base learner; a smaller learning rate always reduces training accuracy.
+  \item{} adb2 with deeper trees will have lower bias but higher variance than adb1.
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q19; One or more correct options}
+\noindent Select all the false statements amongst the given statements:
+
+\begin{options}
+  \item{} RandomForest uses sampling without replacement for bagging.
+  \item{} Boosting reduces bias by sequentially training models
+  \item{} Bagging reduces bias by training multiple models on different subsets of data and averaging their predictions.
+  \item{} Boosting trains all base models independently in parallel.
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{6}{Q3; One or more correct options}
+\blockimg{428.0pt}{n_2026Jan_fn_003-014.png}
+
+\begin{options}
+  \item{} Logistic Regression has twice the influence of Decision Tree when predicting the class.
+  \item{} The SVC model cannot contribute because probability=True is required for soft voting.
+  \item{} Changing weights=[1,1,1] will not affect the predictions if all models have the same accuracy.
+  \item{} Soft voting ignores classifier probabilities and only counts majority vote.
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{7}{Q12; One correct option}
+\centredimg{356.2pt}{n_2026Jan_fn_010-073.png}
+
+\begin{options}
+  \item{} rf1 will always have lower training error than rf2
+  \item{} rf2 is more likely to suffer from higher tree correlation
+  \item{} rf1 reduces bias mainly by restricting tree depth
+  \item{} rf2 is expected to generalize better due to deeper trees
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (AN)}
+\begin{qblock}
+\qhead{8}{Q18; One or more correct options}
+\noindent For the RandomForestClassifier select the correct pair(s) of parameter(s) and their explanation(s).
+
+\begin{options}
+  \item{} n\_estimators – Number of trees in the RandomForestClassifier
+  \item{} max\_depth – Maximum depth allowed for each decision tree
+  \item{} min\_samples\_leaf – Controls the maximum number of trees that will be created
+  \item{} bootstrap – Sets the number of features used for splitting at each node
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{9}{Q30; One correct option}
+\noindent Consider the following ensemble model built using \textbf{VotingClassifier} with \textbf{voting='soft'}:
+
+\centredimg{349.5pt}{n_2025Sep_an_021-134.png}
+\noindent How is the final prediction for a test sample obtained?
+
+\begin{options}
+  \item{} By selecting the most common predicted class.
+  \item{} By averaging predicted class probabilities.
+  \item{} By summing the predicted class labels.
+  \item{} By choosing the most accurate classifier.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{10}{Q14; One correct option}
+\noindent You are training a on a dataset with 20 features and 10,000 samples. RandomForestRegressor
+
+\noindent Consider the following code:
+
+\centredimg{385.5pt}{n_2025Sep_fn_011-067.png}
+\noindent Which of the following statements is TRUE about how this Random Forest model will behave?
+
+\begin{options}
+  \item{} With bootstrap=True, every tree sees the entire dataset, but the samples are shuffled randomly for each tree.
+  \item{} The forest will use all 20 features for each split, but only 5 trees out of the 200 will be trained on bootstrap samples.
+  \item{} Setting max\_features=5 means only 5 trees out of 200 will use feature subsets, while the rest use all features.
+  \item{} Each tree will consider only 5 randomly chosen features when looking for the best split at every node.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{11}{Q28; One correct option}
+\noindent Given the following code using with as the base estimator: BaggingClassifier KNeighborsClassifier
+
+\blockimg{445.0pt}{n_2025Sep_fn_021-137.png}
+\noindent Which of the following statements is correct?
+
+\begin{options}
+  \item{} Above code uses bootstrapping to generate samples for each base classifier.
+  \item{} model will be tested on out of the bags samples.
+  \item{} Due to , each base KNN classifier will treat all neighbors equally weights="distance" in terms of voting power.
+  \item{} The ensemble will consist of 3 base KNN classifiers.
+  \item{} None of these
+\end{options}
+\srcans{E}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (AN)}
+\begin{qblock}
+\qhead{12}{Q22; One correct option}
+\blockimg{445.0pt}{n_2025May_an_013-165.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent select the appropriate values for \textbf{A} and \textbf{B} in the loss parameter to ensure that all model fits execute successfully.
+
+\begin{options}
+  \item{} \inlineimg{114.8pt}{n_2025May_an_013-167.png}
+  \item{} \inlineimg{129.0pt}{n_2025May_an_013-169.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{162.0pt}{n_2025May_an_013-171.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{169.5pt}{n_2025May_an_013-174.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{13}{Q23; One or more correct options}
+\centredimg{240.0pt}{n_2025May_an_013-175.png}
+
+\begin{options}
+  \item{} \inlineimg{66.0pt}{n_2025May_an_013-177.png}
+  \item{} \inlineimg{30.8pt}{n_2025May_an_013-180.png}
+  \item{} \inlineimg{93.0pt}{n_2025May_an_014-182.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{178.5pt}{n_2025May_an_014-185.png}
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{14}{Q24; Numerical answer}
+\centredimg{237.0pt}{n_2025May_an_014-186.png}
+
+\srcans{72}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{15}{Q191; One correct option}
+\blockimg{445.0pt}{n_2025May_fn_013-188.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{196.5pt}{n_2025May_fn_014-189.png}
+
+\begin{options}
+  \item{} \inlineimg{117.0pt}{n_2025May_fn_014-191.png}
+  \item{} \inlineimg{126.8pt}{n_2025May_fn_014-193.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{186.8pt}{n_2025May_fn_014-195.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{241.5pt}{n_2025May_fn_014-198.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{16}{Q193; Numerical answer}
+\centredimg{216.0pt}{n_2025May_fn_014-210.png}
+
+\srcans{90}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (AN)}
+\begin{qblock}
+\qhead{17}{Q183; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_010-093.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{380.2pt}{n_2025Jan_an_010-095.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_an_010-097.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{309.8pt}{n_2025Jan_an_010-099.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{387.8pt}{n_2025Jan_an_010-102.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{18}{Q184; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_010-103.png}
+
+\begin{options}
+  \item{} It decides how many features are to be considered by each of the estimators
+  \item{} It signifies the influence of each estimator towards the prediction
+  \item{} It offers the order in which each estimator is considered before making a prediction
+  \item{} It provides weights to different classes in a multiclass classification problem
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{19}{Q190; One or more correct options}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_an_014-152.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_an_014-155.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_an_014-158.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_an_014-161.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_an_014-163.png}
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (FN)}
+\begin{qblock}
+\qhead{20}{Q55; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_fn_010-110.png}
+
+\begin{options}
+  \item{} It can only be used with classifiers that output probabilities.
+  \item{} When voting=‘hard’, it chooses the class with the highest sum of predicted probabilities.
+  \item{} When voting=‘soft’, it averages the predicted probabilities and picks the class with the highest probability.
+  \item{} It cannot be used with Pipeline objects.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{21}{Q337; One correct option}
+\blockimg{423.4pt}{n_2024Sep_an_004-049.png}
+
+\begin{options}
+  \item{} It determines the number of features to select for each base model.
+  \item{} It controls the number of base learners (models) to train in the ensemble.
+  \item{} It decides the maximum number of samples to use in each base model.
+  \item{} It ensures randomness in the sample selection for each base model.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{22}{Q338; One correct option}
+\blockimg{430.3pt}{n_2024Sep_an_005-055.png}
+
+\begin{options}
+  \item{} The percentage of training samples used to train each base estimator.
+  \item{} The number of base estimators trained on subsets of the training data.
+  \item{} The maximum number of features used by each base estimator during training.
+  \item{} The total number of samples used to train all base estimators combined.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{23}{Q339; One correct option}
+\blockimg{431.1pt}{n_2024Sep_an_005-061.png}
+
+\begin{options}
+  \item{} It increases the variance among individual trees.
+  \item{} It decreases the variance among individual trees.
+  \item{} It reduces the number of samples used for training each tree.
+  \item{} It reduces overfitting by restricting tree depth.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{24}{Q351; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_012-149.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Sep_an_013-151.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{372.8pt}{n_2024Sep_an_013-153.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Sep_an_013-156.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{387.8pt}{n_2024Sep_an_013-158.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q352; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_013-159.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{399.8pt}{n_2024Sep_an_013-161.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{259.5pt}{n_2024Sep_an_013-163.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{412.5pt}{n_2024Sep_an_013-165.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{375.8pt}{n_2024Sep_an_013-168.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{26}{Q375; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_an_010-118.png}
+
+\begin{options}
+  \item{} It controls the number of weak learners.
+  \item{} It shrinks the contribution of each classifier.
+  \item{} It sets the weight of each weak learner.
+  \item{} It adjusts the speed at which the model learns.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{27}{Q378; One correct option}
+\blockimg{445.0pt}{n_2024May_an_012-137.png}
+
+\begin{options}
+  \item{} The final predictions are based on the majority vote.
+  \item{} The final predictions are based on the average of probabilities predicted by each classifier.
+  \item{} The final predictions are based on the weighted sum of the predictions.
+  \item{} The final predictions are based on the classifier with the highest accuracy.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{28}{Q379; One correct option}
+\blockimg{445.0pt}{n_2024May_an_012-143.png}
+
+\begin{options}
+  \item{} The mean accuracy across all cross-validation folds.
+  \item{} The mean precision across all cross-validation folds.
+  \item{} The mean recall across all cross-validation folds.
+  \item{} The mean F1 score across all cross-validation folds.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{29}{Q297; Numerical answer}
+\noindent Consider following parameter grid for regression with RandomForest:
+
+\blockimg{445.0pt}{n_2024May_fn_004-017.png}
+\noindent How many unique combinations of hyperparameters are there in the above parameter grid?
+
+\srcans{21}
+\end{qblock}
+\begin{qblock}
+\qhead{30}{Q308; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_009-087.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{396.8pt}{n_2024May_fn_009-089.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{391.5pt}{n_2024May_fn_009-091.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_fn_010-093.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{396.8pt}{n_2024May_fn_010-096.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{31}{Q309; One correct option}
+\noindent Consider below statements and choose the correct option: \textbf{Statement1:}The bagging technique combines multiple models trained on different subsets of data \textbf{Statement2:}The Boosting technique trains the model Parallelly, focusing on the error made by the other model.
+
+\begin{options}
+  \item{} Statement1 is True, Statement2 is True
+  \item{} Statement1 is True, Statement2 is False
+  \item{} Statement1 is False, Statement2 is True
+  \item{} Statement1 is False, Statement2 is False
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{32}{Q315; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_014-141.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_fn_014-143.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{289.5pt}{n_2024May_fn_014-145.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_fn_014-147.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{308.2pt}{n_2024May_fn_014-149.png}
+  \item{} \inlineimg{84.8pt}{n_2024May_fn_014-152.png}
+\end{options}
+\srcans{E}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{33}{Q269; One correct option}
+\blockimg{445.0pt}{n_2024Jan_fn_014-134.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_fn_015-136.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_015-138.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_015-141.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_015-143.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{34}{Q203; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_an_025-222.png}
+
+\srcans{250}
+\end{qblock}
+\begin{qblock}
+\qhead{35}{Q206; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_028-231.png}
+
+\begin{options}
+  \item{} 0
+  \item{} 1
+  \item{} 2
+  \item{} 3
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q207; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_029-237.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{403.5pt}{n_2023Sep_an_029-239.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{413.2pt}{n_2023Sep_an_029-241.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{417.8pt}{n_2023Sep_an_029-244.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{277.5pt}{n_2023Sep_an_029-246.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{37}{Q195; One correct option}
+\blockimg{445.0pt}{n_2023Sep_fn_018-140.png}
+
+\begin{options}
+  \item{} 0
+  \item{} 1
+  \item{} 2
+  \item{} 3
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{38}{Q210; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_fn_030-243.png}
+
+\srcans{500}
+\end{qblock}
+\newpage
+\examheading{2023 Dec03 Quiz-2}
+\begin{qblock}
+\qhead{39}{Q212; One or more correct options}
+\noindent Which of the following are advantages of using ensemble methods in machine learning?
+
+\begin{options}
+  \item{} Improved model performance
+  \item{} Reduced overfitting
+  \item{} Faster model training
+  \item{} Simplicity of model interpretation
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q214; One or more correct options}
+\noindent Suppose In a classification problem you want to use BaggingClassifier, which of the following estimator(s) could be used as base estimator in that?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{191.2pt}{n_2023Sep_q2_019-171.png}
+  \item{} \inlineimg{78.8pt}{n_2023Sep_q2_019-173.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{178.5pt}{n_2023Sep_q2_019-176.png}
+  \item{} \inlineimg{120.0pt}{n_2023Sep_q2_019-178.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{156.8pt}{n_2023Sep_q2_020-180.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{41}{Q277; One correct option}
+\blockimg{445.0pt}{n_2023May_an_024-188.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_025-190.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_025-193.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_025-195.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{306.8pt}{n_2023May_an_025-197.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{42}{Q278; One correct option}
+\blockimg{445.0pt}{n_2023May_an_025-198.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_025-200.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_025-202.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_025-204.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_025-207.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 Aug06 Quiz-2}
+\begin{qblock}
+\qhead{43}{Q188; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_q2_011-079.png}
+
+\begin{options}
+  \item{} Any predictor
+  \item{} only a decision tree predictor
+  \item{} only a linear model predictor
+  \item{} only a support vector predictor
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{44}{Q189; One correct option}
+\blockimg{445.0pt}{n_2023May_q2_011-085.png}
+
+\begin{options}
+  \item{} \inlineimg{66.8pt}{n_2023May_q2_012-087.png}
+  \item{} \inlineimg{121.5pt}{n_2023May_q2_012-090.png}
+  \item{} \inlineimg{126.8pt}{n_2023May_q2_012-092.png}
+  \item{} \inlineimg{70.5pt}{n_2023May_q2_012-094.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{45}{Q276; One correct option}
+\noindent Following is the code to tune the n\_estimators parameter of a Bagging Classifier model.
+
+\centredimg{399.8pt}{n_2023Jan_an_018-150.png}
+
+\begin{options}
+  \item{} \inlineimg{93.0pt}{n_2023Jan_an_018-152.png}
+  \item{} \inlineimg{106.5pt}{n_2023Jan_an_018-154.png}
+  \item{} \inlineimg{111.8pt}{n_2023Jan_an_018-157.png}
+  \item{} \inlineimg{123.8pt}{n_2023Jan_an_018-159.png}
+  \item{} \inlineimg{105.0pt}{n_2023Jan_an_018-161.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Jan-Term Quiz-2}
+\begin{qblock}
+\qhead{46}{Q185; One correct option}
+\noindent Which of the following code snippets correctly sets up a RandomizedSearchCV object to perform hyperparameter tuning on a RandomForestClassifier with the following parameters to be tested:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Number of estimators: 50, 100, 150
+  \item Maximum depth of the tree: 5, 10, 15
+  \item Minimum number of samples to enable a split: 2, 4, 6
+\end{itemize}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{369.0pt}{n_2023Jan_q2_009-073.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{389.2pt}{n_2023Jan_q2_009-075.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{385.5pt}{n_2023Jan_q2_010-077.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{384.0pt}{n_2023Jan_q2_010-080.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{47}{Q211; One correct option}
+\noindent Lata wants to train a bagging regressor with following specifications:
+
+\noindent 1. Base estimator as linear regressor with default parameter values. 2. 80\% of the data is used to create a bag of samples. 3. Create subsets of training set without replacement. 4. Take half the features when creating subsets of data. 5. Train the model on training set. 6. Print score on test set.
+
+\noindent Which of the following code blocks will correctly execute Lata’s task?
+
+\noindent [Note: Assume necessary imports and variables for training and test sets.]
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_021-179.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_021-181.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_021-183.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_021-185.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_022-187.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q215; One correct option}
+\noindent Brajesh wants to tune hyper parameters of an AdaBoost model for a classification problem with following specifications:
+
+\noindent 1. Base estimator as Decision trees classifier with max\_depth=1. 2. Number of estimators range from 30 to 40 (both inclusive) at the interval of 1. 3. Cross validation = 5. 4. Learning rate must vary between 0.2 to 2.0 (both inclusive) at the intervals of 0.2. 5. Train the best model on the entire training set. 6. Print score on test set.
+
+\noindent Which of the following code blocks will correctly execute Brajesh’s task?
+
+\noindent [Note: Assume necessary imports and variables for training and test sets.]
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_025-208.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_025-210.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_025-212.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{417.0pt}{n_2022Sep_an_025-214.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_an_026-216.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{49}{Q214; One correct option}
+\noindent Rajesh wants to tune hyper parameters of an AdaBoost model for a classification problem with following specifications:
+
+\noindent 1. Base estimator as Decision trees classifier with max\_depth=1. 2. Number of estimators range from 10 to 20 (both inclusive) at the interval of 1. 3. Cross validation =4. 4. Learning rate must vary between 0.1 to 1.0 (both inclusive) at the intervals of 0.1. 5. Train the best model on the entire training set. 6. Print score on test set.
+
+\noindent Which of the following code blocks will correctly execute Rajesh’s task?
+
+\noindent [Note: Assume necessary imports and variables for training and test sets.]
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_fn_023-197.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_fn_024-199.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_fn_024-201.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{411.8pt}{n_2022Sep_fn_024-203.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{396.0pt}{n_2022Sep_fn_024-205.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{50}{Q215; One correct option}
+\noindent Asha wants to train a bagging classifier with following specifications:
+
+\noindent 1. Base estimator as k nearest neighbour classifier with default parameter values. 2. 70\% of the data is used to create a bag of samples. 3. Create subsets of training set with replacement. 4. Take all features when bootstrapping. 5. Train the model on training set. 6. Print score on test set.
+
+\noindent Which of the following code blocks will correctly execute Asha’s task?
+
+\noindent [Note: Assume necessary imports and variables for training and test sets.]
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{347.2pt}{n_2022Sep_fn_025-208.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{339.8pt}{n_2022Sep_fn_025-210.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{338.2pt}{n_2022Sep_fn_025-212.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{340.5pt}{n_2022Sep_fn_026-214.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{338.2pt}{n_2022Sep_fn_026-216.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Sep-Term Quiz-2}
+\begin{qblock}
+\qhead{51}{Q211; One correct option}
+\noindent In GradientBoostingRegressor, which of the following parameters is used to specify the fraction of samples to be used for fitting the individual base learners?
+
+\begin{options}
+  \item{} sample fraction
+  \item{} shrinkage
+  \item{} subspace
+  \item{} subsample
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{52}{Q221; One correct option}
+\noindent Choose the correct statements:
+
+\noindent 1. Bagging decreases bias. 2. Bagging increases variance. 3. Bagging increases bias. 4. Bagging decreases variance
+
+\begin{options}
+  \item{} Only 1 and 2 are correct.
+  \item{} Only 3 and 4 are correct.
+  \item{} Only 1 and 3 are correct.
+  \item{} Only 2 and 4 are correct.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{53}{Q222; One correct option}
+\noindent Which of the following statements is correct?
+
+\begin{options}
+  \item{} In both boosting and bagging techniques, a set of weak learners whose predictive power is slightly more than guessing is used for training.
+  \item{} Boosting and Bagging techniques cannot be deployed on any other machine learning model except Decision Trees.
+  \item{} Boosting and Bagging perform better than Artificial Neural Network in all circumstances.
+  \item{} Boosting and Bagging are as interpretative as Decision Trees are.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{54}{Q257; One or more correct options}
+\noindent Consider the following block of code and mark all possible correct options.
+
+\blockimg{445.0pt}{n_2022May_fn_016-160.png}
+
+\begin{options}
+  \item{} Given model uses majority voting rule to predict class labels.
+  \item{} Given model predicts the class labels based on the argmax of the sums of the predicted probabilities.
+  \item{} Setting flatten\_transform =True with voting=’soft’ will flatten the output shape of transform.
+  \item{} None of these are correct
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{55}{Q276; One or more correct options}
+\noindent Which of the following code blocks will throw an error ?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{354.0pt}{n_2022May_fn_031-267.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_fn_032-270.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{390.0pt}{n_2022May_fn_032-273.png}
+  \item{} \inlineimg{96.0pt}{n_2022May_fn_032-275.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{56}{Q310; One correct option}
+\noindent We are running the following code. How many times the fit() method of the estimator would have been called internally?
+
+\blockimg{433.4pt}{n_2022Jan_fn_020-182.png}
+
+\begin{options}
+  \item{} 1000
+  \item{} 20
+  \item{} 10000
+  \item{} 100
+  \item{} 90
+\end{options}
+\srcans{D}
+\end{qblock}

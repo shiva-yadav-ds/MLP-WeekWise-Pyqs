@@ -1,0 +1,1563 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q15; Numerical answer}
+\noindent A regression model achieves an R2 score of 0.92 on a test set.
+
+\noindent The sum of squared deviations of the true target values from their mean is 625.
+
+\noindent Compute the sum of squared prediction errors made by the model.
+
+\srcans{50}
+\end{qblock}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\begin{qblock}
+\qhead{2}{Q11; Numerical answer}
+\noindent Assume both models in the code given below are fit on the same dataset (X\_train) containing 10 features.
+
+\centredimg{369.0pt}{n_2026May_fn_008-047.png}
+\noindent Enter the difference between the total number of learnable parameters in both the models. (Enter the absolute value of the difference)
+
+\srcans{1}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\begin{qblock}
+\qhead{3}{Q6; Numerical answer}
+\noindent What is the output of the following code? (Enter upto 2 decimals)
+
+\centredimg{348.0pt}{n_2026Jan_an_005-030.png}
+
+\srcans{310 to 315}
+\end{qblock}
+\begin{qblock}
+\qhead{4}{Q10; One or more correct options}
+\noindent Identify which of the following lines (marked in comments) contain errors in the given code snippet:
+
+\blockimg{445.0pt}{n_2026Jan_an_008-058.png}
+
+\begin{options}
+  \item{} Line1
+  \item{} Line2
+  \item{} Line3
+  \item{} Line4
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q21; One correct option}
+\noindent What is the range of the metric that is being calculated by the following code snippet?
+
+\centredimg{313.5pt}{n_2026Jan_an_015-122.png}
+
+\begin{options}
+  \item{} 0 to 1
+  \item{} \inlineimg{109.5pt}{n_2026Jan_an_015-126.png}
+  \item{} -1 to 1
+  \item{} \hfil\penalty0\hfilneg \inlineimg{158.2pt}{n_2026Jan_an_015-129.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{6}{Q22; One correct option}
+\noindent Consider the following cross validation strategy:
+
+\blockimg{445.0pt}{n_2026Jan_an_016-130.png}
+\noindent What does the above mentioned cross val strategy do?
+
+\begin{options}
+  \item{} LOOCV will train the model 5 times.
+  \item{} LOOCV will train the model 1 time.
+  \item{} The code is wrong
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{7}{Q2; One or more correct options}
+\blockimg{445.0pt}{n_2026Jan_fn_002-006.png}
+
+\begin{options}
+  \item{} Each fold will use 8 samples for training and 2 for testing.
+  \item{} Accuracy for each fold is computed on the training set.
+  \item{} If we change cv=2, each fold will have exactly 5 samples in test set.
+  \item{} cross\_val\_score automatically normalizes features before scoring.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{8}{Q4; One or more correct options}
+\centredimg{333.8pt}{n_2026Jan_fn_004-022.png}
+
+\begin{options}
+  \item{} Feature scaling is essential here because SGDRegressor updates weights using gradient descent.
+  \item{} Setting learning\_rate="adaptive" ensures that the learning rate continuously decreases every iteration, regardless of model performance.
+  \item{} If tol=1e-3 is satisfied before max\_iter=1000, training may stop early even if the model has not seen all iterations.
+  \item{} Increasing alpha to a much larger value will always improve generalization because it reduces overfitting in linear models.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{9}{Q5; Numerical answer}
+\blockimg{422.6pt}{n_2026Jan_fn_005-030.png}
+
+\srcans{0.85 to 0.89}
+\end{qblock}
+\begin{qblock}
+\qhead{10}{Q15; One correct option}
+\centredimg{360.8pt}{n_2026Jan_fn_012-093.png}
+
+\begin{options}
+  \item{} Recall Score
+  \item{} R2 Score
+  \item{} Explained Variance Score
+  \item{} Silhouette Score
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{11}{Q24; Numerical answer}
+\noindent For a model with equation LinearRegression
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{207.0pt}{n_2025Sep_fn_018-124.png}
+
+\noindent assume that the noise term \inlineimg{33.0pt}{n_2025Sep_fn_018-125.png}. The model parameters satisfy the constraint
+
+\noindent \inlineimg{72.0pt}{n_2025Sep_fn_018-126.png}
+
+\noindent A model is trained \textbf{without intercept} as shown below: LinearRegression
+
+\centredimg{379.5pt}{n_2025Sep_fn_018-127.png}
+\noindent What is the value of \inlineimg{19.5pt}{n_2025Sep_fn_018-128.png}? Enter your answer rounded to \textbf{three decimal places}
+
+\srcans{0.230 to 0.240}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (AN)}
+\begin{qblock}
+\qhead{12}{Q2; One correct option}
+\blockimg{445.0pt}{n_2025May_an_002-003.png}
+
+\begin{options}
+  \item{} 10
+  \item{} 50
+  \item{} 100
+  \item{} 500
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{13}{Q8; One correct option}
+\noindent How to change the loss function in SGDRegressor to Huber loss?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{201.0pt}{n_2025May_an_005-050.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{227.2pt}{n_2025May_an_005-052.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{264.0pt}{n_2025May_an_005-054.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{180.0pt}{n_2025May_an_005-056.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{14}{Q14; One or more correct options}
+\blockimg{445.0pt}{n_2025May_an_008-102.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{344.2pt}{n_2025May_an_008-105.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{409.5pt}{n_2025May_an_008-108.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{325.5pt}{n_2025May_an_009-111.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{345.8pt}{n_2025May_an_009-113.png}
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{15}{Q17; Numerical answer}
+\blockimg{445.0pt}{n_2025May_an_010-130.png}
+
+\srcans{-12.5}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{16}{Q171; One correct option}
+\blockimg{445.0pt}{n_2025May_fn_002-004.png}
+
+\begin{options}
+  \item{} 1000
+  \item{} 100
+  \item{} 99
+  \item{} 999
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{17}{Q182; One or more correct options}
+\blockimg{445.0pt}{n_2025May_fn_008-109.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025May_fn_008-112.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025May_fn_008-115.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025May_fn_009-118.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_009-120.png}
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{18}{Q185; One or more correct options}
+\noindent How to disable early stopping in SGDRegressor?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{252.0pt}{n_2025May_fn_010-144.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{231.8pt}{n_2025May_fn_010-146.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{160.5pt}{n_2025May_fn_010-149.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{225.0pt}{n_2025May_fn_010-151.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{19}{Q186; Numerical answer}
+\blockimg{445.0pt}{n_2025May_fn_010-152.png}
+
+\srcans{0.5}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (AN)}
+\begin{qblock}
+\qhead{20}{Q174; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_003-017.png}
+
+\begin{options}
+  \item{} 13.6
+  \item{} 14.0
+  \item{} 14.2
+  \item{} 14.5
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{21}{Q175; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_004-023.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{339.8pt}{n_2025Jan_an_004-026.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{327.0pt}{n_2025Jan_an_004-028.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{374.2pt}{n_2025Jan_an_005-030.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{337.5pt}{n_2025Jan_an_005-032.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (FN)}
+\begin{qblock}
+\qhead{22}{Q45; One correct option}
+\blockimg{445.0pt}{n_2025Jan_fn_003-023.png}
+
+\begin{options}
+  \item{} 10.5
+  \item{} 11.0
+  \item{} 11.5
+  \item{} 12.3
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{23}{Q46; One correct option}
+\blockimg{445.0pt}{n_2025Jan_fn_004-029.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{330.8pt}{n_2025Jan_fn_004-032.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{332.2pt}{n_2025Jan_fn_004-034.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{386.2pt}{n_2025Jan_fn_004-036.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{339.0pt}{n_2025Jan_fn_004-038.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2025 Feb23 Quiz-1}
+\begin{qblock}
+\qhead{24}{Q149; One correct option}
+\blockimg{445.0pt}{n_2025Jan_q1_003-018.png}
+
+\begin{options}
+  \item{} It specifies the tolerance level for early stopping based on the change in the validation error.
+  \item{} It controls the learning rate of the stochastic regressor during training.
+  \item{} It determines the maximum number of iterations for the training process.
+  \item{} It defines the fraction of the validation set used for early stopping.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q152; One correct option}
+\blockimg{432.7pt}{n_2025Jan_q1_005-036.png}
+
+\begin{options}
+  \item{} \inlineimg{48.0pt}{n_2025Jan_q1_005-038.png}
+  \item{} \inlineimg{50.2pt}{n_2025Jan_q1_005-041.png}
+  \item{} \inlineimg{48.0pt}{n_2025Jan_q1_005-043.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{26}{Q154; One or more correct options}
+\noindent Which of the following Evaluation metrics can be used in a regression problem?
+
+\begin{options}
+  \item{} Mean Squared Error
+  \item{} Accuracy
+  \item{} F1-Score
+  \item{} Mean Absolute Error
+  \item{} credit score
+  \item{} CGPA
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{27}{Q156; Numerical answer}
+\blockimg{445.0pt}{n_2025Jan_q1_007-064.png}
+
+\srcans{0.4}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{28}{Q335; One correct option}
+\centredimg{362.2pt}{n_2024Sep_an_003-036.png}
+
+\begin{options}
+  \item{} 1.25
+  \item{} 2.56
+  \item{} 4.25
+  \item{} 1.12
+  \item{} Given code will return an error.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{29}{Q336; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_004-043.png}
+
+\begin{options}
+  \item{} It adjusts the learning rate based on the number of iterations.
+  \item{} It defines the initial value for the learning rate and keeps it constant throughout training.
+  \item{} It determines the maximum step size allowed during training.
+  \item{} It specifies the fraction of the dataset used for each step in the stochastic gradient descent.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{30}{Q345; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_009-104.png}
+
+\begin{options}
+  \item{} s1 = s2
+  \item{} s1 < s2
+  \item{} s1 > s2
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{31}{Q357; One or more correct options}
+\blockimg{445.0pt}{n_2024Sep_an_016-201.png}
+
+\begin{options}
+  \item{} [1, 2, 3, 6, 7]
+  \item{} [1, 2, 3, 4, 5, 7]
+  \item{} [2, 4, 6, 8]
+  \item{} [1, 2, 3, 6, 8, 9]
+  \item{} [2, 5, 8]
+  \item{} [4, 5, 6, 7, 8, 9]
+\end{options}
+\srcans{B, D, F}
+\end{qblock}
+\newpage
+\examheading{2024 Dec01 Quiz-2}
+\begin{qblock}
+\qhead{32}{Q140; One correct option}
+\blockimg{424.2pt}{n_2024Sep_q2_008-087.png}
+
+\begin{options}
+  \item{} 0.99
+  \item{} 0.87
+  \item{} 0.95
+  \item{} 0.80
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{33}{Q147; Numerical answer}
+\blockimg{445.0pt}{n_2024Sep_q2_011-152.png}
+
+\srcans{0.012 to 0.022}
+\end{qblock}
+\newpage
+\examheading{2024 Oct27 Quiz-1}
+\begin{qblock}
+\qhead{34}{Q38; One or more correct options}
+\noindent Which of the following is correct about cross-validation in machine learning?
+
+\begin{options}
+  \item{} Cross-validation helps prevent overfitting.
+  \item{} It is a technique to improve the model’s accuracy.
+  \item{} K-Fold cross-validation is one of the most popular types of cross-validation.
+  \item{} Cross-validation is not suitable for small datasets.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{35}{Q40; One or more correct options}
+\blockimg{445.0pt}{n_2024Sep_q1_007-101.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{201.8pt}{n_2024Sep_q1_007-104.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{203.2pt}{n_2024Sep_q1_007-106.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{201.8pt}{n_2024Sep_q1_007-108.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{202.5pt}{n_2024Sep_q1_007-111.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q47; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_011-152.png}
+
+\begin{options}
+  \item{} It controls the learning rate of the stochastic regressor during training.
+  \item{} It determines the maximum number of iterations for the training process.
+  \item{} It defines the fraction of the validation set used for early stopping.
+  \item{} It specifies the tolerance level for early stopping based on the change in the validation error.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{37}{Q49; One correct option}
+\centredimg{378.0pt}{n_2024Sep_q1_012-168.png}
+
+\begin{options}
+  \item{} Intercept: 3.0, Coefficients: [1.0, 2.0]
+  \item{} Intercept: 3.0, Coefficients: [0.0, 2.0]
+  \item{} Intercept: 0.0, Coefficients: [1.0, 2.0]
+  \item{} Given code will return an error.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{38}{Q50; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_013-174.png}
+
+\begin{options}
+  \item{} Controls the total number of iterations.
+  \item{} Specifies the tolerance level for early stopping.
+  \item{} Defines the number of iterations with no improvement to stop training.
+  \item{} Sets the learning rate schedule. \textbf{BA}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{39}{Q365; One correct option}
+\blockimg{445.0pt}{n_2024May_an_005-039.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{153.8pt}{n_2024May_an_005-041.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{150.0pt}{n_2024May_an_005-044.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{164.2pt}{n_2024May_an_005-046.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{152.2pt}{n_2024May_an_005-048.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q366; One correct option}
+\noindent Which of the following scikit-learn classes is best suited for examining how the number of samples impacts training and testing errors?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{287.2pt}{n_2024May_an_005-050.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{273.0pt}{n_2024May_an_005-052.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{277.5pt}{n_2024May_an_006-054.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{272.2pt}{n_2024May_an_006-057.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{41}{Q382; One or more correct options}
+\blockimg{445.0pt}{n_2024May_an_014-166.png}
+
+\begin{options}
+  \item{} \inlineimg{17.2pt}{n_2024May_an_014-169.png}
+  \item{} \inlineimg{40.5pt}{n_2024May_an_014-171.png}
+  \item{} \inlineimg{122.2pt}{n_2024May_an_014-173.png}
+  \item{} \inlineimg{149.2pt}{n_2024May_an_014-176.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{42}{Q393; Numerical answer}
+\blockimg{445.0pt}{n_2024May_an_018-253.png}
+
+\srcans{0.319 to 0.328}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{43}{Q298; One correct option}
+\noindent How to make SGDRegressor stop after 1000 epochs?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{312.8pt}{n_2024May_fn_005-019.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{364.5pt}{n_2024May_fn_005-021.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{304.5pt}{n_2024May_fn_005-024.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{351.0pt}{n_2024May_fn_005-026.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Aug04 Quiz-2}
+\begin{qblock}
+\qhead{44}{Q127; One correct option}
+\blockimg{445.0pt}{n_2024May_q2_004-027.png}
+
+\begin{options}
+  \item{} The importance of each feature in predicting the target.
+  \item{} The residuals of the model.
+  \item{} The intercept of the regression line.
+  \item{} It represents the values of hyperparameters of the model.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 July07 Quiz-1}
+\begin{qblock}
+\qhead{45}{Q151; One correct option}
+\noindent Go through the code snippet given below and answer the given subquestions.
+
+\centredimg{312.8pt}{n_2024May_q1_012-118.png}
+\noindent Which of the following options will be the output of the given code?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{279.0pt}{n_2024May_q1_012-121.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_q1_012-123.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{274.5pt}{n_2024May_q1_012-125.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{389.2pt}{n_2024May_q1_012-127.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{46}{Q152; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024May_q1_012-128.png}
+
+\begin{options}
+  \item{} -0.528
+  \item{} 1
+  \item{} 0.528
+  \item{} Given code will return an error
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{47}{Q153; One correct option}
+\noindent Consider the following code:
+
+\centredimg{333.8pt}{n_2024May_q1_013-134.png}
+\noindent Which of the following may be the correct output of the above code?:
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{154.5pt}{n_2024May_q1_013-137.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{151.5pt}{n_2024May_q1_013-139.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{152.2pt}{n_2024May_q1_013-141.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{153.0pt}{n_2024May_q1_013-143.png}
+  \item{} \inlineimg{86.2pt}{n_2024May_q1_013-145.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q155; Numerical answer}
+\noindent What will be the output of the following code ?
+
+\centredimg{260.2pt}{n_2024May_q1_014-154.png}
+
+\srcans{0.76 to 0.80}
+\end{qblock}
+\begin{qblock}
+\qhead{49}{Q157; One or more correct options}
+\noindent Consider the following code block and if needed make appropriate assumptions:
+
+\blockimg{445.0pt}{n_2024May_q1_015-161.png}
+\noindent Which of the following may be appropriate to be filled in the blank space value for scoring parameter?
+
+\begin{options}
+  \item{} \inlineimg{118.5pt}{n_2024May_q1_015-163.png}
+  \item{} \inlineimg{143.2pt}{n_2024May_q1_016-166.png}
+  \item{} \inlineimg{17.2pt}{n_2024May_q1_016-169.png}
+  \item{} \inlineimg{41.2pt}{n_2024May_q1_016-171.png}
+  \item{} \inlineimg{54.8pt}{n_2024May_q1_016-173.png}
+  \item{} \inlineimg{76.5pt}{n_2024May_q1_016-175.png} \textbf{System Commands}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{50}{Q253; One correct option}
+\blockimg{444.3pt}{n_2024Jan_fn_003-012.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{324.8pt}{n_2024Jan_fn_003-015.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{390.8pt}{n_2024Jan_fn_003-017.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{403.5pt}{n_2024Jan_fn_003-019.png}
+  \item{} \inlineimg{96.8pt}{n_2024Jan_fn_003-021.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{51}{Q254; One correct option}
+\noindent Which of the following can be used (with appropriate supporting code) to compute training error after each iteration?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{280.5pt}{n_2024Jan_fn_004-024.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{280.5pt}{n_2024Jan_fn_004-026.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{273.8pt}{n_2024Jan_fn_004-028.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{303.8pt}{n_2024Jan_fn_004-030.png}
+  \item{} 
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{52}{Q255; One correct option}
+\blockimg{445.0pt}{n_2024Jan_fn_005-033.png}
+
+\begin{options}
+  \item{} 1106
+  \item{} 82
+  \item{} 1024
+  \item{} 5
+  \item{} None of these
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{53}{Q256; One correct option}
+\noindent What is the purpose of k-fold cross-validation ?
+
+\begin{options}
+  \item{} To split data into training and testing sets.
+  \item{} To tune hyperparameters.
+  \item{} To evaluate model performance on multiple subsets.
+  \item{} To preprocess data.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{54}{Q271; One or more correct options}
+\noindent Select all the correct options:
+
+\begin{options}
+  \item{} The more the SGD iterations, the lesser the fluctuations in training error.
+  \item{} More iterations require more computation time.
+  \item{} The tol (error tolerance) parameter restricts the number of iterations performed.
+  \item{} Training error might not consistently decrease while performing SGD iterations.
+  \item{} None of these
+\end{options}
+\srcans{A, B, C, D}
+\end{qblock}
+\newpage
+\examheading{2024 Mar24 Quiz-2}
+\begin{qblock}
+\qhead{55}{Q225; Numerical answer}
+\blockimg{445.0pt}{n_2024Jan_q2_018-173.png}
+
+\srcans{88.3 to 89.3}
+\end{qblock}
+\newpage
+\examheading{2024 Feb25 Quiz-1}
+\begin{qblock}
+\qhead{56}{Q205; One correct option}
+\noindent Which of the following metrics indicate higher their value, better the regression model’s performance?
+
+\begin{options}
+  \item{} RMSE
+  \item{} R2
+  \item{} Mean absolute error
+  \item{} Mean squared error
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{57}{Q208; One correct option}
+\blockimg{413.3pt}{n_2024Jan_q1_014-107.png}
+
+\begin{options}
+  \item{} Accuracy, Accuracy
+  \item{} R2 score, R2 score
+  \item{} Accuracy, R2 score
+  \item{} R2 score, Accuracy
+  \item{} F1 score, Precision
+  \item{} Precision, Recall
+  \item{} MAE, MSE
+  \item{} The code will result in an error.
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{58}{Q190; One or more correct options}
+\noindent You’ve built a linear regression model to predict the temperature of a particular place 5 days from today, based on today’s humidity and wind speed. The model’s coefficients for the features are as follows:
+
+\noindent - Coefficient for humidity: +2.4
+
+\noindent - Coefficient for wind speed: $-$2
+
+\noindent What does the coefficient for ”wind speed” (5000) represent in this context?
+
+\begin{options}
+  \item{} For each additional unit of increase in wind speed, the temperature is expected to decrease by 2 units.
+  \item{} For each additional unit of increase in wind speed, the temperature is expected to increase by 2 units.
+  \item{} Humidity has a stronger impact on salary than years of experience.
+  \item{} The coefficient doesn’t have any meaningful interpretation in this scenario.
+\end{options}
+\srcans{A, C}
+\notebox{Note: option (C) mentions salary and years of experience, which are not part of this question (as printed in the official paper). The official key is kept as printed.}
+\end{qblock}
+\begin{qblock}
+\qhead{59}{Q209; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_an_031-248.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent Predict number of Accidents per 1000 Driver to happen for Age 28 and driving red car ?
+
+\srcans{91 to 93}
+\end{qblock}
+\begin{qblock}
+\qhead{60}{Q210; One correct option}
+\noindent To improve the given Linear Regression model which of the following preprocessing step you suggest?
+
+\begin{options}
+  \item{} OrdinalEncoder()
+  \item{} DecisionTree()
+  \item{} LabelEncoder()
+  \item{} StandardScaler()
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{61}{Q189; One correct option}
+\noindent Which of the following code snippets represent correct methods to obtain cross validated performance measure using LeaveOneOut?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_012-097.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_012-099.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_012-101.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_012-103.png}
+  \item{} \inlineimg{83.2pt}{n_2023Sep_fn_012-105.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{62}{Q204; One or more correct options}
+\centredimg{345.8pt}{n_2023Sep_fn_025-215.png}
+
+\begin{options}
+  \item{} [47, 31, 18, 95, 77]
+  \item{} [47, 31, 18 ]
+  \item{} [31, 41, 18, 95, 85, 77]
+  \item{} [31, 41, 85, 31]
+  \item{} [18, 95, 85, 77]
+  \item{} [47, 31, 18, 85]
+  \item{} None of these
+\end{options}
+\srcans{A, B, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{63}{Q211; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_fn_032-244.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent How many Accidents per 1000 Driver happens for Age 25 and driving blue car ?
+
+\srcans{73 to 75}
+\end{qblock}
+\begin{qblock}
+\qhead{64}{Q212; One or more correct options}
+\noindent To improve the given model which of the following preprocessing step you suggest?
+
+\begin{options}
+  \item{} StandardScaler()
+  \item{} OrdinalEncoder()
+  \item{} MinMaxScaler()
+  \item{} LabelEncoder()
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec03 Quiz-2}
+\begin{qblock}
+\qhead{65}{Q208; One or more correct options}
+\noindent Which of the following is/are true about DummyClassifier?
+
+\begin{options}
+  \item{} DummyClassifier makes predictions that ignore the input features.
+  \item{} DummyClassifier serves as a simple baseline to compare against other more complex classifiers.
+  \item{} The predictions of DummyClassifier typically depend on values observed in the y parameter passed to fit().
+  \item{} The predictions of DummyClassifier typically depend on values observed in the X parameter passed to fit().
+  \item{} All of these.
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\newpage
+\examheading{2023 Oct29 Quiz-1}
+\begin{qblock}
+\qhead{66}{Q189; One correct option}
+\blockimg{428.0pt}{n_2023Sep_q1_008-053.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{333.8pt}{n_2023Sep_q1_008-055.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{138.0pt}{n_2023Sep_q1_008-058.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{129.8pt}{n_2023Sep_q1_008-060.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{150.0pt}{n_2023Sep_q1_008-062.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{67}{Q193; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_011-081.png}
+
+\begin{options}
+  \item{} sgd1
+  \item{} sgd2
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{68}{Q195; One or more correct options}
+\noindent Which of the following code blocks will correctly take the learning rate as ‘optimal’ ?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_013-096.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_013-098.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_013-100.png}
+  \item{} \inlineimg{86.2pt}{n_2023Sep_q1_013-102.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{69}{Q202; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_q1_019-125.png}
+
+\srcans{0.327 to 0.333}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{70}{Q260; One correct option}
+\noindent You’ve built a linear regression model to predict the salary of employees based on their years of experience and education level. The model’s coefficients for the features are as follows:
+
+\noindent - Coefficient for Years of Experience: 5000
+
+\noindent - Coefficient for Education Level: 3000
+
+\noindent What does the coefficient for ”Years of Experience” (5000) represent in this context?
+
+\begin{options}
+  \item{} For each additional year of experience, an employee’s salary is expected to increase by 5000.
+  \item{} For each additional year of experience, an employee’s salary is expected to decrease by 5000.
+  \item{} Education level has a stronger impact on salary than years of experience.
+  \item{} The coefficient doesn’t have any meaningful interpretation in this scenario.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{71}{Q270; Numerical answer}
+\blockimg{445.0pt}{n_2023May_an_019-158.png}
+
+\srcans{0.2039 to 0.2052}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (FN)}
+\begin{qblock}
+\qhead{72}{Q249; One correct option}
+\noindent What is the main principle behind a dummy regressor’s prediction strategy?
+
+\begin{options}
+  \item{} Predict the mean or median of the target variable for all instances.
+  \item{} Fit a complex mathematical function to the data.
+  \item{} Randomly shuffle the target variable values to make predictions.
+  \item{} Predict the sum of the input features for each instance.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 July16 Quiz-1}
+\begin{qblock}
+\qhead{73}{Q194; One correct option}
+\noindent Suppose you have a trained stochastic gradient regressor model by enabling warm start parameter. What happens if you call the fit method again with the same model instance and different training data?
+
+\centredimg{335.2pt}{n_2023May_q1_011-092.png}
+
+\begin{options}
+  \item{} The new training data is ignored, and the model continues training from the previously learned weights.
+  \item{} The new training data is used to update the model weights, but the previous weights are discarded.
+  \item{} An error is raised, indicating that the model has already been trained.
+  \item{} The model weights are reset, and the model begins training again from scratch.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{74}{Q195; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_012-098.png}
+
+\begin{options}
+  \item{} It specifies the tolerance level for early stopping based on the change in the validation error.
+  \item{} It controls the learning rate of the stochastic regressor during training.
+  \item{} It determines the maximum number of iterations for the training process.
+  \item{} It defines the fraction of the validation set used for early stopping.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{75}{Q200; One correct option}
+\noindent Which of the following can affect performance of the Simple linear Regression while training the model?
+
+\begin{options}
+  \item{} \inlineimg{48.0pt}{n_2023May_q1_015-133.png}
+  \item{} \inlineimg{42.8pt}{n_2023May_q1_015-135.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{174.0pt}{n_2023May_q1_015-137.png}
+  \item{} \inlineimg{61.5pt}{n_2023May_q1_015-139.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{76}{Q201; One or more correct options}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_q1_016-140.png}
+
+\begin{options}
+  \item{} \inlineimg{123.0pt}{n_2023May_q1_016-143.png}
+  \item{} \inlineimg{129.0pt}{n_2023May_q1_016-145.png}
+  \item{} \inlineimg{91.5pt}{n_2023May_q1_016-148.png}
+  \item{} \inlineimg{57.0pt}{n_2023May_q1_016-150.png}
+  \item{} \inlineimg{127.5pt}{n_2023May_q1_016-153.png}
+  \item{} \inlineimg{44.2pt}{n_2023May_q1_016-156.png}
+  \item{} \inlineimg{142.5pt}{n_2023May_q1_016-158.png}
+  \item{} \inlineimg{114.8pt}{n_2023May_q1_016-161.png}
+  \item{} \inlineimg{32.2pt}{n_2023May_q1_016-163.png}
+\end{options}
+\srcans{A, C, E, F, H}
+\end{qblock}
+\begin{qblock}
+\qhead{77}{Q202; One or more correct options}
+\blockimg{445.0pt}{n_2023May_q1_017-164.png}
+
+\begin{options}
+  \item{} \inlineimg{128.2pt}{n_2023May_q1_017-166.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{153.0pt}{n_2023May_q1_017-169.png}
+  \item{} \inlineimg{17.2pt}{n_2023May_q1_017-172.png}
+  \item{} \inlineimg{45.0pt}{n_2023May_q1_017-174.png}
+  \item{} \inlineimg{57.0pt}{n_2023May_q1_017-176.png}
+  \item{} \inlineimg{81.0pt}{n_2023May_q1_017-178.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{78}{Q205; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_020-195.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{110.2pt}{n_2023May_q1_020-198.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{105.8pt}{n_2023May_q1_020-200.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{105.8pt}{n_2023May_q1_020-202.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{105.0pt}{n_2023May_q1_020-204.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{79}{Q258; One correct option}
+\noindent Which of the following is correct with respect to R2-score?
+
+\begin{options}
+  \item{} R2 score is always positive and it may go up to infinity.
+  \item{} R2 score is always positive, but it ranges between 0 and 1 only.
+  \item{} R2 score can be negative. That happens if our model is worse than the mean model.
+  \item{} R2 score can be negative. That happens if the mean model is worse than our model.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{80}{Q260; One correct option}
+\noindent Consider the following code block:
+
+\centredimg{389.2pt}{n_2023Jan_an_005-037.png}
+\noindent What will be the value of the ‘count’?
+
+\begin{options}
+  \item{} 20
+  \item{} 30
+  \item{} 45
+  \item{} 15
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{81}{Q261; One correct option}
+\noindent Consider the following code block:
+
+\blockimg{445.0pt}{n_2023Jan_an_006-043.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{88.5pt}{n_2023Jan_an_006-045.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{81.8pt}{n_2023Jan_an_006-047.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{83.2pt}{n_2023Jan_an_006-050.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{85.5pt}{n_2023Jan_an_007-052.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{96.0pt}{n_2023Jan_an_007-054.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (FN)}
+\begin{qblock}
+\qhead{82}{Q257; One correct option}
+\noindent Consider the following code block:
+
+\blockimg{439.6pt}{n_2023Jan_fn_004-028.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{117.8pt}{n_2023Jan_fn_004-030.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{126.0pt}{n_2023Jan_fn_004-032.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{119.2pt}{n_2023Jan_fn_004-034.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{117.0pt}{n_2023Jan_fn_004-037.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{83}{Q258; One correct option}
+\noindent Which of the following sklearn classes will be the most suitable for examining the effect of the number of samples on the training and testing errors?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{291.8pt}{n_2023Jan_fn_005-039.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{279.8pt}{n_2023Jan_fn_005-041.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{288.0pt}{n_2023Jan_fn_005-043.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{282.8pt}{n_2023Jan_fn_005-046.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{84}{Q275; One or more correct options}
+\noindent Consider the following code block with respect to some dataset contained in X and y.
+
+\blockimg{445.0pt}{n_2023Jan_fn_019-178.png}
+
+\begin{options}
+  \item{} \inlineimg{21.8pt}{n_2023Jan_fn_019-181.png}
+  \item{} \inlineimg{47.2pt}{n_2023Jan_fn_019-183.png}
+  \item{} \inlineimg{127.5pt}{n_2023Jan_fn_019-185.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{153.8pt}{n_2023Jan_fn_019-188.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{85}{Q289; Numerical answer}
+\noindent What will be the output of the following code?:
+
+\centredimg{273.0pt}{n_2023Jan_fn_027-277.png}
+
+\srcans{0.85 to 0.95}
+\end{qblock}
+\newpage
+\examheading{2023 Jan-Term Quiz-2}
+\begin{qblock}
+\qhead{86}{Q181; One correct option}
+\noindent What might be the possible output of the following code:
+
+\centredimg{336.0pt}{n_2023Jan_q2_007-053.png}
+
+\begin{options}
+  \item{} 0.00
+  \item{} 0.50
+  \item{} 0.72
+  \item{} 1.00
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Feb26 Quiz-1}
+\begin{qblock}
+\qhead{87}{Q203; One correct option}
+\noindent Consider the following code where X\_train, y\_train is the training data. X\_test, y\_test is the test data.
+
+\blockimg{421.1pt}{n_2023Jan_q1_009-060.png}
+\noindent Which evaluation metric will be contained in the ‘score’?
+
+\begin{options}
+  \item{} mean\_squared\_error
+  \item{} mean\_absolute\_error
+  \item{} R2\_score
+  \item{} Accuracy
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{88}{Q207; One correct option}
+\noindent For a dataset with 1000 data points and 100 features, the following code will generate how many models during execution?
+
+\noindent \textbf{Note:} X is the feature matrix and y is the target vector.
+
+\centredimg{362.2pt}{n_2023Jan_q1_014-091.png}
+
+\begin{options}
+  \item{} 1000
+  \item{} 100
+  \item{} 99
+  \item{} 999
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{89}{Q208; One correct option}
+\noindent Consider the following cross-validation strategy:
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023Jan_q1_014-097.png}
+
+\noindent Assume we apply this strategy to some data set. Which of the following options is/are correct?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{311.2pt}{n_2023Jan_q1_014-099.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{339.8pt}{n_2023Jan_q1_014-101.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023Jan_q1_015-103.png}
+  \item{} \inlineimg{87.8pt}{n_2023Jan_q1_015-106.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{90}{Q209; One correct option}
+\noindent Which of the following code is correct if we want the mean absolute error to be minimized during the computation of cross\_val\_score?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{384.0pt}{n_2023Jan_q1_015-108.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{359.2pt}{n_2023Jan_q1_015-110.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{358.5pt}{n_2023Jan_q1_015-113.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{326.2pt}{n_2023Jan_q1_015-115.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{91}{Q216; One or more correct options}
+\noindent [MSQ] Which of the following will produce constantly reducing learning rates?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{407.2pt}{n_2023Jan_q1_020-165.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{419.2pt}{n_2023Jan_q1_020-168.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{406.5pt}{n_2023Jan_q1_020-170.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{400.5pt}{n_2023Jan_q1_020-173.png}
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{92}{Q197; Numerical answer}
+\noindent The output of the following block of code will be:
+
+\centredimg{367.5pt}{n_2022Sep_an_011-109.png}
+
+\srcans{4}
+\end{qblock}
+\begin{qblock}
+\qhead{93}{Q199; Numerical answer}
+\noindent Enter the output (up to 2 decimal points) for the following block of code.
+
+\centredimg{387.8pt}{n_2022Sep_an_013-111.png}
+
+\srcans{0.75}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{94}{Q201; One correct option}
+\noindent The correct code block or blocks to set adaptive learning rate while using SGDRegressor will be:
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_fn_014-135.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_fn_014-137.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{413.2pt}{n_2022Sep_fn_014-140.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_fn_014-142.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{95}{Q209; Numerical answer}
+\noindent The output of the following block of code will be:
+
+\centredimg{360.8pt}{n_2022Sep_fn_020-179.png}
+
+\srcans{6}
+\end{qblock}
+\begin{qblock}
+\qhead{96}{Q210; Numerical answer}
+\noindent Enter the output (up to 2 decimal points) for the following block of code.
+
+\centredimg{388.5pt}{n_2022Sep_fn_020-180.png}
+
+\srcans{0.75}
+\end{qblock}
+\newpage
+\examheading{2022 Sep-Term Quiz-2}
+\begin{qblock}
+\qhead{97}{Q212; One correct option}
+\blockimg{445.0pt}{n_2022Sep_q2_004-018.png}
+
+\begin{options}
+  \item{} array([0.5, 0.5, 0.5, 0.5])
+  \item{} SyntaxError:’j’ is a complex number, hence DummmyClassifier failed
+  \item{} array([0, 0, 0, 0])
+  \item{} array([1, 1, 1, 1])
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{98}{Q214; One correct option}
+\blockimg{445.0pt}{n_2022Sep_q2_005-030.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{81.8pt}{n_2022Sep_q2_005-033.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{79.5pt}{n_2022Sep_q2_005-035.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{80.2pt}{n_2022Sep_q2_005-037.png}
+  \item{} \inlineimg{109.5pt}{n_2022Sep_q2_005-039.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{99}{Q216; One correct option}
+\blockimg{445.0pt}{n_2022Sep_q2_006-046.png}
+
+\begin{options}
+  \item{} 0.75
+  \item{} 0.375
+  \item{} 0.612
+  \item{} 2.839
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2022 Oct16 Quiz-1}
+\begin{qblock}
+\qhead{100}{Q199; One correct option}
+\noindent Go through the code snippet given below and mark the correct output.
+
+\centredimg{349.5pt}{n_2022Sep_q1_010-094.png}
+
+\begin{options}
+  \item{} 1
+  \item{} 3.5
+  \item{} 5
+  \item{} 25
+  \item{} 4
+  \item{} 12.75
+\end{options}
+\srcans{F}
+\end{qblock}
+\begin{qblock}
+\qhead{101}{Q200; One correct option}
+\noindent Go through the code snippet given below and mark the correct output.
+
+\centredimg{273.0pt}{n_2022Sep_q1_011-102.png}
+
+\begin{options}
+  \item{} 0.61
+  \item{} 0.83
+  \item{} 0.91
+  \item{} 1
+  \item{} -3
+  \item{} 2
+\end{options}
+\srcans{E}
+\end{qblock}
+\begin{qblock}
+\qhead{102}{Q202; One correct option}
+\noindent Which of the following code blocks will correctly take the learning rate as ‘invscaling’ ?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_012-121.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_012-123.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022Sep_q1_012-126.png}
+  \item{} \inlineimg{81.8pt}{n_2022Sep_q1_012-128.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{103}{Q205; Numerical answer}
+\noindent Enter the correct output of the following code block.
+
+\blockimg{445.0pt}{n_2022Sep_q1_014-142.png}
+
+\srcans{8}
+\end{qblock}
+\begin{qblock}
+\qhead{104}{Q206; One correct option}
+\noindent Go through the code snippet given below and answer the given subquestions.
+
+\blockimg{445.0pt}{n_2022Sep_q1_015-143.png}
+\noindent Which of the following options will be the output of the given code?
+
+\begin{options}
+  \item{} array([ 0.02645639, -0.09121131, 0.09350173, 0.11821129])
+  \item{} [-0.05102706 0.11483443 -0.01544466 0.04813268 0.05634579]
+  \item{} array([-0.22622766, -0.0, -0.0])
+  \item{} Given code will return an error because the data-set is not given.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{105}{Q246; One correct option}
+\noindent Which of the following options is the correct output of the following block of code?
+
+\centredimg{361.5pt}{n_2022May_fn_009-081.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{163.5pt}{n_2022May_fn_009-084.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{165.0pt}{n_2022May_fn_009-086.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{164.2pt}{n_2022May_fn_009-088.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{167.2pt}{n_2022May_fn_009-090.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{106}{Q247; One correct option}
+\noindent Which of the following options is the correct method to shuffle training data after each epoch in SGDRegressor?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{354.8pt}{n_2022May_fn_010-093.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{357.8pt}{n_2022May_fn_010-095.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_fn_010-097.png}
+  \item{} \inlineimg{89.2pt}{n_2022May_fn_010-099.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{107}{Q248; One correct option}
+\noindent Which of the following options represent the correct output of the following block of code?
+
+\centredimg{390.0pt}{n_2022May_fn_010-100.png}
+
+\begin{options}
+  \item{} array([9.])
+  \item{} array([10.])
+  \item{} array([11.])
+  \item{} SyntaxError: unexpected EOF while parsing
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{108}{Q251; One correct option}
+\noindent What operation does the following code implement?
+
+\blockimg{428.8pt}{n_2022May_fn_012-122.png}
+
+\begin{options}
+  \item{} It will perform linear regression on the given data.
+  \item{} It will generate synthetic regression data.
+  \item{} It will generate synthetic classification data.
+  \item{} It will perform classification on the given data.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{109}{Q261; One correct option}
+\noindent Which of the following options is the correct output of the following block of code?
+
+\centredimg{344.2pt}{n_2022May_fn_019-193.png}
+
+\begin{options}
+  \item{} array([2.25, 2.25, 2.25])
+  \item{} array([1., 1., 1.])
+  \item{} array([2., 2., 2.])
+  \item{} DummyRegressor()
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{110}{Q266; Numerical answer}
+\noindent Calculate the coefficient of determination (\emph{R}\emph{2}) [up to 1 decimal point] based on the following block of code.
+
+\centredimg{278.2pt}{n_2022May_fn_023-224.png}
+
+\srcans{-0.05 to 0.05}
+\end{qblock}
+\newpage
+\examheading{2022 July10 Quiz-2}
+\begin{qblock}
+\qhead{111}{Q194; One correct option}
+\blockimg{445.0pt}{n_2022May_q2_006-045.png}
+
+\begin{options}
+  \item{} 0.65
+  \item{} 0.73
+  \item{} 0.37
+  \item{} None of these
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 Jun05 Quiz-1}
+\begin{qblock}
+\qhead{112}{Q200; One or more correct options}
+\noindent The correct code block or blocks to set adaptive learning rate while using SGDRegressor will be-
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_005-035.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_005-038.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_005-041.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q1_005-043.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{113}{Q207; One correct option}
+\centredimg{396.8pt}{n_2022May_q1_009-084.png}
+
+\begin{options}
+  \item{} -3
+  \item{} 3
+  \item{} -2
+  \item{} 2
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{114}{Q208; One correct option}
+\blockimg{445.0pt}{n_2022May_q1_010-090.png}
+
+\begin{options}
+  \item{} 0.789
+  \item{} 0.948
+  \item{} 0.922
+  \item{} 0.824
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{115}{Q209; One correct option}
+\centredimg{350.2pt}{n_2022May_q1_011-096.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{260.2pt}{n_2022May_q1_011-098.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{259.5pt}{n_2022May_q1_011-100.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{239.2pt}{n_2022May_q1_011-102.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{243.0pt}{n_2022May_q1_011-105.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{116}{Q214; Numerical answer}
+\centredimg{360.0pt}{n_2022May_q1_014-132.png}
+\noindent \textbf{NOTE:} Enter your answer to the nearest integer.
+
+\srcans{3}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{117}{Q286; One correct option}
+\noindent For inverse scaling learning rate in SGDRegressor, if \emph{$\eta$}0 = 5, power\_t = 3, then the learning rate in 5 \emph{th} iteration will be
+
+\begin{options}
+  \item{} \inlineimg{24.8pt}{n_2022Jan_fn_004-025.png}
+  \item{} \inlineimg{24.0pt}{n_2022Jan_fn_004-028.png}
+  \item{} \inlineimg{22.5pt}{n_2022Jan_fn_004-030.png}
+  \item{} \inlineimg{20.2pt}{n_2022Jan_fn_004-032.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{118}{Q287; One correct option}
+\noindent Consider following code snippet:
+
+\centredimg{315.0pt}{n_2022Jan_fn_004-033.png}
+\noindent How many folds are used to obtain cross validated performance measure using KFold cross validation?
+
+\begin{options}
+  \item{} In each run, it uses 4 folds for training and 1 for evaluation
+  \item{} In each run, it uses 2 folds for training and 2 for evaluation
+  \item{} In each run, it uses 1 fold for training and 3 for evaluation
+  \item{} In each run, it uses 4 folds for training and none for evaluation
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{119}{Q317; Numerical answer}
+\noindent The calculated ’explained variance score’ for the following block of code will be
+
+\centredimg{377.2pt}{n_2022Jan_fn_025-233.png}
+\noindent \textbf{NOTE:} Enter your answer in one decimal place.
+
+\srcans{-3.0}
+\end{qblock}
+\newpage
+\examheading{2022 Jan-Term Quiz-1}
+\begin{qblock}
+\qhead{120}{Q185; One correct option}
+\noindent Which of the following is/are NOT a metric for regression?
+
+\begin{options}
+  \item{} Mean Absolute Error
+  \item{} \emph{R}2 score
+  \item{} \emph{F}1 score
+  \item{} Mean Squared Error
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{121}{Q190; One correct option}
+\noindent Based on the following statements, select the correct option.
+
+\noindent I. For a very large dataset, it is better to employ LinearRegressor over SGDRegressor. II. SGDRegressor solves the normal equation to calculate the value of unknown parameters.
+
+\begin{options}
+  \item{} Statement I is true, Statement II is true, Statement II is a correct explanation for statement I.
+  \item{} Statement I is true, Statement II is true, Statement II is not a correct explanation for statement I.
+  \item{} Statement I is true, Statement II is false.
+  \item{} Statement I and II are false.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{122}{Q195; One correct option}
+\blockimg{423.4pt}{n_2022Jan_q1_008-079.png}
+
+\begin{options}
+  \item{} It transforms the original feature vector X into a new feature vector so that all values fall within range [0, 1].
+  \item{} It transforms the original feature vector X into a new feature vector so that all values fall within range [$-$1, 1].
+  \item{} It will fit the linear regression model on the transformed data using normal equation.
+  \item{} It will fit the linear regression model on the transformed data using iterative optimization.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{123}{Q200; One or more correct options}
+\noindent Select the correct options regarding SGDRegressor:
+
+\begin{options}
+  \item{} With every SGD iteration, the loss steadily decreases.
+  \item{} More iterations require more computational time.
+  \item{} The tol(error tolerance) parameter restricts the number of iterations performed.
+  \item{} Training error might actually increase while performing SGD iterations.
+\end{options}
+\srcans{B, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{124}{Q202; One or more correct options}
+\centredimg{372.0pt}{n_2022Jan_q1_011-125.png}
+
+\begin{options}
+  \item{} validation score does not improve by at least 10$-$3 for 5 consecutive epochs.
+  \item{} validation score does not improve by at least 10$-$3 for the first epoch.
+  \item{} after at most 500 iterations.
+  \item{} after exactly 5 iterations.
+\end{options}
+\srcans{A, C}
+\end{qblock}

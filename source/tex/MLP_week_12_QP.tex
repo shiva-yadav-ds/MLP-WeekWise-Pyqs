@@ -1,0 +1,1204 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q7; One correct option}
+\noindent A matrix-factorization recommender is set up on MovieLens-100k as follows:
+
+\blockimg{445.0pt}{n_2026May_an_005-042.png}
+\noindent Which of the following statements is \textbf{TRUE}?
+
+\begin{options}
+  \item{} Evaluating the expression \inlineimg{39.8pt}{n_2026May_an_005-044.png} returns the full predicted-rating matrix, of shape \inlineimg{81.8pt}{n_2026May_an_005-045.png}.
+  \item{} The model has \hfil\penalty0\hfilneg \inlineimg{179.2pt}{n_2026May_an_005-048.png} trainable parameters.
+  \item{} Increasing \inlineimg{81.8pt}{n_2026May_an_005-050.png} reduces the risk of overfitting on the sparse rating matrix.
+  \item{} The predicted rating of user \inlineimg{12.0pt}{n_2026May_an_005-052.png} for item \inlineimg{12.0pt}{n_2026May_an_005-053.png} is the cosine similarity between \inlineimg{33.0pt}{n_2026May_an_005-054.png} and \inlineimg{33.0pt}{n_2026May_an_005-055.png}.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{2}{Q8; One correct option}
+\noindent Which statement correctly pairs each test's null hypothesis with its decision rule?
+
+\begin{options}
+  \item{} ADF: H0 = non-stationary, conclude stationary if p < 0.05. KPSS: H0 = (trend) stationary, conclude non-stationary if p < 0.05.
+  \item{} ADF: H0 = stationary, conclude non-stationary if p < 0.05. KPSS: H0 = non- stationary, conclude stationary if p < 0.05.
+  \item{} Both ADF and KPSS have H0 = non-stationary; both conclude stationary when p < 0.05.
+  \item{} Both ADF and KPSS have H0 = stationary; both conclude non-stationary when p < 0.05.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{3}{Q13; Numerical answer}
+\noindent A K-Means algorithm has a cluster centroid:
+
+\noindent C=(6,6) During the next iteration, a new data point:
+
+\noindent (10,10)
+
+\noindent is assigned to this cluster.
+
+\noindent Before the update step, this cluster contained 4 data points. The individual points are not available, but the centroid of the cluster before adding the new point was:
+
+\noindent (6,6)
+
+\noindent After adding the new point and performing the centroid update step, the new centroid becomes:
+
+\noindent (6.8,6.8)
+
+\noindent What is the sum of the coordinates of the original 4 data points combined?
+
+\srcans{48}
+\end{qblock}
+\begin{qblock}
+\qhead{4}{Q16; Numerical answer}
+\noindent What is the output of the print statement in the given code? Enter an integer
+
+\centredimg{279.0pt}{n_2026May_an_010-067.png}
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q21; One or more correct options}
+\noindent Which of the following statements comparing \textbf{STL} decomposition with \textbf{classical} \inlineimg{130.5pt}{n_2026May_an_014-108.png} are correct?
+
+\begin{options}
+  \item{} STL can adapt to a seasonal pattern whose shape changes slowly over time, whereas classical decomposition assumes a fixed seasonal component.
+  \item{} STL, being based on LOESS smoothing, is more robust to outliers than classical decomposition.
+  \item{} Classical decomposition supports only additive models, while STL supports both additive and multiplicative models.
+  \item{} Classical \inlineimg{130.5pt}{n_2026May_an_014-116.png} can be run in either additive or multiplicative mode.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{6}{Q23; One or more correct options}
+\noindent Consider the following code:
+
+\centredimg{383.2pt}{n_2026May_an_015-124.png}
+\noindent Select the correct statements:
+
+\begin{options}
+  \item{} The algorithm starts by selecting two random centroids and iteratively updates them.
+  \item{} The algorithm initially treats every point as a separate cluster and repeatedly merges clusters based on the complete linkage criterion.
+  \item{} The final labels represent the two groups formed after cutting the dendrogram to obtain two clusters.
+  \item{} Changing n\_clusters=2 to n\_clusters=3 will change the entire merging process from the first step.
+  \item{} The output labels will always be [0,0,0,1,1] because the first three points are closer to each other.
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{7}{Q28; One correct option}
+\noindent After training a KMeans clustering algorithm on a dataset we find a data point is sitting exactly on or extremely close to the decision boundary between two neighboring clusters.
+
+\noindent Which of the following values will the silhouette score be close / equal to?
+
+\begin{options}
+  \item{} 1
+  \item{} 0
+  \item{} -1
+  \item{} infinity
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{8}{Q30; Numerical answer}
+\noindent Consider the following \textbf{item–user} rating matrix (rows = items, columns = users; a \inlineimg{12.0pt}{n_2026May_an_019-166.png} means \emph{not} \emph{rated}):
+
+\blockimg{445.0pt}{n_2026May_an_019-167.png}
+\noindent Using \textbf{item–item collaborative filtering}, the predicted score for an item the user has not rated is
+
+\centredimg{334.5pt}{n_2026May_an_019-168.png}
+\noindent where \inlineimg{25.5pt}{n_2026May_an_019-169.png} are the cosine similarities of the target item to the items the user \textbf{has} rated, and \inlineimg{39.8pt}{n_2026May_an_019-170.png} are the corresponding ratings by that user. Predict the rating that user \textbf{U4} would give to item \textbf{I4}. (Answer up to 2 decimals.)
+
+\srcans{4.50 to 4.65}
+\end{qblock}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\begin{qblock}
+\qhead{9}{Q5; One correct option}
+\noindent Four data points are given: A=(1,1), B=(2,2), C=(8,8), D=(10,10) A hierarchical agglomerative clustering algorithm using single linkage and Euclidean distance is applied. Initially, each point is considered as an individual cluster. Which two clusters will be merged in the first step?
+
+\begin{options}
+  \item{} A and B
+  \item{} C and D
+  \item{} A and D
+  \item{} B and C
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{10}{Q6; One correct option}
+\noindent A genre-based content recommender uses the 19 one-hot genre columns of each movie:
+
+\blockimg{445.0pt}{n_2026May_fn_004-029.png}
+\noindent Which of the following statements is TRUE?
+
+\begin{options}
+  \item{} With \inlineimg{109.5pt}{n_2026May_fn_004-031.png}, the \inlineimg{67.5pt}{n_2026May_fn_004-032.png} returned by \inlineimg{75.0pt}{n_2026May_fn_004-033.png} are cosine \emph{similarities} lying in \inlineimg{54.0pt}{n_2026May_fn_004-034.png}.
+  \item{} \inlineimg{102.8pt}{n_2026May_fn_004-037.png} is used instead of \inlineimg{18.8pt}{n_2026May_fn_004-038.png} because the nearest neighbour of any movie is the movie itself, which is then dropped via `indices.flatten()[1:]
+  \item{} Because the genre vectors are binary, two movies that share no genre still receive a positive cosine similarity.
+  \item{} Fitting \inlineimg{116.2pt}{n_2026May_fn_005-041.png} on the genre vectors additionally requires the user–item ratings matrix.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{11}{Q24; One correct option}
+\noindent Consider the following code:
+
+\blockimg{445.0pt}{n_2026May_fn_015-122.png}
+\noindent Assuming the all the models are trained on the same dataset, which of the models is likely to converge the slowest?
+
+\begin{options}
+  \item{} model1
+  \item{} model2
+  \item{} model3
+  \item{} code sinppet for model3 is incorrect
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{12}{Q25; One correct option}
+\noindent A monthly airline-passenger series shows seasonal swings that grow \textbf{larger} as the overall level of the series rises over the years. It is decomposed as:
+
+\blockimg{424.2pt}{n_2026May_fn_016-128.png}
+\noindent Which value should fill the blank, and for which reason?
+
+\begin{options}
+  \item{} \inlineimg{75.0pt}{n_2026May_fn_016-130.png}, because the trend is increasing over time.
+  \item{} \inlineimg{116.2pt}{n_2026May_fn_016-133.png}, because the seasonal amplitude scales with the level of the series.
+  \item{} \inlineimg{75.0pt}{n_2026May_fn_016-135.png}, because \inlineimg{130.5pt}{n_2026May_fn_016-136.png} only supports additive seasonality.
+  \item{} \inlineimg{116.2pt}{n_2026May_fn_016-138.png}, because the residual component must always sum to zero.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{13}{Q28; One or more correct options}
+\noindent A company uses K-Means clustering to divide its customers into 4 groups based on their purchasing behavior. After training the model, the data science team observes the following:
+
+\noindent Two different runs of K-Means on the same dataset produce different customer groups. One cluster contains customers that are much farther away from their assigned cluster center compared to other clusters.
+
+\noindent Which of the following statements are most likely to explain these observations?
+
+\begin{options}
+  \item{} K-Means can converge to different solutions because the initial placement of cluster centroids can affect the final clusters.
+  \item{} The cluster with customers far from its centroid may indicate that the chosen value of K does not represent the natural grouping structure of the data.
+  \item{} K-Means guarantees finding the globally optimal clustering solution regardless of initialization.
+  \item{} K-Means assigns clusters by maximizing the distance between points within the same cluster.
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{14}{Q29; One or more correct options}
+\noindent Identify which of the following lines (marked in comments) contain errors in the given code snippet:
+
+\blockimg{445.0pt}{n_2026May_fn_019-159.png}
+
+\begin{options}
+  \item{} Line1
+  \item{} Line2
+  \item{} Line3
+  \item{} Line4
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{15}{Q30; Numerical answer}
+\noindent Consider the following \textbf{user–item} rating matrix (rows = users, columns = items; a \inlineimg{12.0pt}{n_2026May_fn_019-166.png} means \emph{not} \emph{rated}):
+
+\blockimg{445.0pt}{n_2026May_fn_019-167.png}
+\noindent Using \textbf{user–user collaborative filtering}, the predicted rating is
+
+\centredimg{362.2pt}{n_2026May_fn_020-168.png}
+\noindent taken over the users who \textbf{have} rated the target item, where \inlineimg{25.5pt}{n_2026May_fn_020-169.png} is the similarity of those users to the target user and \inlineimg{54.0pt}{n_2026May_fn_020-170.png} are their ratings of that item. Predict the rating that user \textbf{U4} would give to item \textbf{I5}. (Answer up to 2 decimals.)
+
+\srcans{3.80 to 3.90}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\begin{qblock}
+\qhead{16}{Q3; One correct option}
+\noindent Consider the following time series analysis code:
+
+\centredimg{341.2pt}{n_2026Jan_an_003-012.png}
+\noindent In the above code, what is the primary role of the parameter d=1 in order=(1,1,1)?
+
+\begin{options}
+  \item{} It controls the number of lag observations in the model
+  \item{} It represents the number of times the data is differenced
+  \item{} It defines the size of the moving average window
+  \item{} It determines the forecast horizon
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{17}{Q8; One or more correct options}
+\noindent Consider the following code snippet:
+
+\blockimg{445.0pt}{n_2026Jan_an_006-038.png}
+\noindent Which of the following statements are true?
+
+\begin{options}
+  \item{} If the model reaches convergence in under 20 iterations, it is guaranteed that every data point is mapped to its nearest centroid.
+  \item{} The value for number of clusters is a hyperparameter that can be validated using a silhouette score or the elbow method.
+  \item{} The algorithm will execute a total of 20 independent runs using different starting centroid seed
+  \item{} The initialization process will select 9 data points entirely at random to serve as the starting centroids.
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{18}{Q10; One correct option}
+\noindent Consider a time series dataset representing monthly inflation rates in an economy. Before fitting an ARIMA model, a researcher decides to check whether the series is stationary using the adfuller() function from the statsmodels library. The primary objective of performing this test is to determine whether:
+
+\begin{options}
+  \item{} The time series contains autocorrelation across multiple lags
+  \item{} The time series exhibits heteroscedastic variance over time
+  \item{} The time series possesses a unit root indicating non-stationarity
+  \item{} The time series follows a normal distribution suitable for ARIMA modeling
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{19}{Q17; One correct option}
+\noindent Which of the following codes would produce a metric to compare the semantic similarity of words?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{225.0pt}{n_2026Jan_fn_013-108.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{292.5pt}{n_2026Jan_fn_013-112.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2026Jan_fn_013-115.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{300.8pt}{n_2026Jan_fn_013-118.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{20}{Q26; One or more correct options}
+\noindent Which of the following statements regarding Hierarchical Agglomerative Clustering are true?
+
+\begin{options}
+  \item{} Agglomerative Clustering is a bottom-up approach that merges clusters based on linkage criteria
+  \item{} While merging, if the linkage criterion is set to 'complete', the average of the distances of each observation of the two clusters is considered
+  \item{} In general, metrics such as "manhattan", "cosine", "euclidean" can be used to compute the linkage
+  \item{} A valid metric must follow specific properties such as being non-negative, symmetric and satisfying the triangle inequality
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (AN)}
+\begin{qblock}
+\qhead{21}{Q2; One correct option}
+\noindent The function in is used to test: adfuller() statsmodels
+
+\begin{options}
+  \item{} Whether a time series has seasonal patterns
+  \item{} Whether a time series is stationary
+  \item{} Whether the data follows a normal distribution
+  \item{} Whether the variance of the data changes over time
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{22}{Q3; One correct option}
+\centredimg{357.0pt}{n_2025Sep_an_002-011.png}
+\noindent What will typically happen if \textbf{series\_with\_nans} contains NaNs (null values) ?
+
+\begin{options}
+  \item{} statsmodels will automatically impute NaNs and fit silently.
+  \item{} fit() will raise an error or drop NaNs depending on the estimator; user should handle NaNs beforehand.
+  \item{} NaNs are treated as zeros.
+  \item{} The model will only use the NaN values to estimate variance.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{23}{Q4; One correct option}
+\noindent A newly launched movie has no ratings, but metadata such as genre, cast, and director is available. Which algorithm can still recommend it?
+
+\begin{options}
+  \item{} User-based Collaborative Filtering
+  \item{} Item-based Collaborative Filtering
+  \item{} Content-based filtering
+  \item{} Matrix factorization without regularization
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{24}{Q5; One correct option}
+\noindent Performing singular value decomposition on a user-item matrix aims to:
+
+\begin{options}
+  \item{} Increase sparsity
+  \item{} Reduce dimensionality
+  \item{} Delete user history
+  \item{} Improve data imbalance
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q12; Numerical answer}
+\noindent Compute cosine similarity for the two items which have feature vectors as given below (rounded to 2 decimals).
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{157.5pt}{n_2025Sep_an_007-047.png}
+
+\srcans{0.25 to 0.29}
+\end{qblock}
+\begin{qblock}
+\qhead{26}{Q14; One correct option}
+\noindent Which of the following statements about Hierarchical Agglomerative Clustering is TRUE?
+
+\begin{options}
+  \item{} It starts with all data points in a single cluster and recursively splits them.
+  \item{} It requires the number of clusters to be specified before training.
+  \item{} It repeatedly merges the two closest clusters until a stopping condition is met.
+  \item{} It updates cluster centroids after each merge.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{27}{Q23; One correct option}
+\noindent You are using make\_blobs to generate synthetic data for clustering:
+
+\blockimg{445.0pt}{n_2025Sep_an_016-096.png}
+\noindent What will the output of the above clustering show?
+
+\begin{options}
+  \item{} One cluster containing all points.
+  \item{} It will raise an error since n\_samples is not divisible by centers
+  \item{} Two clusters, but not necessarily equal-sized; distribution of samples per cluster may vary.
+  \item{} Two clusters with exactly 4 points each.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{28}{Q31; One correct option}
+\noindent You are given a dataset where each row represents a customer using two numerical features. You apply K-means clustering with K=3 clusters using the following code:
+
+\blockimg{445.0pt}{n_2025Sep_an_022-140.png}
+\noindent What does the variable \textbf{labels} represent after the model is fitted?
+
+\begin{options}
+  \item{} The values of the input features used for clustering.
+  \item{} The cluster index assigned to each data point.
+  \item{} The total number of clusters formed.
+  \item{} The coordinates of the cluster centroids.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{29}{Q16; One correct option}
+\noindent If for the following code, which of the option is correct at the 5\% level? pval = 0.03
+
+\centredimg{357.0pt}{n_2025Sep_fn_013-074.png}
+
+\begin{options}
+  \item{} Series is non-stationary.
+  \item{} Series is stationary.
+  \item{} The series has trend.
+  \item{} The series is noise.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{30}{Q17; One correct option}
+\noindent You are given the following four implementations of cosine similarity in NumPy. Which function correctly computes cosine similarity?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{385.5pt}{n_2025Sep_fn_014-081.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{300.0pt}{n_2025Sep_fn_014-083.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Sep_fn_014-086.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Sep_fn_014-088.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{31}{Q18; One or more correct options}
+\noindent Which of the following can be used to evaluate the outputs of the K-Means algorithm?
+
+\begin{options}
+  \item{} Negative Mean Absolute Error
+  \item{} Silhoutte Score
+  \item{} F1 Score
+  \item{} R2 Score
+  \item{} Inertia
+\end{options}
+\srcans{B, E}
+\end{qblock}
+\begin{qblock}
+\qhead{32}{Q23; One correct option}
+\noindent You are using to forecast a time series. Which of the following represents the correct statsmodels sequence of code to define an model, train it, and view the results? ARIMA
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{270.0pt}{n_2025Sep_fn_017-116.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{270.0pt}{n_2025Sep_fn_017-119.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{270.0pt}{n_2025Sep_fn_017-121.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{270.0pt}{n_2025Sep_fn_017-123.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{33}{Q25; One correct option}
+\noindent Which of the following is required for user-based collaborative filtering?
+
+\begin{options}
+  \item{} User–item interaction matrix
+  \item{} Item content features
+  \item{} User features (e.g. age, gender etc.)
+  \item{} Image embeddings
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{34}{Q26; Numerical answer}
+\noindent Compute cosine similarity for the two items which have feature vectors as given below(rounded to 2 decimals).
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{157.5pt}{n_2025Sep_fn_019-134.png}
+
+\srcans{0.61 to 0.65}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (AN)}
+\begin{qblock}
+\qhead{35}{Q7; One correct option}
+\noindent Which of the following statements about the Augmented Dickey-Fuller (ADF) test is correct?
+
+\begin{options}
+  \item{} The test is used to detect seasonality in a time series
+  \item{} A low p-value (e.g., < 0.05) indicates the time series is non-stationary
+  \item{} The test’s null hypothesis is that the time series is stationary
+  \item{} A low p-value (e.g., < 0.05) indicates the time series is stationary
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q10; One correct option}
+\blockimg{445.0pt}{n_2025May_an_006-063.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{340.5pt}{n_2025May_an_006-066.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{321.0pt}{n_2025May_an_006-068.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{359.2pt}{n_2025May_an_006-070.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{363.8pt}{n_2025May_an_006-072.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{341.2pt}{n_2025May_an_006-074.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{37}{Q11; One correct option}
+\noindent Which of the following best describes the components of a time series in a classical multiplicative decomposition model?
+
+\begin{options}
+  \item{} The series is a product of a trend component and an error component only
+  \item{} The series is a sum of a trend component, a seasonal component, and a cyclical component
+  \item{} The series is a product of a trend component, a seasonal component, and an error component
+  \item{} The series is a sum of a trend component, a seasonal component, and a error component
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{38}{Q16; One or more correct options}
+\blockimg{445.0pt}{n_2025May_an_009-121.png}
+
+\begin{options}
+  \item{} The elbow method involves plotting the number of clusters against the inertia and identifying a point where the decrease in inertia slows down.
+  \item{} The elbow point represents the cluster count beyond which additional clusters do not significantly improve the model fit.
+  \item{} The metric used in the elbow method is the silhouette score.
+  \item{} The elbow point is always the smallest number of clusters in the plot.
+  \item{} The elbow method may sometimes be inconclusive if no clear bend is visible in the curve.
+\end{options}
+\srcans{A, B, E}
+\end{qblock}
+\begin{qblock}
+\qhead{39}{Q25; Numerical answer}
+\blockimg{445.0pt}{n_2025May_an_015-187.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent Calculate and enter the value of \textbf{X} (truncated to two decimal places).
+
+\srcans{0.97 to 0.99}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q26; Numerical answer}
+\noindent Calculate and enter the value of \textbf{Y} (truncated to two decimal places).
+
+\srcans{0.81 to 0.83}
+\end{qblock}
+\begin{qblock}
+\qhead{41}{Q27; Numerical answer}
+\centredimg{239.2pt}{n_2025May_an_016-188.png}
+
+\srcans{4.1 to 4.3}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{42}{Q174; One correct option}
+\noindent What is the primary function of the pandas.resample() method for a time series?
+
+\begin{options}
+  \item{} To convert a DataFrame to a series or vice versa.
+  \item{} To fill in missing values in the time series using various interpolation methods.
+  \item{} To change the frequency of the time series, such as converting daily data to monthly or monthly data to daily.
+  \item{} To perform statistical tests to check for stationarity in the time series.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{43}{Q177; One correct option}
+\noindent A time series with a clear upward trend and increasing variance over time is identified as non-stationary. Which two preprocessing steps are most likely required?
+
+\begin{options}
+  \item{} Min-Max scaling and seasonal decomposition
+  \item{} Imputing missing values and differencing
+  \item{} Log transformation and differencing
+  \item{} Standardization and moving average smoothing
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{44}{Q179; One correct option}
+\blockimg{445.0pt}{n_2025May_fn_006-070.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{370.5pt}{n_2025May_fn_006-073.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_006-075.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_006-077.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_006-079.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_007-081.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{45}{Q184; One or more correct options}
+\blockimg{445.0pt}{n_2025May_fn_009-133.png}
+
+\begin{options}
+  \item{} It helps determine the optimal number of clusters by plotting the number of clusters vs. inertia (within-cluster sum of squares).
+  \item{} The ”elbow point” is where adding more clusters yields a significantly larger reduction in inertia.
+  \item{} The ”elbow point” is where adding more clusters yields diminishing returns in reducing inertia.
+  \item{} It always produces a clear and unambiguous elbow point.
+  \item{} It can be visualized using a plot of number of clusters vs. distortion score.
+\end{options}
+\srcans{A, C, E}
+\end{qblock}
+\begin{qblock}
+\qhead{46}{Q194; Numerical answer}
+\blockimg{445.0pt}{n_2025May_fn_015-211.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{189.8pt}{n_2025May_fn_016-212.png}
+
+\srcans{0.97 to 0.99}
+\end{qblock}
+\begin{qblock}
+\qhead{47}{Q195; Numerical answer}
+\centredimg{196.5pt}{n_2025May_fn_016-213.png}
+
+\srcans{0.77 to 0.79}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q196; Numerical answer}
+\centredimg{193.5pt}{n_2025May_fn_016-214.png}
+
+\srcans{3.8 to 4.1}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (AN)}
+\begin{qblock}
+\qhead{49}{Q185; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_010-109.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_an_011-111.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{417.0pt}{n_2025Jan_an_011-113.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_an_011-115.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{405.0pt}{n_2025Jan_an_011-118.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{50}{Q191; One or more correct options}
+\noindent In top-down hierarchical clustering, clusters are recursively split until each data point is its own cluster. The choice of a distance metric plays a crucial role in determining the quality of clustering. Which of the following distance (similarity) metrics are commonly used in hierarchical clustering?
+
+\begin{options}
+  \item{} Euclidean Distance
+  \item{} Tree Distance
+  \item{} Centroid Distance
+  \item{} Minkowski Distance
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{51}{Q192; One or more correct options}
+\blockimg{445.0pt}{n_2025Jan_an_015-170.png}
+
+\begin{options}
+  \item{} \inlineimg{148.5pt}{n_2025Jan_an_015-173.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{414.0pt}{n_2025Jan_an_015-175.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{315.8pt}{n_2025Jan_an_015-178.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{172.5pt}{n_2025Jan_an_015-180.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (FN)}
+\begin{qblock}
+\qhead{52}{Q62; One or more correct options}
+\noindent In top-down (divisive) hierarchical clustering, clusters are recursively split until each data point is its own cluster. The choice of a distance metric plays a crucial role in determining the quality of clustering.
+
+\noindent Which of the following distance (similarity) metrics are commonly used in hierarchical clustering?
+
+\begin{options}
+  \item{} Euclidean Distance
+  \item{} Manhattan Distance
+  \item{} Jaccard Similarity
+  \item{} Cosine Distance
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{53}{Q340; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_006-067.png}
+
+\begin{options}
+  \item{} The total amount spent by each customer.
+  \item{} The cluster assignments indicating which group each customer belongs to.
+  \item{} The number of items purchased by each customer.
+  \item{} The centroid coordinates of the clusters formed.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{54}{Q349; One correct option}
+\centredimg{355.5pt}{n_2024Sep_an_011-133.png}
+
+\begin{options}
+  \item{} Outputs the number of iterations and the final silhouette score of the clusters.
+  \item{} Outputs the cluster labels for each data point and the maximum distance between clusters.
+  \item{} Outputs the coordinates of the cluster centroids and the number of points in each cluster.
+  \item{} Outputs the coordinates of the cluster centroids and the sum of squared distances of samples to their closest cluster center.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{55}{Q350; One correct option}
+\centredimg{318.8pt}{n_2024Sep_an_012-139.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{290.2pt}{n_2024Sep_an_012-141.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{243.8pt}{n_2024Sep_an_012-143.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_an_012-146.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{405.8pt}{n_2024Sep_an_012-148.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{56}{Q360; One or more correct options}
+\blockimg{425.7pt}{n_2024Sep_an_017-235.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{228.8pt}{n_2024Sep_an_017-238.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{205.5pt}{n_2024Sep_an_017-241.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{290.2pt}{n_2024Sep_an_017-244.png}
+  \item{} \inlineimg{111.0pt}{n_2024Sep_an_017-246.png}
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{57}{Q380; One correct option}
+\blockimg{434.2pt}{n_2024May_an_013-149.png}
+
+\begin{options}
+  \item{} Plotting the sum of the squared distances of samples to their closest cluster center
+  \item{} by Changing the distance metric for\textbf{KMeans}
+  \item{} By initialising clustering centroids very far from each other
+  \item{} All of these
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{58}{Q394; Numerical answer}
+\blockimg{445.0pt}{n_2024May_an_019-254.png}
+
+\srcans{180}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{59}{Q310; One correct option}
+\noindent How does agglomerative clustering handle outliers?
+
+\begin{options}
+  \item{} It ignores outliers during the clustering process.
+  \item{} It assigns outliers to the nearest cluster.
+  \item{} It creates separate clusters for outliers.
+  \item{} It removes outliers from the dataset before clustering.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{60}{Q311; One correct option}
+\noindent What is agglomerative clustering?
+
+\begin{options}
+  \item{} A hierarchical clustering technique that starts with each data point as its cluster and merges the closest clusters iteratively.
+  \item{} A method for partitioning data into a predefined number of clusters.
+  \item{} A clustering algorithm that uses centroids to iteratively assign data points to clusters.
+  \item{} A dimensionality reduction technique that projects data onto a lower- dimensional space.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{61}{Q312; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{405.8pt}{n_2024May_fn_011-112.png}
+
+\begin{options}
+  \item{} The distance between cluster centroids
+  \item{} The number of clusters formed
+  \item{} The within-cluster sum of squared distances
+  \item{} The silhouette coefficient
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{62}{Q317; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_015-159.png}
+
+\begin{options}
+  \item{} 5 centroids are randomly initialized 10 times
+  \item{} 10 centroids are randomly initialized 5 times
+  \item{} 5 samples in the dataset are selected as initialization point such that they are at least 10 units away from each other
+  \item{} 10 samples in the dataset are selected as initialization point such that they are at least 5 units away from each other
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{63}{Q323; One or more correct options}
+\noindent Which of the following are correct for \textbf{Kmeans} clustering algorithm?
+
+\begin{options}
+  \item{} It only finds spherical clusters.
+  \item{} The output of the algorithms depends upon initial cluster centroids.
+  \item{} It can automatically detect most appropriate value of\emph{k}.
+  \item{} None of these.
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{64}{Q260; One correct option}
+\noindent You’re working on a dataset containing customer purchase data, and you want to segment the customers into distinct groups based on their purchasing behavior. Each data point represents a customer and includes features like “Total Amount Spent” and “Number of Items Purchased.” Which algorithm is suitable for this scenario?
+
+\begin{options}
+  \item{} Linear Regression
+  \item{} Decision Tree
+  \item{} K-means Clustering
+  \item{} Support Vector Machine
+  \item{} None of these
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{65}{Q264; One correct option}
+\noindent What initialization method is best in KMeans to select initial cluster centroids?
+
+\begin{options}
+  \item{} Random initialization
+  \item{} K-means++ initialization
+  \item{} Hierarchical agglomerative initialization
+  \item{} Weighted initialization
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{66}{Q265; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_fn_011-096.png}
+
+\begin{options}
+  \item{} The distance between cluster centroids
+  \item{} The number of clusters formed
+  \item{} Sum of squared distances of samples to their closest cluster center.
+  \item{} The silhouette coefficient
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{67}{Q276; One or more correct options}
+\noindent Which of the following approaches is(are) helpful to find a good value for \emph{k} in \emph{k}$-$means clustering algorithm?
+
+\begin{options}
+  \item{} Plotting an Elbow curve.
+  \item{} Using classifiers before making clusters.
+  \item{} Plotting Silhouette coefficient for various values of\emph{k}.
+  \item{} Using k-fold cross validation
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{68}{Q181; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_007-046.png}
+
+\begin{options}
+  \item{} 4
+  \item{} 8
+  \item{} 12
+  \item{} 40
+  \item{} 44
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{69}{Q194; One or more correct options}
+\noindent Choose the correct statements.
+
+\begin{options}
+  \item{} Hierarchical agglomerative clustering does not need the initial number of clusters to group the data.
+  \item{} K-means clustering does not need the number of clusters to group the data.
+  \item{} K-means clustering can be agglomerative or divisive.
+  \item{} Hierarchical clustering can be agglomerative or divisive.
+  \item{} None of these
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{70}{Q200; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_022-213.png}
+
+\begin{options}
+  \item{} 0
+  \item{} 1
+  \item{} 5
+  \item{} 10
+  \item{} None of these
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{71}{Q184; One correct option}
+\noindent Which of the following is/are Clustering Method.
+
+\begin{options}
+  \item{} Connectivity-based Clustering
+  \item{} Centroids-based Clustering
+  \item{} Density-based Clustering
+  \item{} All of them
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{72}{Q185; One correct option}
+\noindent You’re working with a large image and want to group similarly coloured segments in the image together. No other information is provided with the image. Which of the following techniques will you use to accomplish the task?
+
+\begin{options}
+  \item{} Supervised learning
+  \item{} Unsupervised learning
+  \item{} Reinforcement learning
+  \item{} None of these
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{73}{Q192; One correct option}
+\noindent Which of the following code snippet can correctly plot the elbow graph for feature matrix X (k value is taken from 1 to 10)?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_014-118.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_014-120.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_015-123.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_015-125.png}
+  \item{} \inlineimg{83.2pt}{n_2023Sep_fn_015-127.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{74}{Q266; One correct option}
+\noindent You’re applying the K-means clustering algorithm to a dataset with a large number of data points. You decide to use the K-means++ initialization method for better convergence and clustering quality. What is the primary advantage of using K-means ++ initialization over random initialization?
+
+\begin{options}
+  \item{} K-means++ initialization guarantees finding the global optimum of the clustering solution.
+  \item{} K-means++ initialization speeds up the convergence of the algorithm.
+  \item{} K-means++ initialization reduces the number of clusters needed for accurate results.
+  \item{} K-means++ initialization helps avoid local optima during clustering.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{75}{Q281; One correct option}
+\noindent You’re evaluating the results of a clustering algorithm and you calculate the silhouette score for the clustering solution. The obtained silhouette score is -0.15. What can you infer from this silhouette score?
+
+\begin{options}
+  \item{} The clustering solution has well-defined and distinct clusters.
+  \item{} The silhouette score indicates a random distribution of data points across clusters.
+  \item{} The data points are equally spaced across clusters.
+  \item{} The clustering solution is flawed and the data points might be assigned to incorrect clusters.
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (FN)}
+\begin{qblock}
+\qhead{76}{Q242; One correct option}
+\noindent You’re working with a dataset of geographical locations and want to group similar locations together based on their distances. The dataset includes latitude and longitude coordinates for each location. Which linkage method would be most appropriate for this scenario?
+
+\begin{options}
+  \item{} Complete Linkage
+  \item{} Ward’s Linkage
+  \item{} Single Linkage
+  \item{} Average Linkage
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{77}{Q243; One correct option}
+\noindent You’re analyzing a dataset of customer transaction histories. Each transaction includes the purchase amount and timestamp. You want to identify groups of customers based on their spending behavior. Which clustering approach would be most appropriate for this scenario?
+
+\begin{options}
+  \item{} Distribution-based Clustering
+  \item{} Density-based Clustering
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{78}{Q269; One correct option}
+\noindent You’re working with a dataset of customer purchase behavior, including attributes “Total Amount Spent” and “Number of Items Purchased.” You decide to use K-means clustering to segment customers into groups based on these features. The following code snippet demonstrates the K-means clustering process:
+
+\blockimg{445.0pt}{n_2023May_fn_027-206.png}
+
+\begin{options}
+  \item{} The total amount spent by each customer.
+  \item{} The cluster assignments indicating which group each customer belongs to.
+  \item{} The number of items purchased by each customer.
+  \item{} The centroid coordinates of the clusters formed.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{79}{Q280; One correct option}
+\noindent Suppose that we have 10000 samples in a dataset. Suppose further we use the \emph{K} $-$ means algorithm to find clusters in the dataset. Then, the statement that K-Means algorithm always converges with zero inertia (or zero Sums Square Error) for some value of \emph{K} is
+
+\begin{options}
+  \item{} Always True
+  \item{} Always False
+  \item{} True, sometimes
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{80}{Q281; One correct option}
+\noindent Suppose that we use k-means clustering for a dataset having 100 samples. The initial centroids for \emph{k} clusters can be initialized in multiple ways. One such as way is shown below
+
+\blockimg{445.0pt}{n_2023Jan_an_022-186.png}
+
+\begin{options}
+  \item{} 20 centroids are randomly initialized 10 times
+  \item{} 10 centroids are randomly initialized 20 times
+  \item{} 20 samples in the dataset are selected as initialization point such that they are at least 10 units away from each other
+  \item{} 10 samples in the dataset are selected as initialization point such that they are at least 20 units away from each other
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{81}{Q289; One or more correct options}
+\noindent The code given below attempts to find the clusters in the dataset, \emph{X} using the K-means algorithm.
+
+\blockimg{445.0pt}{n_2023Jan_an_028-253.png}
+
+\begin{options}
+  \item{} The code attempts to find 2 clusters in the given dataset
+  \item{} The dataset \emph{X} can be visualized in the Euclidean space
+  \item{} The code raises an error upon execution
+  \item{} The code gets executed without an error upon execution
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (FN)}
+\begin{qblock}
+\qhead{82}{Q286; One or more correct options}
+\noindent Suppose we want to choose the best value of \emph{k} in \emph{k}$-$means clustering algorithm using Silhouette Coefficient values. Which of the following are required to compute the coefficient value? Note: Labels (cluster number) of the samples are random. There is no functional relationship between a sample and its label
+
+\begin{options}
+  \item{} All the samples in the dataset
+  \item{} A few randomly selected samples in the dataset
+  \item{} The number of clusters\emph{k}, such that \emph{k} $\geq$ 2
+  \item{} The number of clusters\emph{k}, such that \emph{k} $\geq$ 1
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{83}{Q287; One or more correct options}
+\noindent Which of the following approach(es) is(are) helpful to find a good value for \emph{k} in \emph{k}$-$means clustering algorithm?
+
+\begin{options}
+  \item{} Plotting an Elbow curve
+  \item{} Using GridSearchCV or RandomizedSearchCV for various values of\emph{k}
+  \item{} Plotting Silhouette coefficient for various values of\emph{k}
+  \item{} Using\emph{k}-fold cross validation
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{84}{Q290; Numerical answer}
+\noindent The plot below shows a distribution of 200 samples with 2 features in Euclidean space. Suppose we use the K-means clustering algorithm to group these data points into individual clusters. Enter the value of \emph{K} for which the inertia (Sum Square Error) will be zero. If you conclude, there is no such value for K, then enter -1.
+
+\blockimg{418.0pt}{n_2023Jan_fn_028-278.png}
+
+\srcans{200}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{85}{Q191; One correct option}
+\noindent Which of the following is/are Correct for K-means algorithm.
+
+\begin{options}
+  \item{} The algorithm is sensitive to outliers.
+  \item{} It terminates at a local optimum if SSE is used.
+  \item{} k-means is considered to be a linear algorithm.
+  \item{} All of these
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{86}{Q192; One correct option}
+\noindent Hierarchical Clustering can also be called:
+
+\begin{options}
+  \item{} Centroid Based Clustering
+  \item{} Distribution-based Clustering
+  \item{} Density-based Clustering
+  \item{} Connectivity-Based Clustering
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{87}{Q191; One correct option}
+\noindent Consider following statements: 1. The K-means algorithm aims to choose centroids that minimise the inertia. 2. The K-Means algorithm requires the number of clusters to be specified
+
+\noindent Choose the correct option of the following:
+
+\begin{options}
+  \item{} Both statement 1 and 2 are correct.
+  \item{} Statement 1 is correct but statement 2 is incorrect.
+  \item{} Statement 1 is incorrect but statement 2 is correct.
+  \item{} Both statement 1 and 2 are incorrect.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Oct16 Quiz-1}
+\begin{qblock}
+\qhead{88}{Q188; One correct option}
+\noindent Which of the following options represent the possible type of machine learning algorithm does the cluster plot shown in Figure 2 demonstrate?
+
+\centredimg{347.2pt}{n_2022Sep_q1_002-004.png}
+
+\begin{options}
+  \item{} K-means clustering
+  \item{} Linear regression
+  \item{} Logistic regression
+  \item{} PCA
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{89}{Q253; One correct option}
+\noindent Consider the following code block and mark the correct output.
+
+\blockimg{445.0pt}{n_2022May_fn_013-134.png}
+
+\begin{options}
+  \item{} [0 0 0 1 1 1]
+  \item{} [2 2 0 0 1 1]
+  \item{} [0 1 2 0 1 2]
+  \item{} [0 1 0 1 0 1]
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{90}{Q265; One correct option}
+\noindent Consider the following code snippet. What value should we fill at the blank place, so that given code block creates graph as shown below:
+
+\centredimg{375.0pt}{n_2022May_fn_022-217.png}
+
+\begin{options}
+  \item{} 2
+  \item{} 4
+  \item{} 5
+  \item{} 6
+  \item{} 10
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{91}{Q268; Numerical answer}
+\noindent Code snippet written below plots a graph for some dataset X as shown below.
+
+\centredimg{371.2pt}{n_2022May_fn_025-226.png}
+\noindent In the given dendrogram which sample is most similar to the sample having label as 1 ?
+
+\srcans{0}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{92}{Q283; One correct option}
+\noindent Output of the following code snippet is mentioned below.
+
+\centredimg{372.0pt}{n_2022Jan_fn_002-004.png}
+\noindent Considering the above code, Which of the following do you think as correct output of Print(kmeans.predict([[6, 5]]))
+
+\begin{options}
+  \item{} 0
+  \item{} 1
+  \item{} 5
+  \item{} 10
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{93}{Q284; One correct option}
+\noindent Rahul is working on an unsupervised machine learning algorithm. He is not able to choose the optimum number of clusters(k) for his model (model is based on K-means algorithm). He tried to plot the elbow chart which is shown below. By looking at this chart, which option would you recommend Rahul as the most suitable value of number of clusters (k).
+
+\centredimg{320.2pt}{n_2022Jan_fn_003-010.png}
+
+\begin{options}
+  \item{} 4
+  \item{} 8
+  \item{} 12
+  \item{} 40
+  \item{} 44
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{94}{Q311; One correct option}
+\noindent Consider the following code snippet for some dataset X. Its output is a graph as shown below.
+
+\centredimg{397.5pt}{n_2022Jan_fn_021-189.png}
+\noindent In this dendrogram which chunk is most similar to three.
+
+\begin{options}
+  \item{} 1
+  \item{} 2
+  \item{} 3
+  \item{} 0
+\end{options}
+\srcans{B}
+\end{qblock}

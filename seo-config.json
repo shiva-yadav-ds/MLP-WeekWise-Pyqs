@@ -1,0 +1,182 @@
+{
+  "site_url": "https://shiva-yadav-ds.github.io/MLP-WeekWise-Pyqs/",
+  "pdf_version": "4f06bb87448c",
+  "weeks": [
+    {
+      "id": 1,
+      "topic": "End-to-end ML project: data loading and exploration",
+      "topics": [
+        "Loading data with pandas and scikit-learn datasets",
+        "Train/test split, stratified sampling and data snooping",
+        "Exploratory data analysis and correlations",
+        "scikit-learn estimator, transformer and predictor API"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 2,
+      "topic": "End-to-end ML project: data preprocessing and pipelines",
+      "topics": [
+        "Missing-value imputation",
+        "Feature scaling and categorical encoding",
+        "Text vectorizers and feature selection",
+        "PCA, Pipeline and ColumnTransformer"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 3,
+      "topic": "Linear regression and gradient descent",
+      "topics": [
+        "LinearRegression and SGDRegressor",
+        "Batch, mini-batch and stochastic gradient descent",
+        "Regression metrics and baseline (dummy) models",
+        "Cross-validation splitters"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "Polynomial regression and regularized models",
+      "topics": [
+        "PolynomialFeatures",
+        "Ridge, Lasso and ElasticNet",
+        "Learning and validation curves",
+        "GridSearchCV and RandomizedSearchCV"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 5,
+      "topic": "Logistic regression",
+      "topics": [
+        "LogisticRegression parameters and solvers",
+        "Regularization strength C and penalties",
+        "Predicted probabilities and decision functions"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 6,
+      "topic": "Binary classification",
+      "topics": [
+        "Perceptron, RidgeClassifier and SGDClassifier",
+        "Confusion matrix, precision, recall and F1",
+        "ROC and precision-recall curves",
+        "Decision thresholds"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 7,
+      "topic": "Multiclass classification, Naive Bayes and KNN",
+      "topics": [
+        "Multiclass and multilabel strategies",
+        "Naive Bayes classifiers",
+        "K-nearest neighbours",
+        "Large-scale learning with partial_fit"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 8,
+      "topic": "Support vector machines",
+      "topics": [
+        "LinearSVC and SVC",
+        "Kernels and the C and gamma parameters",
+        "SVM regression"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 9,
+      "topic": "Decision trees",
+      "topics": [
+        "DecisionTreeClassifier and DecisionTreeRegressor",
+        "Gini impurity, entropy and splitting criteria",
+        "Tree depth, pruning and tuning"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 10,
+      "topic": "Ensemble learning and random forests",
+      "topics": [
+        "Bagging and pasting",
+        "Random forests and feature importance",
+        "AdaBoost and gradient boosting",
+        "Voting and stacking"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 11,
+      "topic": "Neural networks in scikit-learn",
+      "topics": [
+        "MLPClassifier and MLPRegressor",
+        "Hidden layers, activations and solvers",
+        "Image data and augmentation"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 12,
+      "topic": "Unsupervised learning",
+      "topics": [
+        "K-means and other clustering methods",
+        "Clustering evaluation",
+        "Recommender systems and similarity",
+        "Time-series basics"
+      ],
+      "guide": [
+        "Read every line of the supplied code and data before choosing an answer.",
+        "Check the scikit-learn defaults and parameter names that the question relies on.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    }
+  ]
+}

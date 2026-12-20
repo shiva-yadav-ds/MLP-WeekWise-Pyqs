@@ -1,0 +1,1594 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q19; One or more correct options}
+\noindent In the given code snippet certain lines are marked with comments. Identify which of those lines dont have any errors.
+
+\blockimg{445.0pt}{n_2026May_an_013-093.png}
+
+\begin{options}
+  \item{} Line1
+  \item{} Line2
+  \item{} Line3
+  \item{} Line4
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{2}{Q22; One or more correct options}
+\noindent Consider two regularization models, Model A (Ridge) and Model B (Lasso), trained on a dataset where two input features are highly collinear ( \emph{X}1$\approx$\emph{X}2 ).
+
+\centredimg{362.2pt}{n_2026May_an_014-117.png}
+\noindent Which of the following statements accurately describe the expected behavior of these models and their evaluation metrics under severe collinearity?
+
+\begin{options}
+  \item{} Model B (Lasso) will distribute the regression coefficients evenly across both \emph{X}1 and \emph{X}2 to balance the penalty, while Model A (Ridge) will force one of the coefficients to be exactly zero.
+  \item{} Model A (Ridge) will shrink the coefficients of \emph{X}1 and \emph{X}2 toward zero but keep them roughly equal, whereas Model B (Lasso) will unstablely select one feature to keep and drive the coefficient of the other exactly to zero.
+  \item{} If the target variable \emph{y} contains extreme outliers, evaluating these models using Mean Squared Error (MSE) will penalize those large errors more heavily than Mean Absolute Error (MAE).
+  \item{} Minimizing the MSE loss function during the training of Model A and Model B mathematically guarantees that the sum of the residual errors ( \emph{y}$-$\emph{ŷ} ) will always equal zero.
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{3}{Q24; One correct option}
+\noindent Consider the following models:
+
+\centredimg{383.2pt}{n_2026May_an_016-132.png}
+\noindent Which of the following explains the two models correctly?
+
+\begin{options}
+  \item{} model1 will apply weaker regularization compared to model2, resulting in smaller coefficients.
+  \item{} model2 will apply stronger regularization compared to model1, resulting in more coefficients close to zero.
+  \item{} model1 is more likely to have smaller magnitude coefficients because it uses stronger regularization.
+  \item{} Both models apply the same amount of regularization because the penalty type is the same.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\begin{qblock}
+\qhead{4}{Q20; One correct option}
+\noindent Consider the following code snippet:
+
+\centredimg{201.8pt}{n_2026May_fn_013-100.png}
+\noindent Which of the following holds true?
+
+\begin{options}
+  \item{} The model performs no regularization.
+  \item{} The model performs regularization and the regularization can also perfrom some feature selection.
+  \item{} The model performs regularization and the regularization cant perfrom some feature selection.
+  \item{} The model is very likely to be prone to overfitting
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\begin{qblock}
+\qhead{5}{Q23; One correct option}
+\noindent Consider the given 2 different lasso regression models trained on the same dataset:
+
+\centredimg{278.2pt}{n_2026Jan_an_016-135.png}
+\noindent Statements:
+
+\noindent 1. The coefficients of lasso2 are more likely to be smaller in magnitude than those of lasso1.
+
+\noindent 2. lasso1 may have fewer zero coefficients than lasso2.
+
+\noindent 3. The predictions of lasso1 on the training data will exactly match y.
+
+\noindent 4. Increasing alpha always increases model accuracy on unseen data. Which of the given statements are correct?
+
+\begin{options}
+  \item{} 2 and 3
+  \item{} 1 and 2
+  \item{} 3 and 4
+  \item{} 1 and 4
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{6}{Q26; One correct option}
+\noindent We create the following ml pipeline:
+
+\blockimg{417.2pt}{n_2026Jan_an_019-144.png}
+\noindent Which of the following statements is true?
+
+\begin{options}
+  \item{} RandomizedSearchCV tries all possible combinations of hyperparameters in param\_dist.
+  \item{} Only 4 random combinations of hyperparameters will be tested.
+  \item{} Changing random\_state has no effect on the hyperparameter search results.
+  \item{} Changing cv to 8 will be computationally cheaper.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{7}{Q14; One correct option}
+\noindent Consider the following statements regarding bias and variance in machine learning models:
+
+\noindent 1. Increasing the training dataset size generally reduces variance but may not significantly reduce bias.
+
+\noindent 2. A model with low training error and high test error necessarily has high bias.
+
+\noindent 3. Regularization techniques primarily aim to reduce variance at the cost of introducing some bias.
+
+\noindent 4. An ensemble of high-bias models (e.g., shallow trees) always results in a low-bias predictor.
+
+\noindent Which of the statements given above are correct?
+
+\begin{options}
+  \item{} 1 and 3
+  \item{} 1,2,3
+  \item{} 2 and 4
+  \item{} 2 and 3
+  \item{} 1 only
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (AN)}
+\begin{qblock}
+\qhead{8}{Q22; Numerical answer}
+\noindent You are performing hyperparameter tuning using GridSearchCV for a machine learning model. The following parameter grid is provided:
+
+\centredimg{364.5pt}{n_2025Sep_an_015-095.png}
+\noindent How many unique hyperparameter combinations will GridSearchCV evaluate in total?
+
+\srcans{140}
+\end{qblock}
+\begin{qblock}
+\qhead{9}{Q26; One correct option}
+\noindent What is the role of the alpha=1.0 parameter in the given sklearn code to build a regression model?
+
+\centredimg{300.0pt}{n_2025Sep_an_018-113.png}
+
+\begin{options}
+  \item{} It applies L1 regularization and sets some coefficients to zero.
+  \item{} It removes regularization completely and behaves like Linear Regression.
+  \item{} It adds L2 regularization that penalizes large coefficients to prevent overfitting.
+  \item{} It makes the model ignore the intercept term.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{10}{Q28; One or more correct options}
+\noindent Which of the following is a hyper parameter?
+
+\begin{options}
+  \item{} "intercept\_" in LinearRegression
+  \item{} "degree" in PolynomialFeatures
+  \item{} "n\_neighbors" in KNeighborsClassifier
+  \item{} "max\_depth" in DecisionTreeClassifier
+\end{options}
+\srcans{B, C, D}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{11}{Q2; One correct option}
+\noindent Identify the errors in the following code:
+
+\blockimg{445.0pt}{n_2025Sep_fn_002-006.png}
+
+\begin{options}
+  \item{} has to be kept true for polynomial features. include\_bias
+  \item{} should be used for simple Models MinMaxScalar LinearRegression
+  \item{} should be replace with model.fit\_transform model.fit
+  \item{} should be replaced with model.predict model.predict\_proba
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{12}{Q10; One or more correct options}
+\noindent Select the correct statements from the following regarding GridSearchCV:
+
+\begin{options}
+  \item{} parameter of grid search returns the mean cross validated score of all best\_score the cross validation folds.
+  \item{} parameter of grid search returns the max cross validated score of all best\_score the cross validation folds.
+  \item{} If there are 2 parameter sets A and B with A having 3 values and B having 4 values the total parameter combinations grid search will try is 7.
+  \item{} If there are 2 parameter sets A and B with A having 3 values and B having 4 values the total parameter combinations grid search will try is 12.
+  \item{} No other scoring metric other than R2 score and can be used mean\_squared\_error as the scoring metric for in case of regression problems. GridSearchCV
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{13}{Q21; One correct option}
+\noindent Following is the code to tune the degree parameter of a polynomial regression model.
+
+\blockimg{445.0pt}{n_2025Sep_fn_016-103.png}
+\noindent What should the blank space contain?
+
+\begin{options}
+  \item{} "degree"
+  \item{} "PolynomialFeatures\_degree"
+  \item{} "sgd\_\_degree"
+  \item{} "poly\_\_degree"
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{14}{Q22; One or more correct options}
+\noindent Which of the following is a hyper parameter?
+
+\begin{options}
+  \item{} in intercept\_ LinearRegression
+  \item{} in degree PolynomialFeatures
+  \item{} in n\_neighbors Ridge
+  \item{} in min\_samples\_split DecisionTreeClassifier
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{15}{Q172; One correct option}
+\blockimg{445.0pt}{n_2025May_fn_003-010.png}
+
+\begin{options}
+  \item{} \inlineimg{73.5pt}{n_2025May_fn_003-012.png}
+  \item{} \inlineimg{38.2pt}{n_2025May_fn_003-015.png}
+  \item{} \inlineimg{45.0pt}{n_2025May_fn_003-017.png}
+  \item{} \inlineimg{75.8pt}{n_2025May_fn_003-019.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (AN)}
+\begin{qblock}
+\qhead{16}{Q177; One correct option}
+\noindent The following code attempts to implement Ridge regression on the Boston housing dataset but contains an error. The missing part should be correctly filled in to avoid issues during training.
+
+\blockimg{445.0pt}{n_2025Jan_an_006-038.png}
+\noindent Which of the following correctly fills the missing part while ensuring proper preprocessing?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{195.0pt}{n_2025Jan_an_006-041.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{310.5pt}{n_2025Jan_an_006-043.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{414.0pt}{n_2025Jan_an_006-045.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{242.2pt}{n_2025Jan_an_006-047.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{17}{Q178; One correct option}
+\noindent Which of the following techniques can be used for hyperparameter tuning in SGD Regression?
+
+\begin{options}
+  \item{} GridSearchCV
+  \item{} ElasticNetCV
+  \item{} SelectKBest
+  \item{} Feature Scaling with StandardScaler
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{18}{Q186; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_011-119.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_an_011-121.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_an_012-124.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_an_012-126.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_an_012-128.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (FN)}
+\begin{qblock}
+\qhead{19}{Q49; One correct option}
+\blockimg{445.0pt}{n_2025Jan_fn_006-050.png}
+\noindent Which of the following correctly fills the missing part blank while ensuring correct preprocessing and avoiding common pitfalls?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{187.5pt}{n_2025Jan_fn_006-053.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{299.2pt}{n_2025Jan_fn_006-055.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_fn_006-057.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{250.5pt}{n_2025Jan_fn_006-059.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{20}{Q58; One correct option}
+\blockimg{445.0pt}{n_2025Jan_fn_013-123.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{407.2pt}{n_2025Jan_fn_013-125.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{410.2pt}{n_2025Jan_fn_013-128.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{409.5pt}{n_2025Jan_fn_014-130.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_fn_014-132.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{21}{Q60; One or more correct options}
+\noindent Which of the following techniques can be used for hyperparameter tuning in Ridge Regression? Select all correct options.
+
+\begin{options}
+  \item{} GridSearchCV
+  \item{} ElasticNetCV
+  \item{} RandomizedSearchCV
+  \item{} Mini batch gradient descent
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2025 Feb23 Quiz-1}
+\begin{qblock}
+\qhead{22}{Q150; One correct option}
+\noindent Suppose we want to transform features in a dataset using polynomial transformation. The sklearn API provides the functionality in which of the following modules?
+
+\begin{options}
+  \item{} sklearn.dataset
+  \item{} sklearn.model\_selection
+  \item{} sklearn.preprocessing
+  \item{} sklearn.featureSelection
+  \item{} sklearn.featureExtraction
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{23}{Q341; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_007-073.png}
+
+\begin{options}
+  \item{} It increases the model’s capacity to fit the training data closely, potentially causing overfitting.
+  \item{} It adds a stronger regularization term to the loss function, reducing the model’s complexity and helping prevent overfitting.
+  \item{} It makes the model more prone to overfitting by increasing its sensitivity to noise in the training data.
+  \item{} It directly affects the learning rate, controlling how fast the model converges during training.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{24}{Q346; One correct option}
+\centredimg{397.5pt}{n_2024Sep_an_009-109.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{71.2pt}{n_2024Sep_an_010-112.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{87.0pt}{n_2024Sep_an_010-114.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{45.8pt}{n_2024Sep_an_010-116.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{90.8pt}{n_2024Sep_an_010-118.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{62.2pt}{n_2024Sep_an_010-120.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q356; One or more correct options}
+\blockimg{445.0pt}{n_2024Sep_an_015-189.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Sep_an_015-192.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{399.0pt}{n_2024Sep_an_015-194.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Sep_an_015-197.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Sep_an_015-200.png}
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{26}{Q359; One or more correct options}
+\blockimg{445.0pt}{n_2024Sep_an_017-223.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{371.2pt}{n_2024Sep_an_017-226.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{417.8pt}{n_2024Sep_an_017-228.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{390.0pt}{n_2024Sep_an_017-231.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Sep_an_017-234.png}
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\newpage
+\examheading{2024 Dec01 Quiz-2}
+\begin{qblock}
+\qhead{27}{Q130; One correct option}
+\centredimg{336.8pt}{n_2024Sep_q2_002-004.png}
+
+\begin{options}
+  \item{} \inlineimg{57.8pt}{n_2024Sep_q2_002-006.png}
+  \item{} \inlineimg{72.8pt}{n_2024Sep_q2_002-008.png}
+  \item{} \inlineimg{85.5pt}{n_2024Sep_q2_002-010.png}
+  \item{} \inlineimg{72.0pt}{n_2024Sep_q2_002-012.png}
+  \item{} \inlineimg{84.8pt}{n_2024Sep_q2_002-015.png}
+\end{options}
+\srcans{E}
+\end{qblock}
+\begin{qblock}
+\qhead{28}{Q131; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q2_002-016.png}
+
+\begin{options}
+  \item{} It assigns equal weightage to L1 and L2 regularizations.
+  \item{} It applies only L2 regularization.
+  \item{} It applies only L1 regularization.
+  \item{} It disables regularization completely.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{29}{Q132; One correct option}
+\blockimg{444.3pt}{n_2024Sep_q2_003-022.png}
+
+\begin{options}
+  \item{} \inlineimg{120.8pt}{n_2024Sep_q2_003-025.png}
+  \item{} \inlineimg{102.8pt}{n_2024Sep_q2_003-027.png}
+  \item{} \inlineimg{105.8pt}{n_2024Sep_q2_003-029.png}
+  \item{} \inlineimg{105.0pt}{n_2024Sep_q2_003-031.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Oct27 Quiz-1}
+\begin{qblock}
+\qhead{30}{Q43; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_009-125.png}
+\noindent How many different models will be trained during this grid search process?
+
+\begin{options}
+  \item{} 36
+  \item{} 54
+  \item{} 72
+  \item{} 108
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{31}{Q372; One correct option}
+\blockimg{445.0pt}{n_2024May_an_008-093.png}
+
+\begin{options}
+  \item{} \inlineimg{49.5pt}{n_2024May_an_008-095.png}
+  \item{} \inlineimg{71.2pt}{n_2024May_an_008-097.png}
+  \item{} \inlineimg{76.5pt}{n_2024May_an_008-099.png}
+  \item{} \inlineimg{77.2pt}{n_2024May_an_008-101.png}
+  \item{} \inlineimg{83.2pt}{n_2024May_an_008-104.png}
+\end{options}
+\srcans{E}
+\end{qblock}
+\begin{qblock}
+\qhead{32}{Q373; One correct option}
+\blockimg{445.0pt}{n_2024May_an_009-105.png}
+
+\begin{options}
+  \item{} ‘l1’, ‘l2’
+  \item{} ‘l1’, None
+  \item{} ‘l2’, ‘l1’
+  \item{} ‘l2’, None
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{33}{Q383; One or more correct options}
+\noindent Which of the following is a hyper parameter?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{204.8pt}{n_2024May_an_014-178.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{207.8pt}{n_2024May_an_014-181.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{241.5pt}{n_2024May_an_014-184.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{294.0pt}{n_2024May_an_014-187.png}
+\end{options}
+\srcans{B, C, D}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{34}{Q302; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_007-047.png}
+
+\begin{options}
+  \item{} cv
+  \item{} reg\_rate
+  \item{} alpha
+  \item{} tol
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{35}{Q304; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_008-059.png}
+
+\begin{options}
+  \item{} \inlineimg{117.0pt}{n_2024May_fn_008-061.png}
+  \item{} \inlineimg{116.2pt}{n_2024May_fn_008-064.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{222.0pt}{n_2024May_fn_008-066.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{186.0pt}{n_2024May_fn_008-068.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q305; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_008-069.png}
+
+\begin{options}
+  \item{} It determines whether to include a bias term in the model.
+  \item{} It sets the degree of the polynomial features.
+  \item{} It controls the regularization strength.
+  \item{} It specifies the number of features to consider when fitting the model.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Aug04 Quiz-2}
+\begin{qblock}
+\qhead{37}{Q123; One correct option}
+\blockimg{445.0pt}{n_2024May_q2_002-003.png}
+
+\begin{options}
+  \item{} [0, 1, 1]
+  \item{} [0, 2, 1]
+  \item{} [0, 0, 1]
+  \item{} [0, 0, 2]
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{38}{Q125; One correct option}
+\blockimg{445.0pt}{n_2024May_q2_003-014.png}
+
+\begin{options}
+  \item{} cv
+  \item{} reg\_rate
+  \item{} alpha
+  \item{} tol
+  \item{} lambda
+  \item{} None of these
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{39}{Q126; One correct option}
+\noindent What is the effect of increasing the regularization parameter alpha in \textbf{Ridge Regression}?
+
+\begin{options}
+  \item{} It increases the complexity of the model.
+  \item{} It reduces the complexity of the model.
+  \item{} It has no effect on the model.
+  \item{} It increases the model’s sensitivity to the training data.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q128; One correct option}
+\noindent How can we use both \textbf{Ridge} and \textbf{Lasso} Regularization in a machine learning model?
+
+\begin{options}
+  \item{} By setting\textbf{penalty} parameter to \textbf{l2}
+  \item{} By setting\textbf{penalty} parameter to \textbf{l1}
+  \item{} By setting\textbf{penalty} parameter to \textbf{elasticnet}
+  \item{} By setting\textbf{penalty} parameter to \textbf{l3}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{41}{Q133; One correct option}
+\noindent What is the main advantage of using \textbf{RandomizedSearchCV} over \textbf{GridSearchCV} ?
+
+\begin{options}
+  \item{} \textbf{RandomizedSearchCV} is always faster.
+  \item{} \textbf{RandomizedSearchCV} evaluates all possible combinations of hyperparameters.
+  \item{} \textbf{RandomizedSearchCV} can sample a larger hyperparameter space with fewer iterations.
+  \item{} \textbf{RandomizedSearchCV} always finds the best model.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{42}{Q270; One or more correct options}
+\noindent What is the solution for overfitting?
+
+\begin{options}
+  \item{} To have less constraints/regularization
+  \item{} To have more constraints/regularization
+  \item{} Delete a significant portion of data
+  \item{} Increase the dataset size.
+  \item{} None of these.
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{43}{Q274; One or more correct options}
+\noindent Which of the following options are correct regarding regularization?
+
+\begin{options}
+  \item{} It is a technique used to minimize the adjusted loss function and avoid underfitting.
+  \item{} It helps in increasing the bias of the training model.
+  \item{} It determines the rows to be selected as a training dataset.
+  \item{} Elastic net regularization is a combination of L1 and L2 regularization both.
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2024 Mar24 Quiz-2}
+\begin{qblock}
+\qhead{44}{Q209; One correct option}
+\blockimg{445.0pt}{n_2024Jan_q2_005-041.png}
+
+\begin{options}
+  \item{} \inlineimg{51.8pt}{n_2024Jan_q2_005-043.png}
+  \item{} \inlineimg{64.5pt}{n_2024Jan_q2_006-045.png}
+  \item{} \inlineimg{49.5pt}{n_2024Jan_q2_006-048.png}
+  \item{} \inlineimg{67.5pt}{n_2024Jan_q2_006-050.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{45}{Q215; One correct option}
+\blockimg{445.0pt}{n_2024Jan_q2_010-093.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q2_010-095.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q2_010-098.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q2_010-100.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q2_011-102.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2024 Feb25 Quiz-1}
+\begin{qblock}
+\qhead{46}{Q206; One correct option}
+\blockimg{445.0pt}{n_2024Jan_q1_012-095.png}
+
+\begin{options}
+  \item{} 10
+  \item{} 12
+  \item{} 14
+  \item{} 16
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{47}{Q178; One correct option}
+\noindent Consider the Ridge regression model in scikit-learn, represented by the Ridge class.
+
+\noindent Which of the following statements about Ridge regression is correct?
+
+\begin{options}
+  \item{} Ridge regression is specifically designed for handling non-linear relationships in the data.
+  \item{} The regularization term in Ridge regression is added to the sum of squared residuals.
+  \item{} Increasing the value of the regularization parameter (\textbf{alpha}) in Ridge regression tends to overfit the model.
+  \item{} Ridge regression is equivalent to ElasticNet regression when the regularization parameter (\textbf{alpha}) is set to one.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q191; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_an_016-137.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{417.0pt}{n_2023Sep_an_016-140.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{360.0pt}{n_2023Sep_an_016-142.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{414.0pt}{n_2023Sep_an_016-145.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{396.0pt}{n_2023Sep_an_016-148.png}
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{49}{Q196; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_019-185.png}
+
+\begin{options}
+  \item{} (2, 10)
+  \item{} (2, 11)
+  \item{} (2, 9)
+  \item{} (2, 8)
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{50}{Q197; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_020-191.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{414.8pt}{n_2023Sep_an_020-193.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023Sep_an_020-196.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{412.5pt}{n_2023Sep_an_020-198.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{414.0pt}{n_2023Sep_an_021-200.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{51}{Q198; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_021-201.png}
+
+\begin{options}
+  \item{} [0.85,0.1,0.05]
+  \item{} [1.05 0.35]
+  \item{} [3,2,1]
+  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce error.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{52}{Q179; One correct option}
+\noindent Consider the Ridge regression model in scikit-learn, represented by the Ridge class. Which of the following statements about Ridge regression is correct?
+
+\begin{options}
+  \item{} Ridge regression is designed to handle class imbalance of the dataset.
+  \item{} The regularization term in Ridge regression is added to the sum of absolute residuals.
+  \item{} Increasing the value of the regularization parameter (alpha) in Ridge regression makes the model less sensitive to high-magnitude coefficients.
+  \item{} Ridge regression is equivalent to Lasso regression when the regularization parameter (alpha) is set to zero.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{53}{Q188; One correct option}
+\blockimg{445.0pt}{n_2023Sep_fn_011-085.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_011-087.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_011-090.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_011-092.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_011-094.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{54}{Q193; One correct option}
+\blockimg{445.0pt}{n_2023Sep_fn_016-128.png}
+
+\begin{options}
+  \item{} Increasing the model’s complexity to fit the training data more closely.
+  \item{} Adding a stronger regularization term to the loss function, discouraging complex models.
+  \item{} Making the model more capable to learn more complex behaviour.
+  \item{} Adjusting the learning rate to control convergence speed.
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec03 Quiz-2}
+\begin{qblock}
+\qhead{55}{Q198; One correct option}
+\centredimg{370.5pt}{n_2023Sep_q2_007-035.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{129.0pt}{n_2023Sep_q2_007-037.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{102.0pt}{n_2023Sep_q2_007-040.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{260.2pt}{n_2023Sep_q2_007-042.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{204.8pt}{n_2023Sep_q2_007-044.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{56}{Q205; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q2_012-086.png}
+
+\begin{options}
+  \item{} A total of 12 estimators will be trained, with each estimator using 3-fold crossvalidation
+  \item{} The parameter combination will be the same in every run because random\_state is set to 0.
+  \item{} Given code will throw an error because all the parameters are not presented as a list
+  \item{} All of the options are incorrect
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 Oct29 Quiz-1}
+\begin{qblock}
+\qhead{57}{Q190; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_009-063.png}
+
+\begin{options}
+  \item{} 5
+  \item{} 99
+  \item{} 0.999
+  \item{} No evaluation metrics is mentioned, hence it will produce error.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{58}{Q191; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_009-069.png}
+
+\begin{options}
+  \item{} The pipeline will generate polynomial features (including squared terms) and then scale these features to a range between 0 and 1.
+  \item{} The transformed data will consist of the original features, their squares, and interaction terms, all scaled between 0 and 1.
+  \item{} The pipeline scales the original features between 0 and 1, then subsequently generates polynomial combinations including both square terms and interaction terms.
+  \item{} Only interaction terms between features are generated by the pipeline, which are then scaled between 0 and 1, without including the squared terms of individual features.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{59}{Q192; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_010-075.png}
+
+\begin{options}
+  \item{} Optimize the model’s complexity by automatically determining the best\emph{$\alpha$} through cross-validation.
+  \item{} Reduce overfitting by incorporating 10-fold cross-validation during model selection.
+  \item{} Make predictions using an ensemble of 10 different Lasso models trained on different subsets of the data.
+  \item{} Maximize the number of features retained in the model, ensuring a complex model representation.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{60}{Q197; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_q1_015-110.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_015-112.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_015-115.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_015-118.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q1_015-120.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{61}{Q201; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_q1_018-124.png}
+
+\srcans{36}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{62}{Q252; One correct option}
+\blockimg{445.0pt}{n_2023May_an_006-029.png}
+
+\begin{options}
+  \item{} It determines the degree of L2 regularization applied to the model’s weights.
+  \item{} It controls the decay rate of the learning rate during each iteration.
+  \item{} It sets the threshold for early stopping based on the loss function improvement.
+  \item{} It adjusts the aggressiveness of stochastic gradient updates for faster convergence.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{63}{Q257; One or more correct options}
+\noindent Which of the following option(s) are correct regarding regularization?
+
+\begin{options}
+  \item{} Regularization is the error given by any model while predicting the values for the test set.
+  \item{} It helps in decreasing the bias of the training model.
+  \item{} Compare to without regularized model regularization decreases the variance of the training model
+  \item{} Predictions made with the Ridge Regression are less sensitive to weights(coefficients) than the Linear Regression.
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{64}{Q261; One correct option}
+\blockimg{445.0pt}{n_2023May_an_013-095.png}
+
+\begin{options}
+  \item{} (5, 1)
+  \item{} (5, 3)
+  \item{} (5, 4)
+  \item{} (5, 6)
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{65}{Q262; One correct option}
+\centredimg{395.2pt}{n_2023May_an_013-101.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{123.8pt}{n_2023May_an_014-103.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{99.0pt}{n_2023May_an_014-105.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{259.5pt}{n_2023May_an_014-108.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{200.2pt}{n_2023May_an_014-110.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (FN)}
+\begin{qblock}
+\qhead{66}{Q251; One correct option}
+\centredimg{366.8pt}{n_2023May_fn_013-091.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{117.8pt}{n_2023May_fn_013-093.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{97.5pt}{n_2023May_fn_013-096.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{244.5pt}{n_2023May_fn_013-098.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{198.8pt}{n_2023May_fn_013-100.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Aug06 Quiz-2}
+\begin{qblock}
+\qhead{67}{Q195; One correct option}
+\blockimg{445.0pt}{n_2023May_q2_016-129.png}
+
+\begin{options}
+  \item{} 12
+  \item{} 80
+  \item{} 60
+  \item{} 19
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 July16 Quiz-1}
+\begin{qblock}
+\qhead{68}{Q192; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_009-072.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{374.2pt}{n_2023May_q1_009-075.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{370.5pt}{n_2023May_q1_009-077.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{372.8pt}{n_2023May_q1_009-079.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{380.2pt}{n_2023May_q1_009-081.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{69}{Q196; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_013-104.png}
+
+\begin{options}
+  \item{} (8,4)
+  \item{} (8,5)
+  \item{} (8,8)
+  \item{} (8,10)
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{70}{Q197; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_013-110.png}
+
+\begin{options}
+  \item{} 10
+  \item{} 12
+  \item{} 14
+  \item{} 16
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{71}{Q198; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_014-116.png}
+
+\begin{options}
+  \item{} \inlineimg{66.8pt}{n_2023May_q1_014-118.png}
+  \item{} \inlineimg{51.8pt}{n_2023May_q1_014-120.png}
+  \item{} \inlineimg{38.2pt}{n_2023May_q1_014-123.png}
+  \item{} \inlineimg{35.2pt}{n_2023May_q1_014-125.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{72}{Q262; One correct option}
+\noindent Which of the following is a hyperparameter?
+
+\begin{options}
+  \item{} L1-ratio in elasticnet
+  \item{} Pruning parameter in a decision tree
+  \item{} Learning rate in SGDRegressor
+  \item{} All of these
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{73}{Q270; One correct option}
+\blockimg{445.0pt}{n_2023Jan_an_014-112.png}
+
+\begin{options}
+  \item{} (10, 3)
+  \item{} (10, 7)
+  \item{} (10, 8)
+  \item{} (10, 10)
+  \item{} (10, 11)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{74}{Q291; Numerical answer}
+\noindent Consider the following code block:
+
+\blockimg{445.0pt}{n_2023Jan_an_029-268.png}
+
+\srcans{60}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (FN)}
+\begin{qblock}
+\qhead{75}{Q259; One correct option}
+\noindent Which of the following is not a hyper parameter?
+
+\begin{options}
+  \item{} degree in Polynomial Regression
+  \item{} k in KNN
+  \item{} intercept value in linear regression
+  \item{} depth of tree in a decision tree
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{76}{Q266; One correct option}
+\noindent Consider the following code block:
+
+\blockimg{445.0pt}{n_2023Jan_fn_011-099.png}
+
+\begin{options}
+  \item{} \inlineimg{56.2pt}{n_2023Jan_fn_011-101.png}
+  \item{} \inlineimg{63.8pt}{n_2023Jan_fn_011-103.png}
+  \item{} \inlineimg{49.5pt}{n_2023Jan_fn_011-106.png}
+  \item{} \inlineimg{67.5pt}{n_2023Jan_fn_011-108.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{77}{Q267; One correct option}
+\noindent What will be the output of the following code?:
+
+\blockimg{445.0pt}{n_2023Jan_fn_012-109.png}
+
+\begin{options}
+  \item{} (10, 2)
+  \item{} (10, 4)
+  \item{} (10, 5)
+  \item{} (10, 6)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{78}{Q270; One correct option}
+\noindent Following is the code to tune the degree parameter of a polynomial regression model.
+
+\begin{options}
+  \item{} \inlineimg{60.0pt}{n_2023Jan_fn_015-136.png}
+  \item{} \inlineimg{87.8pt}{n_2023Jan_fn_015-138.png}
+  \item{} \inlineimg{92.2pt}{n_2023Jan_fn_015-140.png}
+  \item{} \inlineimg{79.5pt}{n_2023Jan_fn_015-142.png}
+  \item{} \inlineimg{87.8pt}{n_2023Jan_fn_015-145.png}
+\end{options}
+\srcans{E}
+\end{qblock}
+\newpage
+\examheading{2023 Jan-Term Quiz-2}
+\begin{qblock}
+\qhead{79}{Q184; One correct option}
+\noindent By using all features of a dataset accuracy score of 100\% is achieved on the training set, but accuracy score of 70\% on test set, which of the following statements is most relevant?
+
+\begin{options}
+  \item{} Model is underfitting
+  \item{} Model is overfitting
+  \item{} Nothing, the model is perfect
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{80}{Q191; One or more correct options}
+\noindent Which of the following option(s) are correct regarding regularization?
+
+\begin{options}
+  \item{} It is a technique used to minimize the adjusted loss function and avoid overfitting.
+  \item{} It increases the bias and variance of the training model
+  \item{} Elastic net regularization is a combination of L1 and L2 regularization both.
+  \item{} It controls the number of passes a training dataset takes in an algorithm.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Feb26 Quiz-1}
+\begin{qblock}
+\qhead{81}{Q210; One correct option}
+\noindent We know that applying polynomial transformation to the samples is often helpful. Assume we imported all the required modules.
+
+\centredimg{357.8pt}{n_2023Jan_q1_016-116.png}
+
+\begin{options}
+  \item{} (2,2)
+  \item{} (2,6)
+  \item{} (6,2)
+  \item{} (2,3)
+  \item{} (3,2)
+  \item{} (2,5)
+  \item{} (5,2)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{82}{Q211; One correct option}
+\noindent A team has built a dataset for a regression problem. It contains 1000 samples. Each sample \textbf{x} is of size 2. All the features are binary, that is, \emph{x}\emph{i} $\in$ \{0, 1\}. The team decided to use polynomial feature transformation of degree 2 as follows,
+
+\blockimg{445.0pt}{n_2023Jan_q1_016-125.png}
+
+\begin{options}
+  \item{} 1
+  \item{} 2
+  \item{} 3
+  \item{} 4
+  \item{} 0
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{83}{Q212; One correct option}
+\noindent Consider a regression problem with L2 regularization. Suppose we instantiate the model as shown below,
+
+\centredimg{280.5pt}{n_2023Jan_q1_017-132.png}
+\noindent What is the range of ‘alpha’?
+
+\begin{options}
+  \item{} \inlineimg{63.0pt}{n_2023Jan_q1_017-134.png}
+  \item{} \inlineimg{43.5pt}{n_2023Jan_q1_017-137.png}
+  \item{} \inlineimg{35.2pt}{n_2023Jan_q1_017-139.png}
+  \item{} \inlineimg{129.8pt}{n_2023Jan_q1_017-141.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{84}{Q202; One correct option}
+\noindent Consider the following code snippet:
+
+\blockimg{434.2pt}{n_2022Sep_an_015-119.png}
+\noindent which of the following could be the correct output?
+
+\begin{options}
+  \item{} array([[1., 2., 1., 4., 2., 1.], [1., 2., 1., 4., 2., 1.]])
+  \item{} array([[1., 2., 1., 4., 2., 1., 4., 4., 2., 1.], [1., 2., 1., 4., 2., 1., 4., 4., 2., 1.]])
+  \item{} array([[1., 2., 1., 2.], [1., 2., 1., 2.]])
+  \item{} array([[1., 2., 1., 4., 2., 1., 8., 4., 2., 1.], [1., 2., 1., 4., 2., 1., 8., 4., 2., 1.]])
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{85}{Q203; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\blockimg{413.3pt}{n_2022Sep_an_016-125.png}
+
+\begin{options}
+  \item{} [0.95238095, 0. ]
+  \item{} [0.85,0.1,0.05]
+  \item{} [2,3,1]
+  \item{} [0.85,0]
+  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce error.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{86}{Q204; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\blockimg{445.0pt}{n_2022Sep_an_017-132.png}
+
+\begin{options}
+  \item{} 5
+  \item{} 99
+  \item{} Given code will produce an error
+  \item{} 0.82
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{87}{Q216; One or more correct options}
+\noindent Go through the code snippet given below and answer the subquestions.
+
+\blockimg{445.0pt}{n_2022Sep_an_027-217.png}
+\noindent Based on the given code,Select all option Which will be considered as input alpha value for our RidgeCV estimator.
+
+\begin{options}
+  \item{} 0.055
+  \item{} 0.05
+  \item{} 0.905
+  \item{} 0.1
+  \item{} 1
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{88}{Q217; One correct option}
+\noindent Which of the following could be the possible output of print(results.best\_score\_)?
+
+\begin{options}
+  \item{} 1
+  \item{} -2999.79
+  \item{} 0.528
+  \item{} 0.681
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{89}{Q187; One correct option}
+\noindent Which of the following options implements largest measure of regularization, i.e. which of these models will have lowest overfitting?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{192.0pt}{n_2022Sep_fn_006-049.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{189.0pt}{n_2022Sep_fn_006-051.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{189.0pt}{n_2022Sep_fn_006-053.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{188.2pt}{n_2022Sep_fn_006-056.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{90}{Q198; One correct option}
+\noindent Consider the following code snippet:
+
+\blockimg{431.9pt}{n_2022Sep_fn_012-116.png}
+
+\begin{options}
+  \item{} array([[1., 2., 1., 4., 2., 1.], [1., 2., 1., 4., 2., 1.]])
+  \item{} array([[1., 2., 1., 4., 2., 1., 4., 4., 2., 1.], [1., 2., 1., 4., 2., 1., 4., 4., 2., 1.]])
+  \item{} array([[1., 2., 1., 2.], [1., 2., 1., 2.]])
+  \item{} array([[1., 2., 1., 4., 2., 1., 8., 4., 2., 1.], [1., 2., 1., 4., 2., 1., 8., 4., 2., 1.]])
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{91}{Q199; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\centredimg{399.8pt}{n_2022Sep_fn_013-122.png}
+
+\begin{options}
+  \item{} [0.85,0.1,0.05]
+  \item{} [2,3,1]
+  \item{} [0.85,0]
+  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce error.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{92}{Q200; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\centredimg{366.0pt}{n_2022Sep_fn_014-128.png}
+
+\begin{options}
+  \item{} 5
+  \item{} 99
+  \item{} Given code will produce an error
+  \item{} 0.96
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{93}{Q216; One or more correct options}
+\noindent Go through the code snippet given below and answer the given subquestions.
+
+\blockimg{445.0pt}{n_2022Sep_fn_027-217.png}
+\noindent Based on the given code, select all option which will be considered as input alpha value for our RidgeCV estimator.
+
+\begin{options}
+  \item{} 0.03
+  \item{} 0.7
+  \item{} 0.01
+  \item{} 0.1
+  \item{} 1
+\end{options}
+\srcans{B, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{94}{Q217; One correct option}
+\noindent Which of the following could be the possible output of print(results.best\_score\_)?
+
+\begin{options}
+  \item{} 1
+  \item{} -3000.38
+  \item{} 0.528
+  \item{} 0.681
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 Sep-Term Quiz-2}
+\begin{qblock}
+\qhead{95}{Q226; One or more correct options}
+\noindent Mention which of the following statements are correct:
+
+\begin{options}
+  \item{} If we have a small number of hyperparameters and sufficient training time, we should apply GridSearchCV.
+  \item{} For a very large number of hyperparameters and less training time scenarios, RandomizedSearchCV will be more appropriate.
+  \item{} GridSearchCV takes smaller training time than RandomizedSearchCV if the number of hyperparameters is very large.
+  \item{} Number of hyperparameters and training time of the dataset, do not influence the selection of RandomizedSearchCV and GridSearchCV.
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\newpage
+\examheading{2022 Oct16 Quiz-1}
+\begin{qblock}
+\qhead{96}{Q195; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\blockimg{445.0pt}{n_2022Sep_q1_007-061.png}
+
+\begin{options}
+  \item{} 0.12
+  \item{} 190.31
+  \item{} 0.93
+  \item{} 90.02
+  \item{} No evaluation metrics is mentioned, hence it will produce error
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{97}{Q197; One correct option}
+\noindent Consider the following code snippet:
+
+\blockimg{434.2pt}{n_2022Sep_q1_009-078.png}
+\noindent Which of the following could be the correct output?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{233.2pt}{n_2022Sep_q1_009-081.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{181.5pt}{n_2022Sep_q1_009-083.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2022Sep_q1_009-085.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{318.0pt}{n_2022Sep_q1_009-087.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{98}{Q198; One correct option}
+\noindent Which of the following options will be the correct output of print(clf.coef\_)?
+
+\blockimg{427.2pt}{n_2022Sep_q1_010-088.png}
+
+\begin{options}
+  \item{} [ 0.35 -0. -0. ]
+  \item{} [-0.85,0]
+  \item{} [3,2,1,2]
+  \item{} Given code block will return an error.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{99}{Q203; One correct option}
+\noindent Go through the code snippet given below and answer the following questions.
+
+\blockimg{445.0pt}{n_2022Sep_q1_013-129.png}
+\noindent Which of the following could be the possible output of print(results.alpha\_)?
+
+\begin{options}
+  \item{} -0.528
+  \item{} -5
+  \item{} 0.528
+  \item{} 1.e-03
+  \item{} 0.01
+\end{options}
+\srcans{E}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{100}{Q249; One correct option}
+\blockimg{445.0pt}{n_2022May_fn_011-106.png}
+
+\begin{options}
+  \item{} \inlineimg{96.0pt}{n_2022May_fn_011-108.png}
+  \item{} \inlineimg{55.5pt}{n_2022May_fn_011-110.png}
+  \item{} \inlineimg{84.8pt}{n_2022May_fn_011-113.png}
+  \item{} \inlineimg{126.0pt}{n_2022May_fn_011-115.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{101}{Q256; One or more correct options}
+\noindent Which of the following options represent(s) the correct method(s) to search for the best regularization parameter for ridge regression?
+
+\begin{options}
+  \item{} Search for the best regularization rate with built-in cross validation in RidgeCV estimator
+  \item{} Step 1: Instantiate object of Ridge estimator. Step 2: Set parameter alpha to the maximum regularization rate.
+  \item{} Use cross validation with Ridge to search for best regularization.
+  \item{} Apply cross validation with SGDRegressor for searching the best regularization parameter.
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{102}{Q258; One correct option}
+\noindent What will be the output of the following code block:
+
+\centredimg{393.0pt}{n_2022May_fn_016-167.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{202.5pt}{n_2022May_fn_017-170.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{202.5pt}{n_2022May_fn_017-172.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{194.2pt}{n_2022May_fn_017-174.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{198.0pt}{n_2022May_fn_017-176.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Jun05 Quiz-1}
+\begin{qblock}
+\qhead{103}{Q210; One correct option}
+\blockimg{445.0pt}{n_2022May_q1_011-106.png}
+
+\begin{options}
+  \item{} [0.85,0.1,0.05]
+  \item{} [3,2,1]
+  \item{} [0.85,0]
+  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce an error.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{104}{Q217; One correct option}
+\blockimg{440.4pt}{n_2022May_q1_017-148.png}
+
+\begin{options}
+  \item{} array([[ 1., 1., 2., 2.], [ 1., 5., 10., 50.], [ 1., 3., 4., 12.]])
+  \item{} array([[ 1., 1., 2., 3., 2., 3., 6.], [ 1., 4., 5., 10., 20., 40., 50.]])
+  \item{} array([[ 1., 4., 5., 10., 20., 40., 50.], [ 1., 1., 2., 3., 2., 3., 6.]])
+  \item{} array([[ 1., 1., 2., 2.], [ 1., 3., 4., 12.]])
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{105}{Q218; One correct option}
+\noindent Consider the following code snippet, and answer the given subquestions.
+
+\blockimg{445.0pt}{n_2022May_q1_018-154.png}
+\centredimg{294.8pt}{n_2022May_q1_018-155.png}
+
+\begin{options}
+  \item{} 0.0001
+  \item{} 0.001
+  \item{} 0.1
+  \item{} 0.0
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{106}{Q219; One correct option}
+\centredimg{293.2pt}{n_2022May_q1_019-161.png}
+
+\begin{options}
+  \item{} 0.32
+  \item{} 0.528
+  \item{} 0.681
+  \item{} -0.609
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{107}{Q288; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\blockimg{445.0pt}{n_2022Jan_fn_005-039.png}
+
+\begin{options}
+  \item{} [0.85,0.1,0.05]
+  \item{} [1.05,0.35]
+  \item{} [3,2,1]
+  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce error.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{108}{Q299; One correct option}
+\noindent What is the shape of the matrix ’Y’ after executing the following block of code?
+
+\centredimg{375.8pt}{n_2022Jan_fn_012-108.png}
+
+\begin{options}
+  \item{} (6, 3)
+  \item{} (3, 6)
+  \item{} (1, 3)
+  \item{} (1, 6)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{109}{Q300; One correct option}
+\noindent Consider the following code snippet:
+
+\blockimg{421.1pt}{n_2022Jan_fn_013-114.png}
+\noindent Which of the following is the correct output of the above code snippet?
+
+\begin{options}
+  \item{} array([[ 1., 1., 2., 2.], [ 1., 5., 10., 50.], [ 1., 3., 4., 12.]])
+  \item{} array([[ 1., 1., 2., 3., 2., 3., 6.], [ 1., 4., 5., 10., 20., 40., 50.]])
+  \item{} array([[ 1., 4., 5., 10., 20., 40., 50.], [ 1., 1., 2., 3., 2., 3., 6.]])
+  \item{} array([[ 1., 1., 2., 2.], [ 1., 3., 4., 12.], [ 1., 5., 10., 50.]])
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{110}{Q319; One correct option}
+\noindent Go through the code snippet given below and answer the given subquestions.
+
+\blockimg{445.0pt}{n_2022Jan_fn_027-235.png}
+\noindent Based on the given code, select the option Which wouldn’t be considered as input alpha value for our RidgeCV estimator.
+
+\begin{options}
+  \item{} 0.01
+  \item{} 0.001
+  \item{} 0.1
+  \item{} 1
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{111}{Q320; One or more correct options}
+\noindent Which of the following options can not be the possible output of print(results.best\_score\_ )?
+
+\begin{options}
+  \item{} 0.629
+  \item{} -0.621
+  \item{} -3000.28
+  \item{} 2878.45
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2022 Jan-Term Quiz-1}
+\begin{qblock}
+\qhead{112}{Q191; One correct option}
+\blockimg{445.0pt}{n_2022Jan_q1_005-050.png}
+
+\begin{options}
+  \item{} Error in the third line of code
+  \item{} Error in the fourth line of code
+  \item{} Error in the fifth line of code
+  \item{} Error in the sixth line of code
+  \item{} It won’t raise any error
+\end{options}
+\srcans{E}
+\end{qblock}
+\begin{qblock}
+\qhead{113}{Q192; One correct option}
+\blockimg{445.0pt}{n_2022Jan_q1_006-057.png}
+
+\begin{options}
+  \item{} 1
+  \item{} 25
+  \item{} 5
+  \item{} 125
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{114}{Q196; One or more correct options}
+\noindent Which of the following list of functions are used for hyper-parameter tuning in sklearn?
+
+\begin{options}
+  \item{} GridSearchCV()
+  \item{} RandomizedSearchCV()
+  \item{} MinMaxScaler()
+  \item{} StandardScaler()
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{115}{Q197; One or more correct options}
+\noindent Which of the following statements are true about hyper-parameter tuning?
+
+\begin{options}
+  \item{} It is only applicable for applications that require gradient calculations.
+  \item{} The tuning is done by using a portion of the test data set.
+  \item{} It is used to select the best model’s various settings of hyper-parameters.
+  \item{} More than one hyper-parameter of a model can be tuned simultaneously in sklearn.
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{116}{Q201; One or more correct options}
+\blockimg{414.9pt}{n_2022Jan_q1_011-118.png}
+
+\begin{options}
+  \item{} Regularization rate for L2 penalty will be 0.8
+  \item{} Regularization rate for L2 penalty will be 0.2
+  \item{} Learning rate decreases with every iteration
+  \item{} Learning rate increases with every iteration
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{117}{Q203; One or more correct options}
+\noindent Consider the following code and select the correct options. Assume that all the necessary libraries are imported.
+
+\blockimg{445.0pt}{n_2022Jan_q1_012-132.png}
+
+\begin{options}
+  \item{} It will first transform the features into degree 2 such that power of 2 and higher of the same input feature are excluded.
+  \item{} It will first transform the features into degree 2 such that only power of 2 the same input feature are included.
+  \item{} It will not perform any regularization.
+  \item{} It will apply both lasso and ridge penalties to the model.
+\end{options}
+\srcans{A, D}
+\end{qblock}

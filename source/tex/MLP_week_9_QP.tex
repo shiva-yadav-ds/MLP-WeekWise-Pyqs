@@ -1,0 +1,753 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q20; One or more correct options}
+\noindent Which of the following parameters of a DecisionTreeClassifier in Sklearn can be adjusted if the model has a high varience?
+
+\begin{options}
+  \item{} ccp\_alpha
+  \item{} random\_state
+  \item{} min\_samples\_split
+  \item{} max\_depth
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{2}{Q6; Numerical answer}
+\centredimg{352.5pt}{n_2026Jan_fn_006-032.png}
+
+\srcans{24}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (AN)}
+\begin{qblock}
+\qhead{3}{Q29; One or more correct options}
+\noindent Consider the following code snippet that trains a Decision Tree classifier using scikit-learn:
+
+\blockimg{445.0pt}{n_2025Sep_an_020-127.png}
+\noindent A node in the trained decision tree is split only if \textbf{both} of the following conditions are satisfied:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item The node contains at least \textbf{min\_samples\_split} samples.
+  \item Each child node created after the split contains at least \textbf{min\_samples\_leaf} samples.
+\end{itemize}
+\noindent Assume node (N) is a non-leaf node being considered for splitting.
+
+\noindent In which of the following cases \textbf{will the split at node (N) be allowed}?
+
+\begin{options}
+  \item{} Node (N) contains 15 samples. After splitting, the left child has 9 samples and the right child has 6 samples.
+  \item{} Node (N) contains 6 samples. After splitting, the left child has 4 samples and the right child has 2 samples.
+  \item{} Node (N) contains 12 samples. After splitting, the left child has 3 samples and the right child has 9 samples.
+  \item{} Node (N) contains 8 samples. After splitting, the left child has 4 samples and the right child has 4 samples.
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{4}{Q347; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_010-121.png}
+
+\begin{options}
+  \item{} [0]
+  \item{} [1]
+  \item{} [0.5]
+  \item{} [2]
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q348; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_011-127.png}
+
+\begin{options}
+  \item{} Output score is likely to increase.
+  \item{} Output score is likely to decrease.
+  \item{} Output score may increase or decrease depending on other factors.
+  \item{} Output score will remain the same.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{6}{Q353; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_014-169.png}
+
+\begin{options}
+  \item{} 8
+  \item{} 16
+  \item{} 32
+  \item{} 64
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{7}{Q362; One or more correct options}
+\blockimg{445.0pt}{n_2024Sep_an_018-255.png}
+
+\begin{options}
+  \item{} The number of samples at node N is 15. If split, the left child will have 10 samples, and the right child will have 5 samples.
+  \item{} The number of samples at node N is 8. If split, the left child will have 4 samples, and the right child will have 4 samples.
+  \item{} The number of samples at node N is 9. If split, the left child will have 2 samples, and the right child will have 7 samples.
+  \item{} The number of samples at node N is 14. If split, the left child will have 4 samples, and the right child will have 10 samples.
+  \item{} The number of samples at node N is 6. If split, the left child will have 3 samples, and the right child will have 3 samples.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{8}{Q371; One correct option}
+\noindent Decision Trees are prone to:
+
+\begin{options}
+  \item{} Low bias, low variance
+  \item{} High bias, low variance
+  \item{} Low bias, high variance
+  \item{} High bias, high variance
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{9}{Q376; One correct option}
+\blockimg{445.0pt}{n_2024May_an_011-124.png}
+
+\begin{options}
+  \item{} Output score is likely to increase.
+  \item{} Output score is likely to decrease.
+  \item{} Output score may increase or decrease.
+  \item{} Output score will remain the same.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{10}{Q377; One correct option}
+\blockimg{445.0pt}{n_2024May_an_011-130.png}
+
+\begin{options}
+  \item{} 20
+  \item{} 75
+  \item{} 8
+  \item{} 15
+  \item{} 40
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{11}{Q392; One or more correct options}
+\blockimg{445.0pt}{n_2024May_an_018-246.png}
+
+\begin{options}
+  \item{} Number of samples at node N = 15. If it is split, it will result in 9 samples in the left child node and 6 sample in the right child node.
+  \item{} Number of samples at node N = 5. If it is split, it will result in 4 samples in the left child node and 2 samples in the right child node.
+  \item{} Number of samples at node N = 12. If it is split, it will result in 3 samples in the left child node and 9 samples in the right child node.
+  \item{} Number of samples at node N = 7. If it is split, it will result in 4 samples in the left child node and 3 samples in the right child node.
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{12}{Q306; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_009-075.png}
+
+\begin{options}
+  \item{} To specify the maximum number of samples per leaf.
+  \item{} To limit the depth of the tree.
+  \item{} To set the minimum number of samples required to split an internal node.
+  \item{} To control the minimum impurity decrease required for a split.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{13}{Q307; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_009-081.png}
+
+\begin{options}
+  \item{} It determines the function to measure the quality of a split.
+  \item{} It specifies the number of features to consider when looking for the best split.
+  \item{} It sets the strategy used to choose the split at each node.
+  \item{} It controls whether to use the Gini impurity or entropy.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{14}{Q314; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_013-131.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{314.2pt}{n_2024May_fn_013-133.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{318.0pt}{n_2024May_fn_013-136.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{312.0pt}{n_2024May_fn_013-138.png}
+  \item{} \inlineimg{143.2pt}{n_2024May_fn_013-140.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{15}{Q266; One correct option}
+\blockimg{445.0pt}{n_2024Jan_fn_012-102.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_012-105.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_012-107.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_012-109.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_fn_012-111.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{16}{Q275; One or more correct options}
+\noindent Which of the following techniques are used in decision trees to make decisions or to measure the quality of a split while training the model?
+
+\begin{options}
+  \item{} Entropy
+  \item{} RoC Curve
+  \item{} Cross Entropy
+  \item{} Gini Impurity
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{17}{Q277; One or more correct options}
+\blockimg{445.0pt}{n_2024Jan_fn_020-199.png}
+
+\begin{options}
+  \item{} 10 number of samples at node N. If it is split, it can split such that 2 samples in the left child and 8 samples in the right child.
+  \item{} 6 number of samples at node N. If it is split, it can split such that 3 samples in the left child and 3 samples in the right child.
+  \item{} 12 number of samples at node N. If it is split, it can split such that 5 samples in the left child and 7 samples in the right child.
+  \item{} 4 number of samples at node N. If it is split, it can split such that 3 samples in the left child and 1 samples in the right child.
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{18}{Q199; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_022-207.png}
+
+\begin{options}
+  \item{} dtc1
+  \item{} dtc2
+  \item{} dtc3
+  \item{} dtc4
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{19}{Q205; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_an_027-224.png}
+
+\begin{options}
+  \item{} Number of samples at node N = 10. If it is split, it will result in 5 nodes in the left child and 5 nodes in the right child.
+  \item{} Number of samples at node N = 5. If it is split, it will result in 2 nodes in the left child and 3 nodes in the right child.
+  \item{} Number of samples at node N = 12. If it is split, it will result in 5 nodes in the left child and 7 nodes in the right child.
+  \item{} Number of samples at node N = 4. If it is split, it will result in 3 nodes in the left child and 1 node in the right child.
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{20}{Q208; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_an_030-247.png}
+
+\srcans{19}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{21}{Q183; One correct option}
+\noindent Which of these may NOT help in handling overfitting in decision trees?
+
+\begin{options}
+  \item{} Increasing the value of min\_samples\_split
+  \item{} Increasing the value of the pruning parameter
+  \item{} Increasing the value of min\_samples\_leaf
+  \item{} Increasing the depth of the tree
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2023 Dec03 Quiz-2}
+\begin{qblock}
+\qhead{22}{Q206; One correct option}
+\noindent According to DecisionTreeClassifier parameters which of the following option will have least fitting(underfit) for the same data.
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{298.5pt}{n_2023Sep_q2_013-093.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{297.8pt}{n_2023Sep_q2_013-095.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{300.0pt}{n_2023Sep_q2_013-098.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{291.8pt}{n_2023Sep_q2_013-100.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{23}{Q213; One or more correct options}
+\noindent Which of the following option(s) are True ?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q2_019-160.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q2_019-163.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q2_019-165.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q2_019-168.png}
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{24}{Q276; One correct option}
+\blockimg{445.0pt}{n_2023May_an_024-182.png}
+
+\begin{options}
+  \item{} \inlineimg{50.2pt}{n_2023May_an_024-184.png}
+  \item{} \inlineimg{50.2pt}{n_2023May_an_024-187.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q279; One correct option}
+\blockimg{445.0pt}{n_2023May_an_026-208.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_026-211.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_026-213.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_026-215.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_026-217.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (FN)}
+\begin{qblock}
+\qhead{26}{Q264; One correct option}
+\blockimg{445.0pt}{n_2023May_fn_023-160.png}
+
+\begin{options}
+  \item{} \inlineimg{51.8pt}{n_2023May_fn_023-163.png}
+  \item{} \inlineimg{52.5pt}{n_2023May_fn_023-165.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2023 Aug06 Quiz-2}
+\begin{qblock}
+\qhead{27}{Q187; One correct option}
+\noindent Which of these may NOT help in handling overfitting in decision trees?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{256.5pt}{n_2023May_q2_010-071.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{288.0pt}{n_2023May_q2_011-073.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{255.8pt}{n_2023May_q2_011-075.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{198.0pt}{n_2023May_q2_011-078.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{28}{Q196; One correct option}
+\blockimg{445.0pt}{n_2023May_q2_017-135.png}
+
+\begin{options}
+  \item{} 0.9875 0.9125 2 3
+  \item{} 0.9125 0.9875 2 3
+  \item{} 0.9875 0.9125 3 2
+  \item{} 0.9125 0.9875 3 2
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{29}{Q197; One or more correct options}
+\blockimg{445.0pt}{n_2023May_q2_018-141.png}
+
+\begin{options}
+  \item{} Number of samples at node N = 5. If it is split, it will result in 3 samples in the left child and 2 samples in the right child.
+  \item{} Number of samples at node N = 10. If it is split, it will result in 5 samples in the left child and 5 samples in the right child.
+  \item{} Number of samples at node N = 15. If it is split, it will result in 9 samples in the left child and 6 samples in the right child.
+  \item{} Number of samples at node N = 8. If it is split, it will result in 5 samples in the left child and 3 samples in the right child.
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{30}{Q275; One correct option}
+\noindent Consider the following code:
+
+\centredimg{369.0pt}{n_2023Jan_an_017-144.png}
+
+\begin{options}
+  \item{} dtc1
+  \item{} dtc2
+  \item{} dtc3
+  \item{} dtc4
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{31}{Q277; One correct option}
+\noindent Consider the following code. How many DecisionTreeClassifier models will be trained internally?
+
+\blockimg{445.0pt}{n_2023Jan_an_019-162.png}
+
+\begin{options}
+  \item{} 20
+  \item{} 200
+  \item{} 8
+  \item{} 150
+  \item{} 15
+  \item{} 80
+\end{options}
+\srcans{F}
+\end{qblock}
+\begin{qblock}
+\qhead{32}{Q278; One correct option}
+\noindent Consider two classifiers as shown in the following block of code:
+
+\blockimg{445.0pt}{n_2023Jan_an_020-170.png}
+
+\begin{options}
+  \item{} depth(clf1) $\geq$ depth(clf2)
+  \item{} depth(clf1) $\leq$ depth(clf2)
+  \item{} depth(clf1) = depth(clf2)
+  \item{} Insufficient Information
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{33}{Q279; One correct option}
+\noindent Consider the following code:
+
+\centredimg{367.5pt}{n_2023Jan_an_021-176.png}
+
+\begin{options}
+  \item{} d1 < d2 < d3 < d4
+  \item{} d1 $\leq$ d2 $\leq$ d3 $\leq$ d4
+  \item{} d1 > d2 > d3 > d4
+  \item{} d1 $\geq$ d2 $\geq$ d3 $\geq$ d4
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{34}{Q288; One or more correct options}
+\noindent Consider the following block of code:
+
+\blockimg{445.0pt}{n_2023Jan_an_027-245.png}
+
+\begin{options}
+  \item{} Number of samples at node N = 15. If it is split, it will result in 9 nodes in the left child and 6 nodes in the right child.
+  \item{} Number of samples at node N = 5. If it is split, it will result in 4 nodes in the left child and 2 nodes in the right child.
+  \item{} Number of samples at node N = 7. If it is split, it will result in 4 nodes in the left child and 3 nodes in the right child.
+  \item{} Number of samples at node N = 12. If it is split, it will result in 3 nodes in the left child and 9 nodes in the right child.
+\end{options}
+\srcans{B, C, D}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (FN)}
+\begin{qblock}
+\qhead{35}{Q271; One correct option}
+\noindent The following code produces an output of 0.9125. How is the output expected to change if we increase the max\_depth value?:
+
+\blockimg{445.0pt}{n_2023Jan_fn_016-146.png}
+
+\begin{options}
+  \item{} Output score is likely to increase.
+  \item{} Output score is likely to decrease.
+  \item{} Output score may increase or decrease.
+  \item{} Output score will remain the same.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q273; One correct option}
+\noindent Consider two classifiers as shown in the following block of code:
+
+\blockimg{445.0pt}{n_2023Jan_fn_017-159.png}
+
+\begin{options}
+  \item{} depth(clf1) $\geq$ depth(clf2)
+  \item{} depth(clf1) $\leq$ depth(clf2)
+  \item{} depth(clf1) = depth(clf2)
+  \item{} Insufficient Information
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{37}{Q285; One or more correct options}
+\noindent Consider the following block of code:
+
+\blockimg{445.0pt}{n_2023Jan_fn_025-250.png}
+
+\begin{options}
+  \item{} Number of samples at node N = 15. If it is split, it will result in 9 nodes in the left child and 6 nodes in the right child.
+  \item{} Number of samples at node N = 5. If it is split, it will result in 4 nodes in the left child and 2 nodes in the right child.
+  \item{} Number of samples at node N = 7. If it is split, it will result in 4 nodes in the left child and 3 nodes in the right child.
+  \item{} Number of samples at node N = 12. If it is split, it will result in 3 nodes in the left child and 9 nodes in the right child.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Jan-Term Quiz-2}
+\begin{qblock}
+\qhead{38}{Q187; One correct option}
+\noindent Consider the following code. How many DecisionTreeClassifier models will be trained internally?
+
+\blockimg{445.0pt}{n_2023Jan_q2_011-086.png}
+
+\begin{options}
+  \item{} 1000
+  \item{} 20
+  \item{} 10000
+  \item{} 100
+  \item{} 90
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{39}{Q194; One or more correct options}
+\noindent Which of the following is/are correct?
+
+\begin{options}
+  \item{} Decision trees are prone to underfitting.
+  \item{} By increasing the ‘max\_depth’ parameter in ‘DecisionTreeClassifier’, the tree is likely to underfit
+  \item{} By increasing the ‘min\_samples\_leaf’ parameter in ‘DecisionTreeClassifier’, the tree is likely to overfit.
+  \item{} By increasing the ‘min\_samples\_split’ parameter in ‘DecisionTreeClassifier’, the tree is likely to overfit.
+  \item{} By increasing the ‘ccp\_alpha’ parameter in ‘DecisionTreeClassifier’, the tree is likely to overfit.
+  \item{} None of these
+\end{options}
+\srcans{F}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q196; One or more correct options}
+\noindent Consider the following block of code:
+
+\blockimg{445.0pt}{n_2023Jan_q2_016-149.png}
+
+\begin{options}
+  \item{} Number of samples at node N = 10. If it is split, it will result in 4 nodes in the left child and 6 nodes in the right child.
+  \item{} Number of samples at node N = 6. If it is split, it will result in 3 nodes in the left child and 3 nodes in the right child.
+  \item{} Number of samples at node N = 12. If it is split, it will result in 2 nodes in the left child and 10 nodes in the right child.
+  \item{} Number of samples at node N = 4. If it is split, it will result in 3 nodes in the left child and 1 node in the right child.
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{41}{Q197; One correct option}
+\noindent Consider the following code with respect to some feature matrix X and target vector y:
+
+\blockimg{445.0pt}{n_2023Jan_q2_017-156.png}
+
+\begin{options}
+  \item{} The output score is likely to increase.
+  \item{} The output score is likely to decrease.
+  \item{} The change in ‘max\_depth’ is not likely to have any effect on the output.
+  \item{} If we increase the value of ‘max\_depth’ beyond 6, the code will throw an error, as the max\_depth can not be more than the product of ’min\_samples\_split’ and ’min\_samples\_leaf’.
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{42}{Q190; One correct option}
+\noindent When a node is split further in a decision tree:
+
+\begin{options}
+  \item{} It creates only two new children nodes always.
+  \item{} It can create two or more new children nodes always.
+  \item{} It depends on the cardinality of the categorical feature.
+  \item{} It depends on the scale of the numerical feature.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{43}{Q195; One or more correct options}
+\noindent Which of the following are hyper parameters in a decision tree?
+
+\begin{options}
+  \item{} Number of features
+  \item{} Number of minimum samples to split
+  \item{} Height of the tree
+  \item{} Diameter of the tree
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{44}{Q210; One correct option}
+\noindent Consider following statements regarding a decision tree model?
+
+\noindent 1. It is a parametric model. 2. It has a tendency to overfit if allowed to grow unconditionally. 3. It can be used for regression, classification and clustering problems. 4. It is one of the easiest machine learning models to interpret. 5. For classification problems, decision tree’s loss function is same as evaluation metric.
+
+\noindent Choose the option with all the correct statements:
+
+\begin{options}
+  \item{} 2, 3
+  \item{} 1, 3, 5
+  \item{} 3, 5
+  \item{} 2, 4
+  \item{} 1, 3, 4
+  \item{} 1, 2, 4
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{45}{Q189; One correct option}
+\noindent Consider following statements regarding a decision tree model:
+
+\noindent 1. It is a non-parametric model. 2. It has a tendency to underfit if allowed to grow unconditionally. 3. It can be used for regression and classification problems only, but not for clustering. 4. It is one of the most difficult machine learning models to interpret. 5. For regression problems, decision tree’s loss function and evaluation metric can be same.
+
+\noindent Choose the option with all the correct statements:
+
+\begin{options}
+  \item{} 1, 3, 5
+  \item{} 1, 3
+  \item{} 3, 5
+  \item{} 2, 4
+  \item{} 1, 3, 4
+  \item{} 1, 2, 4
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Sep-Term Quiz-2}
+\begin{qblock}
+\qhead{46}{Q223; One or more correct options}
+\blockimg{445.0pt}{n_2022Sep_q2_012-090.png}
+
+\begin{options}
+  \item{} \inlineimg{114.0pt}{n_2022Sep_q2_012-093.png}
+  \item{} \inlineimg{147.8pt}{n_2022Sep_q2_012-096.png}
+  \item{} \inlineimg{149.2pt}{n_2022Sep_q2_012-098.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{150.8pt}{n_2022Sep_q2_012-100.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{47}{Q224; One or more correct options}
+\noindent Which of the following are correct statements regarding cost complexity pruning?
+
+\begin{options}
+  \item{} It is useful in reducing overfitting in a decision tree.
+  \item{} It is useful in reducing underfitting in a decision tree.
+  \item{} This technique allows the decision tree to grow as much as possible, then it clips parts of the tree.
+  \item{} This technique doesn’t allow the decision tree to grow beyond a certain depth.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q232; Numerical answer}
+\blockimg{445.0pt}{n_2022Sep_q2_018-148.png}
+
+\srcans{4}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{49}{Q263; One correct option}
+\noindent For the following block of code, we get the output as 0.9875. How would the output change if we decrease max depth value ?:
+
+\blockimg{445.0pt}{n_2022May_fn_020-205.png}
+
+\begin{options}
+  \item{} Output score will definitely increase.
+  \item{} Output score will definitely decrease.
+  \item{} Output score may decrease or remain the same.
+  \item{} Code will throw an error because max\_depth can’t be less than 6.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{50}{Q264; One correct option}
+\noindent Consider the following block of code and mark the correct option.
+
+\blockimg{445.0pt}{n_2022May_fn_021-211.png}
+
+\begin{options}
+  \item{} The minimum number of samples required to split a leaf node is 5.
+  \item{} The minimum number of samples required to split an internal node is 6.
+  \item{} The minimum number of samples required to be at a leaf node is 4.
+  \item{} The minimum number of samples required to split an internal node is 5.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{51}{Q267; Numerical answer}
+\noindent In the given block of code, the Iris dataset having shape (150,4) has been loaded for model training. What do you think will be the output of the code given below?
+
+\blockimg{445.0pt}{n_2022May_fn_024-225.png}
+
+\srcans{4}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{52}{Q290; One correct option}
+\noindent In the following code, for what value of max\_depth, nodes are expanded until all leaves are pure or until all leaves contain less than min\_samples\_split samples?:
+
+\blockimg{445.0pt}{n_2022Jan_fn_006-051.png}
+
+\begin{options}
+  \item{} max\_depth = -1
+  \item{} max\_depth = 4
+  \item{} max\_depth = 0
+  \item{} max\_depth = None
+  \item{} max\_depth = float(‘inf’)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{53}{Q291; One correct option}
+\noindent We are working on an extremely large dataset. Which of the following options is more likely to reduce the difference between train and test error?
+
+\blockimg{444.3pt}{n_2022Jan_fn_007-058.png}
+
+\begin{options}
+  \item{} By decreasing min\_samples\_split
+  \item{} By decreasing min\_samples\_leaf
+  \item{} By decreasing max\_depth
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{54}{Q309; One correct option}
+\noindent What can you say about the following code?:
+
+\blockimg{445.0pt}{n_2022Jan_fn_020-177.png}
+
+\begin{options}
+  \item{} It will output the test score correctly.
+  \item{} It will lead to an error as max\_features can only be a value out of ‘auto’, ‘sqrt’, ‘log2’.
+  \item{} It will lead to an error as number of max\_features is more than the number of features present in the dataset.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{55}{Q313; One correct option}
+\noindent Consider the following code:
+
+\blockimg{445.0pt}{n_2022Jan_fn_023-201.png}
+\noindent A split point at any depth will only be considered if it leaves:
+
+\begin{options}
+  \item{} At max min\_samples\_leaf training samples in any of the left and right branches.
+  \item{} At max min\_samples\_leaf training samples in each of the left and right branches.
+  \item{} At least min\_samples\_leaf training samples in any of the left and right branches.
+  \item{} At least min\_samples\_leaf training samples in each of the left and right branches.
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{56}{Q316; One or more correct options}
+\noindent Select the correct options with respect to the following code:
+
+\blockimg{445.0pt}{n_2022Jan_fn_025-226.png}
+
+\begin{options}
+  \item{} Increasing min\_samples\_leaf will increase bias
+  \item{} Increasing min\_samples\_split will decrease variance
+  \item{} Increasing min\_samples\_leaf will decrease bias
+  \item{} Increasing min\_samples\_split will increase variance
+\end{options}
+\srcans{A, B}
+\end{qblock}

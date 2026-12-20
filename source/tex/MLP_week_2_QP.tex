@@ -1,0 +1,2278 @@
+\examheading{2026 Sept13 ET (AN)}
+\begin{qblock}
+\qhead{1}{Q3; One correct option}
+\noindent In the following question an Assertion (A) is followed by a Reason (R). Choose the correct option.
+
+\noindent \textbf{Assertion (A):} In a scikit-learn \inlineimg{60.8pt}{n_2026May_an_003-012.png}, the last step must be a transformer that implements both \inlineimg{25.5pt}{n_2026May_an_003-013.png} and \inlineimg{67.5pt}{n_2026May_an_003-014.png}.
+
+\noindent \textbf{Reason (R):} Only the intermediate steps of a \inlineimg{60.8pt}{n_2026May_an_003-015.png} are required to implement \inlineimg{67.5pt}{n_2026May_an_003-016.png}; the final estimator only needs to implement \inlineimg{25.5pt}{n_2026May_an_003-017.png}.
+
+\begin{options}
+  \item{} Both A and R are true, and R is the correct explanation of A
+  \item{} Both A and R are true, but R is not the correct explanation of A
+  \item{} A is true, but R is false
+  \item{} A is false, but R is true
+  \item{} Both A and R are false
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{2}{Q5; One correct option}
+\noindent A news article dataset contains 10,000 documents. The word "government" appears in 9,500 documents, while the word "cryptocurrency" appears in only 200 documents. A TF-IDF vectorizer is applied to this dataset. Which of the following statements is most likely true?
+
+\begin{options}
+  \item{} The TF value of "government" will always be lower than the TF value of "cryptocurrency" because it appears in more documents.
+  \item{} The IDF contribution of "cryptocurrency" will be higher than that of "government", even if both words occur the same number of times in a document.
+  \item{} If "government" appears 50 times in one article, its TF-IDF score must be higher than "cryptocurrency" appearing once in the same article.
+  \item{} Removing "government" from the vocabulary will always decrease model performance because it appears in most documents.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{3}{Q10; Numerical answer}
+\blockimg{445.0pt}{n_2026May_an_007-062.png}
+\noindent \inlineimg{88.5pt}{n_2026May_an_007-063.png} applies both transformers in parallel and concatenates their outputs side-by-side. How many columns does \inlineimg{54.0pt}{n_2026May_an_007-064.png} have? (Enter an integer)
+
+\srcans{11}
+\end{qblock}
+\begin{qblock}
+\qhead{4}{Q11; Numerical answer}
+\noindent What is the output of the following code?
+
+\noindent import pandas as pd from sklearn.preprocessing import OneHotEncoder
+
+\noindent df = pd.DataFrame(\{ "Color": ["Red", "Blue", "Green", "Blue", "Red"], "Size": ["S", "M", "L", "XL", "M"] \})
+
+\noindent encoder = OneHotEncoder(drop="first", sparse\_output=False)
+
+\noindent X = encoder.fit\_transform(df) print(X.shape[1])
+
+\srcans{5}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q14; Numerical answer}
+\blockimg{445.0pt}{n_2026May_an_009-066.png}
+\noindent After scaling, what is the SUM of the transformed values of all samples whose ORIGINAL value equals 4? (Enter up to 2 decimals)
+
+\srcans{-1.50}
+\end{qblock}
+\begin{qblock}
+\qhead{6}{Q17; One or more correct options}
+\noindent The following categorical-encoding transformers are available in scikit-learn: \inlineimg{88.5pt}{n_2026May_an_011-068.png}, \inlineimg{102.8pt}{n_2026May_an_011-069.png}, \inlineimg{95.2pt}{n_2026May_an_011-070.png}, \inlineimg{137.2pt}{n_2026May_an_011-071.png}. Select ALL statements that are correct.
+
+\begin{options}
+  \item{} \inlineimg{88.5pt}{n_2026May_an_011-074.png} can transform only 1-D data, whereas \inlineimg{102.8pt}{n_2026May_an_011-075.png} can operate on multi-dimensional (multi-feature) data.
+  \item{} By default (with no dropping), \inlineimg{95.2pt}{n_2026May_an_011-078.png} creates K binary columns for a feature with K distinct categories.
+  \item{} \inlineimg{137.2pt}{n_2026May_an_011-081.png} is designed to encode samples where each sample is associated with a set of labels.
+  \item{} \inlineimg{102.8pt}{n_2026May_an_011-083.png} is preferred over \inlineimg{95.2pt}{n_2026May_an_011-084.png} for nominal (unordered) categories because it prevents the model from assuming any ordering among the categories.
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{7}{Q18; One or more correct options}
+\noindent Consider the following code:
+
+\blockimg{424.2pt}{n_2026May_an_012-085.png}
+\noindent Which of the following are correct?
+
+\begin{options}
+  \item{} X\_new contains exactly 5 features.
+  \item{} selector.support\_.sum() is equal to 5.
+  \item{} RFE selects the first 5 columns of X.
+  \item{} RFE repeatedly removes the least important features according to the estimator.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\begin{qblock}
+\qhead{8}{Q3; One correct option}
+\blockimg{424.2pt}{n_2026May_fn_003-012.png}
+\noindent How many features remain in X\_new after the transformation?
+
+\begin{options}
+  \item{} 0
+  \item{} 1
+  \item{} 2
+  \item{} 3
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{9}{Q4; One correct option}
+\noindent Determine the output of the following text preprocessing pipeline:
+
+\blockimg{445.0pt}{n_2026May_fn_003-018.png}
+
+\begin{options}
+  \item{} ['red','blue','green','yellow']
+  \item{} ['blue' 'red','yellow']
+  \item{} ['blue' 'red']
+  \item{} ['red','blue','green']
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{10}{Q7; Numerical answer}
+\noindent What is the output of the following preprocessing pipeline code? (Round off to 2 decimal places if applicable)
+
+\centredimg{348.0pt}{n_2026May_fn_005-042.png}
+
+\srcans{2.50}
+\end{qblock}
+\begin{qblock}
+\qhead{11}{Q9; Numerical answer}
+\centredimg{390.0pt}{n_2026May_fn_006-044.png}
+\noindent The pipeline first imputes the missing value with the (mean) strategy and then standardizes the column. What is the value of \inlineimg{81.8pt}{n_2026May_fn_007-045.png} (the transformed value of the first sample, whose original value is 2)? (Enter up to 2 decimals)
+
+\srcans{-1.6 to -1.3}
+\end{qblock}
+\begin{qblock}
+\qhead{12}{Q13; Numerical answer}
+\noindent Consider the following feature matrix with one missing entry, imputed using \inlineimg{75.0pt}{n_2026May_fn_009-048.png}:
+
+\blockimg{417.2pt}{n_2026May_fn_009-049.png}
+\noindent The nearest neighbours are decided using the nan-aware (weighted) Euclidean distance computed over the present coordinates. What is the imputed value at position \inlineimg{109.5pt}{n_2026May_fn_009-050.png}? (Enter up to 2 decimals)
+
+\srcans{5.50}
+\end{qblock}
+\begin{qblock}
+\qhead{13}{Q15; One or more correct options}
+\noindent Select the false statements:
+
+\begin{options}
+  \item{} StandardScaler ensures the features correspond to a uniform distribution after scaling.
+  \item{} MinMaxScaler ensures that feature values follow a Gaussian Distribution
+  \item{} OridnalEncoder is best for data which contains values corresponding to a Normal Distribution.
+  \item{} Pipeline helps us apply separate transformations to numerical and categorical columns directly.
+\end{options}
+\srcans{A, B, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{14}{Q17; One or more correct options}
+\noindent Regarding building pipelines with \inlineimg{60.8pt}{n_2026May_fn_011-068.png} and \inlineimg{95.2pt}{n_2026May_fn_011-069.png}, select all statements that are correct.
+
+\begin{options}
+  \item{} Every intermediate step of a \inlineimg{60.8pt}{n_2026May_fn_011-072.png} must be a transformer, i.e. it must implement both \inlineimg{25.5pt}{n_2026May_fn_011-073.png} and \inlineimg{67.5pt}{n_2026May_fn_011-074.png}.
+  \item{} The final estimator of a \inlineimg{60.8pt}{n_2026May_fn_011-077.png} only needs to implement \inlineimg{25.5pt}{n_2026May_fn_011-078.png}.
+  \item{} \inlineimg{95.2pt}{n_2026May_fn_011-080.png} requires the user to supply an explicit name for each step, just like \inlineimg{60.8pt}{n_2026May_fn_011-081.png}.
+  \item{} A \inlineimg{60.8pt}{n_2026May_fn_011-084.png} object exposes the interface (e.g. \inlineimg{54.0pt}{n_2026May_fn_011-085.png}) of its last step.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{15}{Q18; One or more correct options}
+\noindent Consider the following implementation of PCA:
+
+\centredimg{362.2pt}{n_2026May_fn_012-086.png}
+\noindent Which of the following are correct?
+
+\begin{options}
+  \item{} X\_pca.shape[1] is equal to the original number of features.
+  \item{} The sum of pca.explained\_variance\_ratio\_ is at least 0.95.
+  \item{} len(pca.explained\_variance\_ratio\_) is equal to X\_pca.shape[1].
+  \item{} The principal components correspond to the original features with the highest variance.
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{16}{Q26; One or more correct options}
+\noindent Identify the lines with errors in the given code snippet:
+
+\blockimg{445.0pt}{n_2026May_fn_017-139.png}
+
+\begin{options}
+  \item{} There are no errors in the code
+  \item{} Line1
+  \item{} Line2
+  \item{} Line3
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\begin{qblock}
+\qhead{17}{Q12; Numerical answer}
+\noindent Consider the following code snippet and answer the question that follows:
+
+\blockimg{445.0pt}{n_2026Jan_an_010-067.png}
+\noindent Enter the value obtained as output
+
+\srcans{6}
+\end{qblock}
+\begin{qblock}
+\qhead{18}{Q17; One or more correct options}
+\noindent Which of the following statements regarding Tfidf Vectorizer is true?
+
+\begin{options}
+  \item{} Setting \inlineimg{109.5pt}{n_2026Jan_an_013-086.png} ensures that a term appearing in all documents will have an IDF value equal to zero
+  \item{} Setting \inlineimg{102.8pt}{n_2026Jan_an_013-088.png} creates an additional copy of each token in lowercase in the vocabulary
+  \item{} Setting \inlineimg{123.8pt}{n_2026Jan_an_013-091.png} ensures that only the 1000 most frequent terms are kept in the vocabulary
+  \item{} Setting \inlineimg{60.8pt}{n_2026Jan_an_013-094.png} will lead to terms with document frequency strictly lesser than 3 being ignored while building vocabulary
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{19}{Q24; Numerical answer}
+\noindent Consider the following dataset X with 6 samples and 3 features and answer the given subquestions.
+
+\blockimg{445.0pt}{n_2026Jan_an_017-141.png}
+\noindent What is the sum of all values of the first column of \inlineimg{95.2pt}{n_2026Jan_an_018-142.png}? (Round off to two decimal places)
+
+\srcans{-0.46 to -0.44}
+\end{qblock}
+\begin{qblock}
+\qhead{20}{Q25; Numerical answer}
+\noindent What is the output obtained while running \hfil\penalty0\hfilneg \inlineimg{179.2pt}{n_2026Jan_an_018-143.png}?
+
+\srcans{1}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{21}{Q7; One correct option}
+\centredimg{340.5pt}{n_2026Jan_fn_007-034.png}
+
+\begin{options}
+  \item{} StandardScaler is fitted once on full X\_train before cross-validation
+  \item{} Scaling parameters are recomputed independently in each CV fold
+  \item{} GridSearchCV causes data leakage because scaling occurs before splitting
+  \item{} Scaling is applied only after selecting the best model
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{22}{Q19; Numerical answer}
+\blockimg{445.0pt}{n_2026Jan_fn_015-122.png}
+
+\srcans{14}
+\end{qblock}
+\begin{qblock}
+\qhead{23}{Q22; Numerical answer}
+\noindent Consider the following dataset X with 4 samples and 4 features and answer the subquestions.
+
+\blockimg{424.2pt}{n_2026Jan_fn_018-128.png}
+\noindent Standard Scaler is applied to the dataset X and the transformed dataset is called X\_scaled. What is the maximum value in X\_scaled? (Round off to two decimal places) [Hint: population variance]
+
+\srcans{1.3 to 1.4}
+\end{qblock}
+\begin{qblock}
+\qhead{24}{Q23; Numerical answer}
+\noindent Feature selection is done on the dataset X using VarianceThreshold with the threshold as 0.3. The transformed dataset is called X\_selected. How many features are present in X\_selected?
+
+\srcans{4}
+\end{qblock}
+\begin{qblock}
+\qhead{25}{Q25; One or more correct options}
+\noindent Which of the following statements regarding CountVectorizer are correct?
+
+\begin{options}
+  \item{} Setting \inlineimg{60.8pt}{n_2026Jan_fn_019-137.png} will lead to terms with document frequency strictly greater than 3 being ignored while building vocabulary
+  \item{} Setting \inlineimg{137.2pt}{n_2026Jan_fn_020-139.png} extracts unigrams, bigrams and trigrams
+  \item{} Setting \inlineimg{109.5pt}{n_2026Jan_fn_020-141.png} will always increase the size of the vocabulary
+  \item{} Setting \inlineimg{81.8pt}{n_2026Jan_fn_020-144.png} changes all non zero counts to 1
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (AN)}
+\begin{qblock}
+\qhead{26}{Q7; Numerical answer}
+\noindent What is the output of the following standard scaler transformation?
+
+\centredimg{372.0pt}{n_2025Sep_an_004-033.png}
+
+\srcans{0}
+\end{qblock}
+\begin{qblock}
+\qhead{27}{Q9; One or more correct options}
+\noindent Which of the following algorithms \textbf{don't} get impacted by feature scaling?
+
+\begin{options}
+  \item{} LinearRegression
+  \item{} KNN
+  \item{} KMeans
+  \item{} DecisionTree
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{28}{Q10; Numerical answer}
+\noindent Consider the following data preprocessing code. What are the number of zero(s) in the transformed labels vector after applying label encoding?
+
+\blockimg{445.0pt}{n_2025Sep_an_006-040.png}
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{29}{Q15; One correct option}
+\noindent You are using a ColumnTransformer to preprocess a dataset before training a model:
+
+\blockimg{445.0pt}{n_2025Sep_an_009-059.png}
+\noindent What will be the shape of the transformed matrix X?
+
+\begin{options}
+  \item{} (3,2)
+  \item{} (4,4)
+  \item{} (3,4)
+  \item{} (4,3)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{30}{Q16; Numerical answer}
+\centredimg{377.2pt}{n_2025Sep_an_010-065.png}
+
+\srcans{7}
+\end{qblock}
+\begin{qblock}
+\qhead{31}{Q19; One correct option}
+\noindent What is the output of the following code?
+
+\centredimg{357.0pt}{n_2025Sep_an_013-073.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{82.5pt}{n_2025Sep_an_013-076.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{82.5pt}{n_2025Sep_an_013-078.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{75.0pt}{n_2025Sep_an_013-080.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{67.5pt}{n_2025Sep_an_014-082.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{32}{Q27; Numerical answer}
+\noindent What is the output of the following code?
+
+\blockimg{445.0pt}{n_2025Sep_an_018-119.png}
+
+\srcans{5}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{33}{Q3; One correct option}
+\noindent You are using a ColumnTransformer to preprocess a dataset before training a model:
+
+\blockimg{445.0pt}{n_2025Sep_fn_003-012.png}
+\noindent What will be the shape of the transformed matrix X?
+
+\begin{options}
+  \item{} (3,2)
+  \item{} (3,3)
+  \item{} (3,4)
+  \item{} (4,3)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{34}{Q7; Numerical answer}
+\centredimg{256.5pt}{n_2025Sep_fn_006-035.png}
+
+\srcans{6}
+\end{qblock}
+\begin{qblock}
+\qhead{35}{Q8; One correct option}
+\noindent You are given the following DataFrame:
+
+\blockimg{445.0pt}{n_2025Sep_fn_007-036.png}
+\noindent You want to perform the following imputation strategy:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Age $\rightarrow$ Replace missing values with the mean Age of each Department
+  \item Salary $\rightarrow$ Replace missing values with the median Salary of the entire column
+  \item Department $\rightarrow$ No imputation
+\end{itemize}
+\noindent Which of the following code snippets correctly performs the above imputation?
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Sep_fn_007-038.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Sep_fn_007-040.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Sep_fn_007-043.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{372.0pt}{n_2025Sep_fn_008-045.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{36}{Q11; Numerical answer}
+\blockimg{445.0pt}{n_2025Sep_fn_009-054.png}
+\noindent For the given above code calculate the sparcity (\% of zeros) in . one\_hot
+
+\noindent Enter your answer in percentage rounded to 2 decimals.
+
+\srcans{80.00}
+\end{qblock}
+\begin{qblock}
+\qhead{37}{Q15; Numerical answer}
+\noindent What will be the output of the following code ? (Round to two decimals)
+
+\centredimg{357.0pt}{n_2025Sep_fn_012-073.png}
+
+\srcans{0.5}
+\end{qblock}
+\begin{qblock}
+\qhead{38}{Q19; One or more correct options}
+\noindent Select the correctly matched pairs of sklearn functions with the use of , and . fit fit\_transform transform
+
+\begin{options}
+  \item{} Learning the weights of logistic regression model on training data - fit\_transform
+  \item{} Creating a decision tree on the training data - fit
+  \item{} fitting on test data - MinMaxScaler fit\_transform
+  \item{} fitting on train data - MinMaxScaler fit\_transform
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{39}{Q20; Numerical answer}
+\noindent What is the output of the following code?
+
+\blockimg{445.0pt}{n_2025Sep_fn_015-102.png}
+
+\srcans{4}
+\end{qblock}
+\begin{qblock}
+\qhead{40}{Q27; Numerical answer}
+\noindent Consider the following code snippet:
+
+\blockimg{445.0pt}{n_2025Sep_fn_020-135.png}
+\noindent If the shape of \textbf{X} is \inlineimg{48.0pt}{n_2025Sep_fn_020-136.png}, what will be the number of features in \textbf{X\_transformed}?
+
+\srcans{36}
+\end{qblock}
+\begin{qblock}
+\qhead{41}{Q29; One or more correct options}
+\noindent Which of the following algorithms may get impacted by feature scaling?
+
+\begin{options}
+  \item{} LinearRegression
+  \item{} DecisionTree
+  \item{} SVM
+  \item{} NaiveBayes
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{42}{Q31; One correct option}
+\noindent What could be the output for below code
+
+\blockimg{445.0pt}{n_2025Sep_fn_023-157.png}
+
+\begin{options}
+  \item{} ['document' 'first' 'is' 'second' 'the' 'this']
+  \item{} \{'this': 5, 'is': 2, 'the': 4, 'first': 1, 'document': 0, 'second': 3\}
+  \item{} [5, 2, 4, 1, 0, 3]
+  \item{} \mbox{}\par\nopagebreak\optimg{169.5pt}{n_2025Sep_fn_023-163.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (AN)}
+\begin{qblock}
+\qhead{43}{Q12; One or more correct options}
+\blockimg{445.0pt}{n_2025May_an_007-080.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_an_007-083.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_an_007-086.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_an_007-088.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_an_008-090.png}
+  \item{} \inlineimg{85.5pt}{n_2025May_an_008-092.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{44}{Q13; One or more correct options}
+\blockimg{445.0pt}{n_2025May_an_008-093.png}
+
+\begin{options}
+  \item{} Saves computation time by reusing results of expensive transformations when inputs and parameters have not changed.
+  \item{} Helps speed up repeated runs of cross-validation involving the same transformation steps.
+  \item{} Reduces CPU usage by running transformations in parallel threads automatically.
+  \item{} Improves efficiency in hyperparameter search by avoiding redundant computations in pipeline steps.
+  \item{} Guarantees better generalization performance on the test set.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{45}{Q18; Numerical answer}
+\blockimg{445.0pt}{n_2025May_an_010-131.png}
+
+\srcans{10}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{46}{Q180; One or more correct options}
+\blockimg{445.0pt}{n_2025May_fn_007-082.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{373.5pt}{n_2025May_fn_007-085.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_007-088.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_007-090.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_007-092.png}
+  \item{} \inlineimg{87.8pt}{n_2025May_fn_007-094.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\begin{qblock}
+\qhead{47}{Q181; One or more correct options}
+\blockimg{445.0pt}{n_2025May_fn_008-095.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_008-098.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_008-101.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_008-103.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_008-106.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{416.2pt}{n_2025May_fn_008-108.png}
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{48}{Q187; Numerical answer}
+\blockimg{445.0pt}{n_2025May_fn_011-153.png}
+
+\srcans{11}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (AN)}
+\begin{qblock}
+\qhead{49}{Q172; One correct option}
+\blockimg{445.0pt}{n_2025Jan_an_002-005.png}
+
+\begin{options}
+  \item{} [0.25, 1, 0, 0]
+  \item{} [0.5, 0, 1, 0]
+  \item{} [0, 1, 0, 0]
+  \item{} [1, 0, 0, 1]
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{50}{Q173; One correct option}
+\noindent Consider the following code snippet:
+
+\blockimg{445.0pt}{n_2025Jan_an_003-011.png}
+
+\begin{options}
+  \item{} (20640, 8)
+  \item{} (20640, 5)
+  \item{} (20640, 44)
+  \item{} (20640, 49)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{51}{Q194; Numerical answer}
+\blockimg{435.0pt}{n_2025Jan_an_017-192.png}
+
+\srcans{9.2}
+\end{qblock}
+\newpage
+\examheading{2025 Apr13 ET (FN)}
+\begin{qblock}
+\qhead{52}{Q44; One correct option}
+\centredimg{372.0pt}{n_2025Jan_fn_003-013.png}
+
+\begin{options}
+  \item{} \inlineimg{64.5pt}{n_2025Jan_fn_003-015.png}
+  \item{} \inlineimg{87.0pt}{n_2025Jan_fn_003-017.png}
+  \item{} \inlineimg{81.0pt}{n_2025Jan_fn_003-019.png}
+  \item{} \inlineimg{60.0pt}{n_2025Jan_fn_003-022.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2025 Feb23 Quiz-1}
+\begin{qblock}
+\qhead{53}{Q148; One correct option}
+\noindent Why is data preprocessing necessary before using it for model building?
+
+\begin{options}
+  \item{} The data may contain outliers or missing values due to errors in data collection.
+  \item{} Features may have different scales, affecting model performance.
+  \item{} The dataset may include non-numerical features that need to be converted to numerical representations.
+  \item{} All of these
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{54}{Q153; One or more correct options}
+\blockimg{445.0pt}{n_2025Jan_q1_005-044.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{336.8pt}{n_2025Jan_q1_005-047.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025Jan_q1_005-049.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2025Jan_q1_006-051.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{408.8pt}{n_2025Jan_q1_006-054.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{55}{Q155; Numerical answer}
+\blockimg{445.0pt}{n_2025Jan_q1_006-063.png}
+
+\srcans{3.5}
+\end{qblock}
+\begin{qblock}
+\qhead{56}{Q163; One correct option}
+\noindent Consider the Following codeblock for the given subquestions.
+
+\blockimg{445.0pt}{n_2025Jan_q1_010-106.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{284.2pt}{n_2025Jan_q1_011-107.png}
+
+\begin{options}
+  \item{} (7,5)
+  \item{} (3,5)
+  \item{} (5,3)
+  \item{} (5,7)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{57}{Q164; Numerical answer}
+\centredimg{291.0pt}{n_2025Jan_q1_011-113.png}
+
+\srcans{13}
+\end{qblock}
+\begin{qblock}
+\qhead{58}{Q165; Numerical answer}
+\centredimg{289.5pt}{n_2025Jan_q1_011-114.png}
+
+\srcans{36}
+\end{qblock}
+\begin{qblock}
+\qhead{59}{Q166; One correct option}
+\blockimg{445.0pt}{n_2025Jan_q1_012-115.png}
+
+\begin{options}
+  \item{} \inlineimg{99.0pt}{n_2025Jan_q1_012-117.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{182.2pt}{n_2025Jan_q1_012-119.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{183.8pt}{n_2025Jan_q1_012-121.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{182.2pt}{n_2025Jan_q1_012-124.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{185.2pt}{n_2025Jan_q1_012-126.png} \textbf{Maths1}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2024 Dec22 ET (AN)}
+\begin{qblock}
+\qhead{60}{Q332; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_002-013.png}
+
+\begin{options}
+  \item{} 4
+  \item{} 5
+  \item{} 3
+  \item{} 6
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{61}{Q333; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_002-019.png}
+
+\begin{options}
+  \item{} [5, 6]
+  \item{} [4, 5]
+  \item{} [8, 6]
+  \item{} [2, 3]
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{62}{Q343; One correct option}
+\blockimg{445.0pt}{n_2024Sep_an_008-084.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{256.5pt}{n_2024Sep_an_008-086.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Sep_an_008-089.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{249.8pt}{n_2024Sep_an_008-091.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{240.8pt}{n_2024Sep_an_008-093.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{63}{Q354; One or more correct options}
+\noindent Which of the following are techniques for dimensionality reduction?
+
+\begin{options}
+  \item{} PCA (Principal Component Analysis)
+  \item{} StandardScaler
+  \item{} Lasso Regression
+  \item{} t-SNE (t-distributed Stochastic Neighbor Embedding)
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{64}{Q363; Numerical answer}
+\blockimg{445.0pt}{n_2024Sep_an_019-264.png}
+
+\srcans{4}
+\end{qblock}
+\newpage
+\examheading{2024 Dec01 Quiz-2}
+\begin{qblock}
+\qhead{65}{Q133; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q2_004-032.png}
+
+\begin{options}
+  \item{} The data will be standardized without centering, preserving the mean of the dataset.
+  \item{} The data will be centered but not scaled, leading to variance issues.
+  \item{} The parameter has no effect; the data will always be centered regardless of this setting.
+  \item{} The scaling operation will be disabled entirely, leaving the data unchanged.
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{66}{Q149; Numerical answer}
+\blockimg{445.0pt}{n_2024Sep_q2_012-154.png}
+
+\srcans{7}
+\end{qblock}
+\begin{qblock}
+\qhead{67}{Q150; Numerical answer}
+\blockimg{445.0pt}{n_2024Sep_q2_013-155.png}
+
+\srcans{3.5}
+\end{qblock}
+\newpage
+\examheading{2024 Oct27 Quiz-1}
+\begin{qblock}
+\qhead{68}{Q34; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_005-061.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\centredimg{252.8pt}{n_2024Sep_q1_005-062.png}
+
+\begin{options}
+  \item{} (4, 5)
+  \item{} (4, 6)
+  \item{} (4, 7)
+  \item{} (4, 8)
+  \item{} None of these
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{69}{Q35; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{262.5pt}{n_2024Sep_q1_005-069.png}
+
+\begin{options}
+  \item{} 0.0
+  \item{} 0.5
+  \item{} -0.5
+  \item{} 1
+  \item{} None of these
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{70}{Q36; One or more correct options}
+\noindent Which of the following preprocessing techniques helps in handling categorical features in a dataset?
+
+\begin{options}
+  \item{} One-hot encoding
+  \item{} StandardScaler
+  \item{} Label encoding
+  \item{} MinMaxScaler
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{71}{Q37; One or more correct options}
+\noindent Which of the following imputation strategies can be used for handling missing values?
+
+\begin{options}
+  \item{} Filling with mean or median
+  \item{} Deleting the rows with missing values
+  \item{} Using a predictive model to estimate missing values
+  \item{} Using a random generator to fill missing values
+\end{options}
+\srcans{A, B, C}
+\end{qblock}
+\begin{qblock}
+\qhead{72}{Q41; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_008-112.png}
+
+\begin{options}
+  \item{} 0 and 1
+  \item{} 2 and 3
+  \item{} 0 and 3
+  \item{} 1 and 2
+  \item{} 1 and 3
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{73}{Q42; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_008-119.png}
+
+\begin{options}
+  \item{} 0
+  \item{} 4
+  \item{} 6
+  \item{} None of these
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{74}{Q44; One correct option}
+\noindent You are working on a machine learning project and have received a dataset containing numeric and categorical features. The dataset has some missing values and potential outliers. Given the following data cleaning steps: 1. Use One-Hot Encoding for categorical variables. 2. Impute missing values with feature’s mean for numeric features. 3. Remove duplicates. 4. Standardize numeric features using Z-score normalization. 5. Identify and handle outliers using the IQR method.
+
+\noindent Which of the following represents the MOST appropriate sequence for preparing the data for a machine learning model?
+
+\begin{options}
+  \item{} 1 $\rightarrow$ 4 $\rightarrow$ 2 $\rightarrow$ 3 $\rightarrow$ 5
+  \item{} 3 $\rightarrow$ 2 $\rightarrow$ 1 $\rightarrow$ 4 $\rightarrow$ 5
+  \item{} 2 $\rightarrow$ 3 $\rightarrow$ 1 $\rightarrow$ 5 $\rightarrow$ 4
+  \item{} 3 $\rightarrow$ 5 $\rightarrow$ 2 $\rightarrow$ 1 $\rightarrow$ 4
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{75}{Q45; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_010-136.png}
+
+\begin{options}
+  \item{} 2
+  \item{} 3
+  \item{} 1
+  \item{} None of these
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{76}{Q46; One correct option}
+\centredimg{370.5pt}{n_2024Sep_q1_011-142.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{68.2pt}{n_2024Sep_q1_011-144.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{87.8pt}{n_2024Sep_q1_011-146.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{65.2pt}{n_2024Sep_q1_011-148.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{76.5pt}{n_2024Sep_q1_011-151.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{77}{Q48; One correct option}
+\blockimg{445.0pt}{n_2024Sep_q1_012-158.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{76.5pt}{n_2024Sep_q1_012-160.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{73.5pt}{n_2024Sep_q1_012-162.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{97.5pt}{n_2024Sep_q1_012-165.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{95.2pt}{n_2024Sep_q1_012-167.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (AN)}
+\begin{qblock}
+\qhead{78}{Q364; One correct option}
+\noindent In which of the option given below data preprocessing is required?
+
+\begin{options}
+  \item{} In some columns which has values between 0 and 1.
+  \item{} A column contains entity names such as ‘Chennai’, ‘CHENNAI’ and ‘MADRAS’.
+  \item{} The data has only numbers in all the columns.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{79}{Q387; One or more correct options}
+\noindent Which of the following processes can be done if we have a dataset with imbalanced target class distribution?
+
+\begin{options}
+  \item{} Remove all the minority classes
+  \item{} Up-sample the minority classes
+  \item{} Remove all the majority classes
+  \item{} Down-sample the majority classes
+  \item{} create synthetic samples to balance the classes
+\end{options}
+\srcans{B, D, E}
+\end{qblock}
+\newpage
+\examheading{2024 Sept01 ET (FN)}
+\begin{qblock}
+\qhead{80}{Q299; One correct option}
+\blockimg{445.0pt}{n_2024May_fn_005-027.png}
+
+\begin{options}
+  \item{} DictVectorizer
+  \item{} HashingVectorizer
+  \item{} FeatureHasher
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{81}{Q300; One correct option}
+\noindent Which of the following is an example of an ordinal variable?
+
+\begin{options}
+  \item{} Blood type (A, B, AB, O)
+  \item{} Satisfaction rating (Very Unsatisfied, Unsatisfied, Neutral, Satisfied, Very Satisfied)
+  \item{} Height of individuals
+  \item{} Gender
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{82}{Q313; One correct option}
+\noindent Consider the following ML task/steps for a regression dataset:
+
+\noindent 1. Read the data from a file (named ‘dataset.csv’). It has 7 columns. The last column is the target variable, all 6 features numerical. 2. Remove rows which has target values missing. 3. Split the data into training and test sets. Take randomly the 70\% of rows in the training set and the rest of them into the test set. 4. Fill the missing values in the features by KNNImputer using 3 nearest neighbours. 5. Train a \textbf{LinearRegression} model on the training set. 6. Report R2 score on the test set.
+
+\noindent Which of the following code snippets correctly accomplishes the above task? Assume necessary imports.
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_fn_011-120.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_fn_012-122.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_fn_012-124.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_fn_012-126.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024May_fn_012-128.png}
+  \item{} \inlineimg{84.8pt}{n_2024May_fn_013-130.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2024 Aug04 Quiz-2}
+\begin{qblock}
+\qhead{83}{Q141; Numerical answer}
+\blockimg{445.0pt}{n_2024May_q2_010-097.png}
+
+\srcans{2}
+\end{qblock}
+\newpage
+\examheading{2024 July07 Quiz-1}
+\begin{qblock}
+\qhead{84}{Q140; One or more correct options}
+\noindent Which of the following choice(s) are correct ?
+
+\begin{options}
+  \item{} Null values cannot be interpreted by the model hence we need to handle them accordingly.
+  \item{} Null values cannot be replaced because we can not manipulate the dataset.
+  \item{} We should let the sklearn or software automatically decide how to handle different kinds of missing values.
+  \item{} Different types of representation of missing values could be seen in the dataset.
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{85}{Q143; One correct option}
+\noindent We need to preprocess the data before using it for model building due to which of the following reasons ?
+
+\begin{options}
+  \item{} Due to errors in data capture, data may contain outliers or missing values.
+  \item{} Different features may be at different scales.
+  \item{} Data contains non numerical features.
+  \item{} All of these
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{86}{Q144; One correct option}
+\noindent Consider following data and answer the given subquestions:
+
+\centredimg{327.8pt}{n_2024May_q1_007-080.png}
+\noindent Each row represents a data point. There are exactly 4 points. The index of points starts from 0 and ends at 3 (included).
+
+\noindent Which of the following pairs have the highest euclidean distance? Note: take care of the missing values and adjust accordingly. The options refer to the indices of points.
+
+\begin{options}
+  \item{} 1 and 2
+  \item{} 0 and 2
+  \item{} 1 and 3
+  \item{} 2 and 3
+  \item{} 0 and 1
+  \item{} There is a tie between two or more options.
+  \item{} None of these.
+\end{options}
+\srcans{E}
+\end{qblock}
+\begin{qblock}
+\qhead{87}{Q145; One correct option}
+\noindent Which of the following pairs have the smallest euclidean distance? Note: take care of the missing values and adjust accordingly. The options refer to the indices of points.
+
+\begin{options}
+  \item{} 1 and 2
+  \item{} 0 and 2
+  \item{} 1 and 3
+  \item{} 2 and 3
+  \item{} 0 and 1
+  \item{} There is a tie between two or more options.
+  \item{} None of these.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{88}{Q146; Numerical answer}
+\noindent Consider following data and code snippet:
+
+\blockimg{445.0pt}{n_2024May_q1_009-097.png}
+\noindent Based on the above data, answer the given subquestions.
+
+\noindent What will be the output of the following code snippet:
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{209.2pt}{n_2024May_q1_009-098.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{4}
+\end{qblock}
+\begin{qblock}
+\qhead{89}{Q147; Numerical answer}
+\noindent What will be the output of the following code snippet:
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{180.0pt}{n_2024May_q1_009-099.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{0.5}
+\end{qblock}
+\begin{qblock}
+\qhead{90}{Q148; Numerical answer}
+\noindent What will be the output of the following code snippet:
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{193.5pt}{n_2024May_q1_010-100.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{1.0}
+\end{qblock}
+\begin{qblock}
+\qhead{91}{Q149; Numerical answer}
+\noindent What will be the output of the following code snippet:
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{180.8pt}{n_2024May_q1_010-101.png}
+
+\noindent Enter -1, if you think the above code snippet will generate an error.
+
+\srcans{0.4}
+\end{qblock}
+\begin{qblock}
+\qhead{92}{Q150; One or more correct options}
+\noindent Which of the following can be used to get the simpleimputer object?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{189.8pt}{n_2024May_q1_011-103.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{178.5pt}{n_2024May_q1_011-106.png}
+  \item{} \inlineimg{130.5pt}{n_2024May_q1_011-109.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{238.5pt}{n_2024May_q1_011-111.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{194.2pt}{n_2024May_q1_011-113.png}
+  \item{} \inlineimg{72.8pt}{n_2024May_q1_011-115.png}
+  \item{} \inlineimg{84.0pt}{n_2024May_q1_011-117.png}
+\end{options}
+\srcans{B, C}
+\end{qblock}
+\newpage
+\examheading{2024 Apr28 ET (FN)}
+\begin{qblock}
+\qhead{93}{Q259; One correct option}
+\blockimg{445.0pt}{n_2024Jan_fn_008-057.png}
+
+\begin{options}
+  \item{} \inlineimg{99.0pt}{n_2024Jan_fn_008-060.png}
+  \item{} \inlineimg{115.5pt}{n_2024Jan_fn_008-062.png}
+  \item{} \inlineimg{124.5pt}{n_2024Jan_fn_008-064.png}
+  \item{} \inlineimg{117.0pt}{n_2024Jan_fn_008-066.png}
+  \item{} \inlineimg{94.5pt}{n_2024Jan_fn_008-068.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{94}{Q278; Numerical answer}
+\centredimg{325.5pt}{n_2024Jan_fn_021-206.png}
+
+\srcans{0.5}
+\end{qblock}
+\begin{qblock}
+\qhead{95}{Q284; Numerical answer}
+\blockimg{445.0pt}{n_2024Jan_fn_026-212.png}
+
+\srcans{1.00}
+\end{qblock}
+\newpage
+\examheading{2024 Mar24 Quiz-2}
+\begin{qblock}
+\qhead{96}{Q213; One correct option}
+\blockimg{445.0pt}{n_2024Jan_q2_008-073.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_q2_008-075.png}
+  \item{} \inlineimg{96.0pt}{n_2024Jan_q2_009-077.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{373.5pt}{n_2024Jan_q2_009-080.png}
+  \item{} \inlineimg{94.5pt}{n_2024Jan_q2_009-082.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{97}{Q224; Numerical answer}
+\blockimg{445.0pt}{n_2024Jan_q2_016-172.png}
+
+\srcans{17}
+\end{qblock}
+\newpage
+\examheading{2024 Feb25 Quiz-1}
+\begin{qblock}
+\qhead{98}{Q203; One correct option}
+\noindent In which of the following scenarios is data cleaning most required?
+
+\begin{options}
+  \item{} Data has missing values and categorical string data.
+  \item{} Data consists a lot of outliers based on values in target(y) column
+  \item{} The data consists solely of numerical values and are on a similar scale.
+  \item{} None of the choices
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{99}{Q209; One correct option}
+\blockimg{445.0pt}{n_2024Jan_q1_015-117.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q1_015-120.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q1_016-122.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q1_016-124.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2024Jan_q1_017-126.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{100}{Q213; One or more correct options}
+\blockimg{445.0pt}{n_2024Jan_q1_019-147.png}
+
+\begin{options}
+  \item{} Column indexed at 0
+  \item{} Column indexed at 1
+  \item{} Column indexed at 2
+  \item{} Column indexed at 3
+  \item{} Column indexed at 4
+  \item{} No columns
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{101}{Q215; One or more correct options}
+\blockimg{445.0pt}{n_2024Jan_q1_021-164.png}
+\noindent Which of the following feature(s) will be selected in X\_selected from X ?
+
+\begin{options}
+  \item{} malic\_acid
+  \item{} magnesium
+  \item{} flavanoids
+  \item{} proanthocyanins
+  \item{} color\_intensity
+  \item{} proline
+\end{options}
+\srcans{C, E, F}
+\end{qblock}
+\begin{qblock}
+\qhead{102}{Q217; Numerical answer}
+\centredimg{344.2pt}{n_2024Jan_q1_023-185.png}
+
+\srcans{4}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (AN)}
+\begin{qblock}
+\qhead{103}{Q177; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_004-019.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{65.2pt}{n_2023Sep_an_004-021.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{84.8pt}{n_2023Sep_an_004-023.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{69.0pt}{n_2023Sep_an_004-026.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{72.0pt}{n_2023Sep_an_004-028.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{104}{Q180; One correct option}
+\centredimg{384.0pt}{n_2023Sep_an_006-040.png}
+
+\begin{options}
+  \item{} The upper limit on the number of documents considered during vectorization.
+  \item{} The maximum number of features (words) to be extracted based on term frequency.
+  \item{} The maximum number of randomly selected features (words).
+  \item{} The upper limit on the number of characters allowed in each document.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{105}{Q189; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_an_014-120.png}
+
+\begin{options}
+  \item{} age
+  \item{} bmi
+  \item{} bp
+  \item{} s3
+  \item{} s4
+  \item{} s5
+\end{options}
+\srcans{B, C, E, F}
+\end{qblock}
+\begin{qblock}
+\qhead{106}{Q195; One correct option}
+\blockimg{445.0pt}{n_2023Sep_an_019-179.png}
+
+\begin{options}
+  \item{} [6,5,3.75]
+  \item{} [5,5,3]
+  \item{} [6,5,4]
+  \item{} [5,5,5]
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2023 Dec24 ET (FN)}
+\begin{qblock}
+\qhead{107}{Q182; One correct option}
+\noindent When using CountVectorizer in scikit-learn, what does the max\_features parameter control?
+
+\begin{options}
+  \item{} The maximum number of documents considered during vectorization.
+  \item{} The maximum number of features (words) to be extracted based on term frequency.
+  \item{} The maximum number of randomly selected features (words).
+  \item{} The maximum number of characters allowed in each document.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{108}{Q187; One correct option}
+\blockimg{445.0pt}{n_2023Sep_fn_010-079.png}
+
+\begin{options}
+  \item{} [5, 5, 3.75]
+  \item{} [5, 5, 3]
+  \item{} [4, 4, 3]
+  \item{} [4, 4, 3.75]
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Dec03 Quiz-2}
+\begin{qblock}
+\qhead{109}{Q195; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q2_004-009.png}
+
+\begin{options}
+  \item{} (4, 3)
+  \item{} (3, 4)
+  \item{} (4, 4)
+  \item{} (3, 3)
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{110}{Q207; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_q2_014-101.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{409.5pt}{n_2023Sep_q2_014-103.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{413.2pt}{n_2023Sep_q2_014-105.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q2_014-108.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_q2_015-111.png}
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\begin{qblock}
+\qhead{111}{Q216; Numerical answer}
+\centredimg{310.5pt}{n_2023Sep_q2_021-182.png}
+
+\srcans{0.5}
+\end{qblock}
+\newpage
+\examheading{2023 Oct29 Quiz-1}
+\begin{qblock}
+\qhead{112}{Q183; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_003-016.png}
+
+\begin{options}
+  \item{} \inlineimg{120.8pt}{n_2023Sep_q1_004-018.png}
+  \item{} \inlineimg{123.8pt}{n_2023Sep_q1_004-020.png}
+  \item{} \inlineimg{123.8pt}{n_2023Sep_q1_004-022.png}
+  \item{} \inlineimg{123.0pt}{n_2023Sep_q1_004-025.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{113}{Q184; One correct option}
+\noindent You’re working with a dataset that consists of training data (‘train\_data’) and test data (‘test\_data’). The dataset contains both numerical and categorical features. You decide to employ a combination of ‘StandardScaler’ (for numerical columns) and ‘OneHotEncoder’ (for categorical columns) from ‘scikit-learn’ using the ‘ColumnTransformer’ utility. Which of the following actions is MOST likely to introduce data leakage or potential modeling issues?
+
+\begin{options}
+  \item{} You utilize ‘fit\_transform’ on ‘train\_data’ and then ‘transform’ on ‘test\_data’ using the ‘ColumnTransformer’.
+  \item{} After observing a new category in the test data that was not present in the training data, you set the ‘handle\_unknown’ parameter to ’ignore’ in ‘OneHotEncoder’.
+  \item{} You first apply ‘fit’ on the ‘test\_data’ and then ‘transform’ on ‘train\_data’ using the ‘ColumnTransformer’.
+  \item{} Before using ‘ColumnTransformer’, you independently apply ‘fit\_transform’ to ‘train\_data’ for both ‘StandardScaler’ and ‘OneHotEncoder’.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{114}{Q186; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q1_006-036.png}
+
+\begin{options}
+  \item{} Important parameter in MinMaxScaler was missing while transforming the data.
+  \item{} train\_test\_split shouldn’t be done while setting random\_state parameter.
+  \item{} X\_test was transformed incorrectly.
+  \item{} All the steps are correct
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{115}{Q188; One correct option}
+\noindent Choose the options with respect to the given statements:
+
+\noindent \textbf{Statement1 :} To apply various sklearn methods from in series on a column we should use Pipeline. \textbf{Statement2 :} To apply various sklearn methods on various columns in parallel we should use ColumnTransformer.
+
+\begin{options}
+  \item{} Statement 1 False, Statement 2 False
+  \item{} Statement 1 True, Statement 2 False
+  \item{} Statement 1 False, Statement 2 True
+  \item{} Both statements are True
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{116}{Q194; One or more correct options}
+\blockimg{445.0pt}{n_2023Sep_q1_012-085.png}
+
+\begin{options}
+  \item{} Column indexed at 0
+  \item{} Column indexed at 1
+  \item{} Column indexed at 2
+  \item{} Column indexed at 3
+  \item{} Column indexed at 4
+  \item{} No columns
+\end{options}
+\srcans{B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{117}{Q199; Numerical answer}
+\blockimg{445.0pt}{n_2023Sep_q1_017-122.png}
+
+\srcans{8}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (AN)}
+\begin{qblock}
+\qhead{118}{Q249; One correct option}
+\blockimg{445.0pt}{n_2023May_an_004-004.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{234.8pt}{n_2023May_an_004-006.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{291.8pt}{n_2023May_an_004-009.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{264.0pt}{n_2023May_an_004-011.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{348.0pt}{n_2023May_an_004-013.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{119}{Q250; One correct option}
+\blockimg{445.0pt}{n_2023May_an_005-014.png}
+
+\begin{options}
+  \item{} The pipeline combines multiple models for better model performance.
+  \item{} The pipeline allows for simultaneous training of the scaler and classifier.
+  \item{} The pipeline simplifies the code by encapsulating preprocessing and modeling steps.
+  \item{} The pipeline ensures that only linear SVM can be used for this classification task.
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{120}{Q253; One correct option}
+\blockimg{445.0pt}{n_2023May_an_007-035.png}
+
+\begin{options}
+  \item{} (16,1)
+  \item{} (8,2)
+  \item{} (4,4)
+  \item{} (1,16)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{121}{Q255; One or more correct options}
+\blockimg{445.0pt}{n_2023May_an_008-047.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_008-050.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_009-052.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_009-054.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_009-057.png}
+\end{options}
+\srcans{A, D}
+\end{qblock}
+\begin{qblock}
+\qhead{122}{Q258; One correct option}
+\blockimg{445.0pt}{n_2023May_an_010-070.png}
+
+\begin{options}
+  \item{} 
+  \item{} \inlineimg{57.0pt}{n_2023May_an_011-075.png}
+  \item{} \inlineimg{57.0pt}{n_2023May_an_011-077.png}
+  \item{} \inlineimg{57.0pt}{n_2023May_an_011-079.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{123}{Q259; One correct option}
+\blockimg{445.0pt}{n_2023May_an_011-080.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_011-082.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_011-085.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_011-087.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_an_012-089.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (FN)}
+\begin{qblock}
+\qhead{124}{Q236; Numerical answer}
+\noindent What will be the output of the following code:
+
+\centredimg{307.5pt}{n_2023May_fn_002-003.png}
+
+\srcans{-1}
+\end{qblock}
+\begin{qblock}
+\qhead{125}{Q237; Numerical answer}
+\noindent What will be the numerical value in the output array of the following code:
+
+\blockimg{445.0pt}{n_2023May_fn_003-004.png}
+
+\srcans{3}
+\end{qblock}
+\begin{qblock}
+\qhead{126}{Q238; One correct option}
+\blockimg{445.0pt}{n_2023May_fn_004-005.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{216.8pt}{n_2023May_fn_004-008.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{246.8pt}{n_2023May_fn_004-010.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{204.0pt}{n_2023May_fn_004-012.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{238.5pt}{n_2023May_fn_004-014.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{127}{Q240; One correct option}
+\blockimg{445.0pt}{n_2023May_fn_005-021.png}
+
+\begin{options}
+  \item{} (15,2)
+  \item{} (2,3)
+  \item{} (2,15)
+  \item{} (15,3)
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{128}{Q247; One correct option}
+\noindent Given the following code snippet that preprocesses a dataset with both continuous and categorical features using sklearn.preprocessing tools, what will be the first row of the X transformed array after preprocessing?
+
+\blockimg{424.2pt}{n_2023May_fn_010-064.png}
+
+\begin{options}
+  \item{} \inlineimg{75.8pt}{n_2023May_fn_010-067.png}
+  \item{} \inlineimg{70.5pt}{n_2023May_fn_010-069.png}
+  \item{} \inlineimg{57.8pt}{n_2023May_fn_010-071.png}
+  \item{} \inlineimg{57.8pt}{n_2023May_fn_010-073.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{129}{Q248; One correct option}
+\blockimg{445.0pt}{n_2023May_fn_011-074.png}
+
+\begin{options}
+  \item{} (20640, 8)
+  \item{} (20640, 5)
+  \item{} (20640, 44)
+  \item{} (20640, 49)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{130}{Q250; One correct option}
+\blockimg{445.0pt}{n_2023May_fn_012-085.png}
+
+\begin{options}
+  \item{} It converts the numerical values in the data array to categorical labels.
+  \item{} It standardizes the features in the data array to have zero mean and unit variance.
+  \item{} It applies a logarithmic transformation to the values in the data array.
+  \item{} It removes the mean and scales the features in the data array to a specific range.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Aug06 Quiz-2}
+\begin{qblock}
+\qhead{131}{Q183; One correct option}
+\blockimg{445.0pt}{n_2023May_q2_008-035.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{365.2pt}{n_2023May_q2_008-037.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_q2_008-040.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{345.0pt}{n_2023May_q2_008-042.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{381.0pt}{n_2023May_q2_008-044.png}
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{132}{Q194; Numerical answer}
+\blockimg{445.0pt}{n_2023May_q2_015-128.png}
+
+\srcans{12}
+\end{qblock}
+\newpage
+\examheading{2023 July16 Quiz-1}
+\begin{qblock}
+\qhead{133}{Q184; One or more correct options}
+\noindent Which of the following are use cases of ColumnTransformer?
+
+\begin{options}
+  \item{} Data has some numerical and some categorical features.
+  \item{} Data has only categorical features and all of them are nominal.
+  \item{} Data has only categorical features, however, some features are ordinal and some are nominal.
+  \item{} Data has only numerical features, and all of them are uniformly distributed in range of 0 and 1 (both inclusive).
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{134}{Q186; One or more correct options}
+\noindent Which of the following options is/are correct?
+
+\begin{options}
+  \item{} If the data contains many outliers, scaling using the mean and variance of the data is likely to not work very well.
+  \item{} RFE first removes a few features which are not important and then fits and removes again and fits. It repeats this iteration until it reaches a suitable number of features.
+  \item{} A pipeline cannot have any feature selection steps.
+  \item{} If you will execute model.fit() for a second time, it will start training again using passed data and will remove the existing results.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
+\begin{qblock}
+\qhead{135}{Q188; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_006-041.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{269.2pt}{n_2023May_q1_006-043.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{234.0pt}{n_2023May_q1_006-045.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{276.8pt}{n_2023May_q1_006-048.png}
+  \item{} \inlineimg{87.8pt}{n_2023May_q1_006-050.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{136}{Q189; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_007-051.png}
+
+\begin{options}
+  \item{} \inlineimg{66.0pt}{n_2023May_q1_007-053.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{285.8pt}{n_2023May_q1_007-055.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{286.5pt}{n_2023May_q1_007-058.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{228.8pt}{n_2023May_q1_007-060.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{137}{Q190; One correct option}
+\blockimg{445.0pt}{n_2023May_q1_008-061.png}
+
+\begin{options}
+  \item{} (7,5)
+  \item{} (3,5)
+  \item{} (5,3)
+  \item{} (5,7)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{138}{Q203; One or more correct options}
+\noindent Which of the following are correct statements?
+
+\begin{options}
+  \item{} Data with missing values can not be used to train a logistic or linear regression model.
+  \item{} KNN model is agnostic to scale of numerical features.
+  \item{} Like KNN imputer, other models e.g. decision tree, can also be used for imputation.
+  \item{} Filling 0 (zero) in place of missing values, is always the best approach for imputation.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (AN)}
+\begin{qblock}
+\qhead{139}{Q257; One correct option}
+\noindent Why is data preprocessing necessary?
+
+\begin{options}
+  \item{} Some columns have values only between 0 and 1
+  \item{} The data is divided into multiple types of files i.e. html, csv, tsv, etc.
+  \item{} The data has only numbers in all the columns.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{140}{Q268; One correct option}
+\noindent Which of the following APIs only supports conjoining transformers and estimators in series (i.e. one after another)?
+
+\begin{options}
+  \item{} Pipeline
+  \item{} ColumnTransformer
+  \item{} FeatureUnion
+  \item{} All of these
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{141}{Q269; One correct option}
+\noindent Consider the following ML task/steps for a regression dataset:
+
+\noindent 1. Read the data from a file (named ‘dataset.csv’). It has 7 columns. The last column is the target variable, all 6 features numerical. 2. Remove rows which have target values missing. 3. Fill the missing values in the features by KNN using 3 nearest neighbours. 4. Split the data into training and test sets. Take randomly the 70\% of rows in the training set and the rest of them into the test set. 5. Train a simple linear regression model, with intercept, on the training set. 6. Report R2 score on the test set.
+
+\noindent Which of the following code snippets correctly accomplishes the above task? Assume necessary imports.
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_an_012-101.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_an_012-103.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_an_013-105.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_an_013-107.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_an_013-109.png}
+  \item{} \inlineimg{84.0pt}{n_2023Jan_an_013-111.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{142}{Q286; One or more correct options}
+\blockimg{445.0pt}{n_2023Jan_an_025-228.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{403.5pt}{n_2023Jan_an_025-231.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{243.0pt}{n_2023Jan_an_025-233.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{304.5pt}{n_2023Jan_an_025-236.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{384.0pt}{n_2023Jan_an_026-238.png}
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{143}{Q287; One or more correct options}
+\noindent Which of the following ways can help in feature selection?
+
+\begin{options}
+  \item{} Drop a Feature with many missing values
+  \item{} Drop a feature containing data with high standard deviation
+  \item{} Use SelectKBest or SelectKPercentile methods
+  \item{} Drop a feature which has high correlation with target variable
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2023 Apr30 ET (FN)}
+\begin{qblock}
+\qhead{144}{Q256; One correct option}
+\noindent Why is data preprocessing necessary?
+
+\begin{options}
+  \item{} Some columns have values only between 0 and 1.
+  \item{} A column has same entities with different names, e.g. ”India”, ”In”, ”IN”.
+  \item{} The data has only numbers in all the columns.
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{145}{Q263; One correct option}
+\noindent What will the output for below code
+
+\blockimg{445.0pt}{n_2023Jan_fn_008-072.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{257.2pt}{n_2023Jan_fn_008-075.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{377.2pt}{n_2023Jan_fn_008-077.png}
+  \item{} \inlineimg{75.0pt}{n_2023Jan_fn_008-079.png}
+  \item{} \inlineimg{68.2pt}{n_2023Jan_fn_008-081.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{146}{Q264; One correct option}
+\noindent Which of the following APIs can be used to construct an ML pipeline that has numerical and categorical features both? Choose the most suitable answer.
+
+\begin{options}
+  \item{} Pipeline alone
+  \item{} ColumnTransformer with pipeline
+  \item{} FeatureUnion with ColumnTransformer and/or pipeline
+  \item{} All of these
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{147}{Q265; One correct option}
+\noindent Consider the following preprocessing steps:
+
+\noindent 1. Read the data from a file (named ‘dataset.csv’). It has 4 columns, with following column names ‘city’, ‘title’, ‘expert\_rating’ and ‘user\_rating’ in this order. 2. Drop rows with missing values. 3. Apply ‘CountVectorizer’ on ‘title’. 4. Apply one hot encoding to ‘city’. 5. Drop the remaining columns. 6. Fit and transform the data and print it.
+
+\noindent Which of the following code snippets correctly accomplishes the above task? Assume necessary imports.
+
+\begin{options}
+  \item{} 
+  \item{} \mbox{}\par\nopagebreak\optimg{416.2pt}{n_2023Jan_fn_009-090.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_fn_010-092.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_fn_010-094.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Jan_fn_010-096.png}
+  \item{} \inlineimg{88.5pt}{n_2023Jan_fn_010-098.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{148}{Q281; One or more correct options}
+\noindent Which of the following processes should be done if we get an imbalanced dataset? Data is imbalanced when the target class has an uneven distribution of label values.
+
+\begin{options}
+  \item{} Remove all the minority classes
+  \item{} Remove all the majority classes
+  \item{} Up-sample the minority classes
+  \item{} down-sample the majority classes
+\end{options}
+\srcans{C, D}
+\end{qblock}
+\newpage
+\examheading{2023 Jan-Term Quiz-2}
+\begin{qblock}
+\qhead{149}{Q179; One correct option}
+\noindent What might be the possible output of the following code:
+
+\blockimg{435.8pt}{n_2023Jan_q2_006-037.png}
+
+\begin{options}
+  \item{} \inlineimg{47.2pt}{n_2023Jan_q2_006-040.png}
+  \item{} \inlineimg{39.0pt}{n_2023Jan_q2_006-042.png}
+  \item{} \inlineimg{39.0pt}{n_2023Jan_q2_006-044.png}
+  \item{} \inlineimg{43.5pt}{n_2023Jan_q2_006-046.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{150}{Q180; One correct option}
+\noindent Consider following code snippet:
+
+\blockimg{445.0pt}{n_2023Jan_q2_007-047.png}
+
+\begin{options}
+  \item{} Replaces missing values with mean value of feature
+  \item{} Applies MinMaxScaling on the X
+  \item{} LinearRegression model fitting
+  \item{} None of these
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2023 Feb26 Quiz-1}
+\begin{qblock}
+\qhead{151}{Q195; One correct option}
+\noindent Which of the following APIs can be used to construct an ML pipeline for data preprocessing and modeling?
+
+\begin{options}
+  \item{} Pipeline
+  \item{} ColumnTransformer
+  \item{} FeatureUnion
+  \item{} All of these
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{152}{Q196; One correct option}
+\noindent Consider following data:
+
+\centredimg{252.8pt}{n_2023Jan_q1_004-013.png}
+\noindent Which one of the following APIs can be used to extract features from the above data?
+
+\begin{options}
+  \item{} DictVectorizer
+  \item{} HashingVectorizer
+  \item{} FeatureHasher
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{153}{Q197; One correct option}
+\noindent Consider following data:
+
+\blockimg{445.0pt}{n_2023Jan_q1_004-018.png}
+
+\begin{options}
+  \item{} 7,6
+  \item{} 6,6
+  \item{} 6,7
+  \item{} 7,7
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{154}{Q202; One correct option}
+\noindent Consider the following ML task/steps for a regression dataset:
+
+\noindent 1. Read the data from a file (named ‘dataset.csv’). It has 7 columns. The last column is the target variable, the rest of them are numerical features. 2. Drop rows with missing values. 3. After removing samples with missing values split the data into training and test sets. Take about the first 80\% of rows in the training set and the rest of them into the test set. 4. Train a simple linear regression model, with intercept, on the training set. 5. Report R2 score on the test set.
+
+\noindent Which of the following code snippets correctly accomplishes the above task? Assume necessary imports.
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{334.5pt}{n_2023Jan_q1_008-051.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{334.5pt}{n_2023Jan_q1_008-053.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{323.2pt}{n_2023Jan_q1_008-055.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{334.5pt}{n_2023Jan_q1_009-057.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{330.0pt}{n_2023Jan_q1_009-059.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{155}{Q206; One correct option}
+\noindent Consider following dataset:
+
+\centredimg{392.2pt}{n_2023Jan_q1_011-081.png}
+\noindent Which one of the following code snippets will correctly preprocess above data? Assume necessary imports. The data is stored in a dataframe named X.
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{413.2pt}{n_2023Jan_q1_012-084.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{387.0pt}{n_2023Jan_q1_012-086.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{405.0pt}{n_2023Jan_q1_013-088.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{409.5pt}{n_2023Jan_q1_013-090.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{156}{Q215; One or more correct options}
+\noindent Why is data preprocessing necessary?
+
+\begin{options}
+  \item{} While recording or noting down, the data collector forgot the values to be recorded and entered blanks.
+  \item{} Some columns have values only between 0 and 1.
+  \item{} The data is divided into multiple files and has to be combined.
+  \item{} The data has only numbers in all the columns.
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (AN)}
+\begin{qblock}
+\qhead{157}{Q207; One correct option}
+\noindent Which of the following options represents the correct output for the following block of code?
+
+\blockimg{445.0pt}{n_2022Sep_an_018-152.png}
+
+\begin{options}
+  \item{} (11, 1)
+  \item{} (1, 10)
+  \item{} (1, 11)
+  \item{} (10, 1)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{158}{Q208; One correct option}
+\noindent Which of the following options represents the correct output for the following block of code?
+
+\centredimg{379.5pt}{n_2022Sep_an_019-158.png}
+
+\begin{options}
+  \item{} array([, ’is’, ’name’, ’the’], dtype=object)
+  \item{} array([’bond’, ’is’, ’james’, ’name’, ’the’,’ !’], dtype=object)
+  \item{} array([’bond’, ’bond’, ’is’, ’james’, ’name’, ’the’], dtype=object)
+  \item{} array([’bond’, ’is’, ’james’, ’name’, ’the’], dtype=object)
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Dec11 ET (FN)}
+\begin{qblock}
+\qhead{159}{Q193; One or more correct options}
+\noindent Which of the following options represents the major difference between HashingVectorizer and CountVectorizer?
+
+\begin{options}
+  \item{} HashingVectorizer does not store vocabulary, its object takes less space compared to CountVectorizer
+  \item{} CountVectorizer does not store vocabulary, its object takes less space compared to HashingVectorizer
+  \item{} HashingVectorizer alleviates any dependence with function calls performed on the previous chunk of data in case of incremental learning
+  \item{} CountVectorizer alleviates any dependence with function calls performed on the previous chunk of data in case of incremental learning
+\end{options}
+\srcans{A, C}
+\end{qblock}
+\begin{qblock}
+\qhead{160}{Q203; One correct option}
+\noindent Which of the following options represents the correct output for the following block of code?
+
+\blockimg{445.0pt}{n_2022Sep_fn_015-148.png}
+
+\begin{options}
+  \item{} (11, 1)
+  \item{} (1, 11)
+  \item{} (10, 1)
+  \item{} (1, 10)
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{161}{Q204; One correct option}
+\noindent Which of the following options represents the correct output for the following block of code?
+
+\blockimg{445.0pt}{n_2022Sep_fn_016-154.png}
+
+\begin{options}
+  \item{} array([’is’, ’sparta’, ’this’], dtype=object)
+  \item{} array([’is’, ’sparta’, ’this’,’ !’], dtype=object)
+  \item{} array([ ’sparta’, ’this’,’ !’], dtype=object)
+  \item{} array([’sparta’], dtype=object)
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Sep-Term Quiz-2}
+\begin{qblock}
+\qhead{162}{Q220; One correct option}
+\noindent \hfil\penalty0\hfilneg \inlineimg{379.5pt}{n_2022Sep_q2_010-074.png}
+
+\begin{options}
+  \item{} Transform a sequence of documents to a document-term matrix.
+  \item{} Return a callable to process input data.
+  \item{} Return a function to preprocess the text before tokenization.
+  \item{} Return a function that splits a string into a sequence of tokens.
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 Oct16 Quiz-1}
+\begin{qblock}
+\qhead{163}{Q192; One correct option}
+\noindent Which of the following options is likely to be the correct output of the code snippet given below?
+
+\centredimg{349.5pt}{n_2022Sep_q1_005-035.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{372.0pt}{n_2022Sep_q1_005-037.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{377.2pt}{n_2022Sep_q1_005-039.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{356.2pt}{n_2022Sep_q1_005-041.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{381.8pt}{n_2022Sep_q1_005-044.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{164}{Q196; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\blockimg{445.0pt}{n_2022Sep_q1_008-068.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{339.0pt}{n_2022Sep_q1_008-070.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{341.2pt}{n_2022Sep_q1_008-072.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{345.0pt}{n_2022Sep_q1_008-075.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{407.2pt}{n_2022Sep_q1_008-077.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{165}{Q201; One correct option}
+\noindent Which of the following is likely to be the correct output of the code given below?
+
+\centredimg{344.2pt}{n_2022Sep_q1_011-110.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{278.2pt}{n_2022Sep_q1_011-113.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{273.8pt}{n_2022Sep_q1_011-115.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{271.5pt}{n_2022Sep_q1_012-117.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{276.8pt}{n_2022Sep_q1_012-119.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET}
+\begin{qblock}
+\qhead{166}{Q238; One correct option}
+\noindent Which of the following options represent the main purpose of using the FeatureUnion?
+
+\begin{options}
+  \item{} Enables different transformations on various columns of data based on their types
+  \item{} Combines output from several transformer objects by creating a new transformer from them
+  \item{} To chain multiple estimators to execute a fixed sequence of steps in data preprocessing and modeling
+  \item{} None of these
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{167}{Q241; One correct option}
+\noindent What is the output of the following block of code?
+
+\centredimg{343.5pt}{n_2022May_fn_005-039.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{210.0pt}{n_2022May_fn_005-042.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{205.5pt}{n_2022May_fn_005-044.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{208.5pt}{n_2022May_fn_005-046.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{204.8pt}{n_2022May_fn_005-048.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{168}{Q242; One correct option}
+\noindent What is the output of the following code snippet?
+
+\centredimg{366.0pt}{n_2022May_fn_006-049.png}
+
+\begin{options}
+  \item{} [0.75 0.5]
+  \item{} [0.25 0.5]
+  \item{} [0.5 0.75]
+  \item{} [0.5 0.5]
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{169}{Q243; One correct option}
+\noindent Which of the options will be the correct output for the following code snippet?
+
+\centredimg{389.2pt}{n_2022May_fn_006-055.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{70.5pt}{n_2022May_fn_006-057.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{93.8pt}{n_2022May_fn_007-059.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{99.0pt}{n_2022May_fn_007-061.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{90.8pt}{n_2022May_fn_007-064.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{170}{Q244; One correct option}
+\noindent Which of the options will be the correct output for the following code snippet?
+
+\centredimg{398.2pt}{n_2022May_fn_007-065.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{171.8pt}{n_2022May_fn_007-067.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{163.5pt}{n_2022May_fn_007-069.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{141.8pt}{n_2022May_fn_008-071.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{136.5pt}{n_2022May_fn_008-074.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{171}{Q245; One correct option}
+\noindent Which of the following options is correct explained variance score for the following code snippet applying PCA technique.
+
+\centredimg{282.8pt}{n_2022May_fn_008-075.png}
+
+\begin{options}
+  \item{} [1. 1.]
+  \item{} [1. 0.]
+  \item{} [0. 1.]
+  \item{} [0. 0.]
+\end{options}
+\srcans{B}
+\end{qblock}
+\newpage
+\examheading{2022 July10 Quiz-2}
+\begin{qblock}
+\qhead{172}{Q189; One correct option}
+\noindent Which of the following vectorizer techniques can help to convert a large collection of text documents to a matrix?
+
+\begin{options}
+  \item{} CountVectorizer
+  \item{} HashingVectorizer
+  \item{} Both CountVectorizer and HashingVectorizer
+  \item{} None of these
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{173}{Q193; One correct option}
+\blockimg{445.0pt}{n_2022May_q2_005-035.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2022May_q2_005-038.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q2_005-040.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2022May_q2_006-042.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{327.8pt}{n_2022May_q2_006-044.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{174}{Q198; One correct option}
+\blockimg{445.0pt}{n_2022May_q2_008-069.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{35.2pt}{n_2022May_q2_009-071.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{76.5pt}{n_2022May_q2_009-073.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{36.0pt}{n_2022May_q2_009-075.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{61.5pt}{n_2022May_q2_009-078.png}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Jun05 Quiz-1}
+\begin{qblock}
+\qhead{175}{Q203; One correct option}
+\centredimg{398.2pt}{n_2022May_q1_007-060.png}
+
+\begin{options}
+  \item{} array([[610.9, 0. , 77. ], [ 51. , 251.8, 0. ]])
+  \item{} array([[611.9, 0. , 69. ], [251.8, 51. , 0. ]])
+  \item{} array([[251.8, 0. , 69. ], [611.9, 51. , 0. ]])
+  \item{} array([[251.8, 0. , 51. ], [611.9, 69. , 0. ]])
+\end{options}
+\srcans{D}
+\end{qblock}
+\begin{qblock}
+\qhead{176}{Q204; One correct option}
+\blockimg{445.0pt}{n_2022May_q1_008-066.png}
+
+\begin{options}
+  \item{} [ True False False True False True True True]
+  \item{} [ True False False False False False True True]
+  \item{} [ True False False False False True True True]
+  \item{} [ True False False False False False True False]
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{177}{Q205; One correct option}
+\blockimg{442.7pt}{n_2022May_q1_008-072.png}
+
+\begin{options}
+  \item{} array([[1, 1, 0, 0], [0, 1, 0, 0], [1, 0, 0, 1], [1, 0, 1, 1]])
+  \item{} array([[1, 0, 0, 0], [0, 1, 0, 0], [1, 0, 0, 1], [1, 0, 1, 1]])
+  \item{} array([[1, 0, 0, 0], [0, 1, 0, 0], [1, 0, 0, 0], [1, 0, 1, 1]])
+  \item{} array([[1, 0, 0], [0, 1, 0], [1, 0, 0], [1, 0, 1]])
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{178}{Q206; One correct option}
+\blockimg{445.0pt}{n_2022May_q1_009-078.png}
+
+\begin{options}
+  \item{} (2000,8)
+  \item{} (2000,3)
+  \item{} (3, 2000)
+  \item{} (2000, 5)
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{179}{Q213; One correct option}
+\centredimg{381.0pt}{n_2022May_q1_014-126.png}
+
+\begin{options}
+  \item{} 2
+  \item{} 3
+  \item{} 4
+  \item{} 1
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET}
+\begin{qblock}
+\qhead{180}{Q297; One correct option}
+\noindent What is the output of the following block of the code?
+
+\centredimg{385.5pt}{n_2022Jan_fn_011-096.png}
+
+\begin{options}
+  \item{} array([[24. , 73.9. ], [11, 96. ]])
+  \item{} array([[96. , 24. ], [73.9, 11. ]])
+  \item{} array([[11 , 24. ], [73.9, 96. ]])
+  \item{} array([[86. , 124. ], [73.9, 121. ]])
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{181}{Q298; One correct option}
+\noindent What is the output of the following block of code?
+
+\centredimg{341.2pt}{n_2022Jan_fn_012-102.png}
+
+\begin{options}
+  \item{} [[ 0.02] [ 0.04] [ 0.02] [-0.05] [ 1. ]]
+  \item{} [[0.04] [0.02] [0.04] [0.05] [1. ]]
+  \item{} [[0.01] [0.02] [0.01] [0.05] [1. ]]
+  \item{} [[0.02] [0.01] [0.01] [0.03] [1. ]]
+\end{options}
+\srcans{A}
+\end{qblock}
+\newpage
+\examheading{2022 Jan-Term Quiz-2}
+\begin{qblock}
+\qhead{182}{Q85; One correct option}
+\noindent Which of the following numerical value should be at the place of ”?” symbol in the output? (Assume necessary imports)
+
+\blockimg{445.0pt}{n_2022Jan_q2_007-049.png}
+
+\begin{options}
+  \item{} 0
+  \item{} 1
+  \item{} 2
+  \item{} None
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{183}{Q91; One correct option}
+\noindent Rahul is working on a large dataset where he needs to Convert a collection of text documents to a matrix. Which of the following vectorizer would you suggest him to use?
+
+\begin{options}
+  \item{} CountVectorizer
+  \item{} TfidfVectorizer
+  \item{} HashingVectorizer
+  \item{} Both CountVectorizer and HashingVectorizer
+\end{options}
+\srcans{C}
+\end{qblock}
+\newpage
+\examheading{2022 Jan-Term Quiz-1}
+\begin{qblock}
+\qhead{184}{Q186; One correct option}
+\blockimg{445.0pt}{n_2022Jan_q1_002-009.png}
+
+\begin{options}
+  \item{} \inlineimg{110.2pt}{n_2022Jan_q1_002-011.png}
+  \item{} \inlineimg{128.2pt}{n_2022Jan_q1_002-013.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{174.0pt}{n_2022Jan_q1_002-016.png}
+  \item{} \inlineimg{128.2pt}{n_2022Jan_q1_002-018.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{185}{Q189; One correct option}
+\centredimg{381.0pt}{n_2022Jan_q1_004-035.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{246.8pt}{n_2022Jan_q1_004-040.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{272.2pt}{n_2022Jan_q1_004-042.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{228.8pt}{n_2022Jan_q1_004-044.png}
+  \item{} 
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{186}{Q194; One correct option}
+\blockimg{445.0pt}{n_2022Jan_q1_007-069.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{93.0pt}{n_2022Jan_q1_007-074.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{152.2pt}{n_2022Jan_q1_007-076.png}
+  \item{} 
+  \item{} \mbox{}\par\nopagebreak\optimg{114.0pt}{n_2022Jan_q1_008-078.png}
+\end{options}
+\srcans{A}
+\end{qblock}
+\begin{qblock}
+\qhead{187}{Q198; One or more correct options}
+\noindent Which of the following statements is/are correct?
+
+\begin{options}
+  \item{} Oversampling refers to replicating some points from the minority class in order to increase the cardinality of the minority class.
+  \item{} Oversampling may consist of either replicating or generating synthetic data for the minority class.
+  \item{} SMOTE is a popular technique for undersampling.
+  \item{} FeatureUnion and Pipeline can be used to create complex transformers.
+\end{options}
+\srcans{A, B, D}
+\end{qblock}
