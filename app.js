@@ -17,7 +17,7 @@ const WEEKS_DATA = [
   { id: 11, name: "Week-11", pdf: "output/pdf/MLP_week_11_QP.pdf", size: "5 MB" },
   { id: 12, name: "Week-12", pdf: "output/pdf/MLP_week_12_QP.pdf", size: "5 MB" }
 ];
-const PDF_VERSION = "4f06bb87448c";
+const PDF_VERSION = "faeaafc2cdbd";
 const pdfUrl = week => `${week.pdf}?v=${PDF_VERSION}`;
 
 // App State
