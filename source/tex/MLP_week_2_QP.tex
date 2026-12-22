@@ -39,13 +39,15 @@
 \qhead{4}{Q11; Numerical answer}
 \noindent What is the output of the following code?
 
-\noindent import pandas as pd from sklearn.preprocessing import OneHotEncoder
-
-\noindent df = pd.DataFrame(\{ "Color": ["Red", "Blue", "Green", "Blue", "Red"], "Size": ["S", "M", "L", "XL", "M"] \})
-
-\noindent encoder = OneHotEncoder(drop="first", sparse\_output=False)
-
-\noindent X = encoder.fit\_transform(df) print(X.shape[1])
+\noindent {\ttfamily\small import pandas as pd\\
+from sklearn.preprocessing import OneHotEncoder\\
+df = pd.DataFrame(\{\\
+"Color": ["Red", "Blue", "Green", "Blue", "Red"],\\
+"Size": ["S", "M", "L", "XL", "M"]\\
+\})\\
+encoder = OneHotEncoder(drop="first", sparse\_output=False)\\
+X = encoder.fit\_transform(df)\\
+print(X.shape[1])}
 
 \srcans{5}
 \end{qblock}
@@ -395,7 +397,7 @@
 \begin{qblock}
 \qhead{36}{Q11; Numerical answer}
 \blockimg{445.0pt}{n_2025Sep_fn_009-054.png}
-\noindent For the given above code calculate the sparcity (\% of zeros) in . one\_hot
+\noindent For the given above code calculate the sparcity (\% of zeros) in one\_hot.
 
 \noindent Enter your answer in percentage rounded to 2 decimals.
 
@@ -411,13 +413,13 @@
 \end{qblock}
 \begin{qblock}
 \qhead{38}{Q19; One or more correct options}
-\noindent Select the correctly matched pairs of sklearn functions with the use of , and . fit fit\_transform transform
+\noindent Select the correctly matched pairs of sklearn functions with the use of fit, fit\_transform and transform.
 
 \begin{options}
   \item{} Learning the weights of logistic regression model on training data - fit\_transform
   \item{} Creating a decision tree on the training data - fit
-  \item{} fitting on test data - MinMaxScaler fit\_transform
-  \item{} fitting on train data - MinMaxScaler fit\_transform
+  \item{} fitting MinMaxScaler on test data - fit\_transform
+  \item{} fitting MinMaxScaler on train data - fit\_transform
 \end{options}
 \srcans{B, D}
 \end{qblock}
@@ -650,7 +652,7 @@
   \item{} \hfil\penalty0\hfilneg \inlineimg{182.2pt}{n_2025Jan_q1_012-119.png}
   \item{} \hfil\penalty0\hfilneg \inlineimg{183.8pt}{n_2025Jan_q1_012-121.png}
   \item{} \hfil\penalty0\hfilneg \inlineimg{182.2pt}{n_2025Jan_q1_012-124.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{185.2pt}{n_2025Jan_q1_012-126.png} \textbf{Maths1}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{185.2pt}{n_2025Jan_q1_012-126.png}
 \end{options}
 \srcans{D}
 \end{qblock}
@@ -958,19 +960,7 @@
 \srcans{A, D}
 \end{qblock}
 \begin{qblock}
-\qhead{85}{Q143; One correct option}
-\noindent We need to preprocess the data before using it for model building due to which of the following reasons ?
-
-\begin{options}
-  \item{} Due to errors in data capture, data may contain outliers or missing values.
-  \item{} Different features may be at different scales.
-  \item{} Data contains non numerical features.
-  \item{} All of these
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{86}{Q144; One correct option}
+\qhead{85}{Q144; One correct option}
 \noindent Consider following data and answer the given subquestions:
 
 \centredimg{327.8pt}{n_2024May_q1_007-080.png}
@@ -990,7 +980,7 @@
 \srcans{E}
 \end{qblock}
 \begin{qblock}
-\qhead{87}{Q145; One correct option}
+\qhead{86}{Q145; One correct option}
 \noindent Which of the following pairs have the smallest euclidean distance? Note: take care of the missing values and adjust accordingly. The options refer to the indices of points.
 
 \begin{options}
@@ -1005,7 +995,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{88}{Q146; Numerical answer}
+\qhead{87}{Q146; Numerical answer}
 \noindent Consider following data and code snippet:
 
 \blockimg{445.0pt}{n_2024May_q1_009-097.png}
@@ -1020,7 +1010,7 @@
 \srcans{4}
 \end{qblock}
 \begin{qblock}
-\qhead{89}{Q147; Numerical answer}
+\qhead{88}{Q147; Numerical answer}
 \noindent What will be the output of the following code snippet:
 
 \noindent \hfil\penalty0\hfilneg \inlineimg{180.0pt}{n_2024May_q1_009-099.png}
@@ -1030,7 +1020,7 @@
 \srcans{0.5}
 \end{qblock}
 \begin{qblock}
-\qhead{90}{Q148; Numerical answer}
+\qhead{89}{Q148; Numerical answer}
 \noindent What will be the output of the following code snippet:
 
 \noindent \hfil\penalty0\hfilneg \inlineimg{193.5pt}{n_2024May_q1_010-100.png}
@@ -1040,7 +1030,7 @@
 \srcans{1.0}
 \end{qblock}
 \begin{qblock}
-\qhead{91}{Q149; Numerical answer}
+\qhead{90}{Q149; Numerical answer}
 \noindent What will be the output of the following code snippet:
 
 \noindent \hfil\penalty0\hfilneg \inlineimg{180.8pt}{n_2024May_q1_010-101.png}
@@ -1050,7 +1040,7 @@
 \srcans{0.4}
 \end{qblock}
 \begin{qblock}
-\qhead{92}{Q150; One or more correct options}
+\qhead{91}{Q150; One or more correct options}
 \noindent Which of the following can be used to get the simpleimputer object?
 
 \begin{options}
@@ -1067,7 +1057,7 @@
 \newpage
 \examheading{2024 Apr28 ET (FN)}
 \begin{qblock}
-\qhead{93}{Q259; One correct option}
+\qhead{92}{Q259; One correct option}
 \blockimg{445.0pt}{n_2024Jan_fn_008-057.png}
 
 \begin{options}
@@ -1080,13 +1070,13 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{94}{Q278; Numerical answer}
+\qhead{93}{Q278; Numerical answer}
 \centredimg{325.5pt}{n_2024Jan_fn_021-206.png}
 
 \srcans{0.5}
 \end{qblock}
 \begin{qblock}
-\qhead{95}{Q284; Numerical answer}
+\qhead{94}{Q284; Numerical answer}
 \blockimg{445.0pt}{n_2024Jan_fn_026-212.png}
 
 \srcans{1.00}
@@ -1094,7 +1084,7 @@
 \newpage
 \examheading{2024 Mar24 Quiz-2}
 \begin{qblock}
-\qhead{96}{Q213; One correct option}
+\qhead{95}{Q213; One correct option}
 \blockimg{445.0pt}{n_2024Jan_q2_008-073.png}
 
 \begin{options}
@@ -1106,7 +1096,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{97}{Q224; Numerical answer}
+\qhead{96}{Q224; Numerical answer}
 \blockimg{445.0pt}{n_2024Jan_q2_016-172.png}
 
 \srcans{17}
@@ -1114,7 +1104,7 @@
 \newpage
 \examheading{2024 Feb25 Quiz-1}
 \begin{qblock}
-\qhead{98}{Q203; One correct option}
+\qhead{97}{Q203; One correct option}
 \noindent In which of the following scenarios is data cleaning most required?
 
 \begin{options}
@@ -1126,7 +1116,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{99}{Q209; One correct option}
+\qhead{98}{Q209; One correct option}
 \blockimg{445.0pt}{n_2024Jan_q1_015-117.png}
 
 \begin{options}
@@ -1138,7 +1128,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{100}{Q213; One or more correct options}
+\qhead{99}{Q213; One or more correct options}
 \blockimg{445.0pt}{n_2024Jan_q1_019-147.png}
 
 \begin{options}
@@ -1152,7 +1142,7 @@
 \srcans{B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{101}{Q215; One or more correct options}
+\qhead{100}{Q215; One or more correct options}
 \blockimg{445.0pt}{n_2024Jan_q1_021-164.png}
 \noindent Which of the following feature(s) will be selected in X\_selected from X ?
 
@@ -1167,7 +1157,7 @@
 \srcans{C, E, F}
 \end{qblock}
 \begin{qblock}
-\qhead{102}{Q217; Numerical answer}
+\qhead{101}{Q217; Numerical answer}
 \centredimg{344.2pt}{n_2024Jan_q1_023-185.png}
 
 \srcans{4}
@@ -1175,7 +1165,7 @@
 \newpage
 \examheading{2023 Dec24 ET (AN)}
 \begin{qblock}
-\qhead{103}{Q177; One correct option}
+\qhead{102}{Q177; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_004-019.png}
 
 \begin{options}
@@ -1187,7 +1177,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{104}{Q180; One correct option}
+\qhead{103}{Q180; One correct option}
 \centredimg{384.0pt}{n_2023Sep_an_006-040.png}
 
 \begin{options}
@@ -1199,7 +1189,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{105}{Q189; One or more correct options}
+\qhead{104}{Q189; One or more correct options}
 \blockimg{445.0pt}{n_2023Sep_an_014-120.png}
 
 \begin{options}
@@ -1213,7 +1203,7 @@
 \srcans{B, C, E, F}
 \end{qblock}
 \begin{qblock}
-\qhead{106}{Q195; One correct option}
+\qhead{105}{Q195; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_019-179.png}
 
 \begin{options}
@@ -1227,19 +1217,7 @@
 \newpage
 \examheading{2023 Dec24 ET (FN)}
 \begin{qblock}
-\qhead{107}{Q182; One correct option}
-\noindent When using CountVectorizer in scikit-learn, what does the max\_features parameter control?
-
-\begin{options}
-  \item{} The maximum number of documents considered during vectorization.
-  \item{} The maximum number of features (words) to be extracted based on term frequency.
-  \item{} The maximum number of randomly selected features (words).
-  \item{} The maximum number of characters allowed in each document.
-\end{options}
-\srcans{B}
-\end{qblock}
-\begin{qblock}
-\qhead{108}{Q187; One correct option}
+\qhead{106}{Q187; One correct option}
 \blockimg{445.0pt}{n_2023Sep_fn_010-079.png}
 
 \begin{options}
@@ -1253,7 +1231,7 @@
 \newpage
 \examheading{2023 Dec03 Quiz-2}
 \begin{qblock}
-\qhead{109}{Q195; One correct option}
+\qhead{107}{Q195; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q2_004-009.png}
 
 \begin{options}
@@ -1265,7 +1243,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{110}{Q207; One or more correct options}
+\qhead{108}{Q207; One or more correct options}
 \blockimg{445.0pt}{n_2023Sep_q2_014-101.png}
 
 \begin{options}
@@ -1277,7 +1255,7 @@
 \srcans{C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{111}{Q216; Numerical answer}
+\qhead{109}{Q216; Numerical answer}
 \centredimg{310.5pt}{n_2023Sep_q2_021-182.png}
 
 \srcans{0.5}
@@ -1285,19 +1263,7 @@
 \newpage
 \examheading{2023 Oct29 Quiz-1}
 \begin{qblock}
-\qhead{112}{Q183; One correct option}
-\blockimg{445.0pt}{n_2023Sep_q1_003-016.png}
-
-\begin{options}
-  \item{} \inlineimg{120.8pt}{n_2023Sep_q1_004-018.png}
-  \item{} \inlineimg{123.8pt}{n_2023Sep_q1_004-020.png}
-  \item{} \inlineimg{123.8pt}{n_2023Sep_q1_004-022.png}
-  \item{} \inlineimg{123.0pt}{n_2023Sep_q1_004-025.png}
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{113}{Q184; One correct option}
+\qhead{110}{Q184; One correct option}
 \noindent You’re working with a dataset that consists of training data (‘train\_data’) and test data (‘test\_data’). The dataset contains both numerical and categorical features. You decide to employ a combination of ‘StandardScaler’ (for numerical columns) and ‘OneHotEncoder’ (for categorical columns) from ‘scikit-learn’ using the ‘ColumnTransformer’ utility. Which of the following actions is MOST likely to introduce data leakage or potential modeling issues?
 
 \begin{options}
@@ -1309,7 +1275,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{114}{Q186; One correct option}
+\qhead{111}{Q186; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q1_006-036.png}
 
 \begin{options}
@@ -1321,7 +1287,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{115}{Q188; One correct option}
+\qhead{112}{Q188; One correct option}
 \noindent Choose the options with respect to the given statements:
 
 \noindent \textbf{Statement1 :} To apply various sklearn methods from in series on a column we should use Pipeline. \textbf{Statement2 :} To apply various sklearn methods on various columns in parallel we should use ColumnTransformer.
@@ -1335,7 +1301,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{116}{Q194; One or more correct options}
+\qhead{113}{Q194; One or more correct options}
 \blockimg{445.0pt}{n_2023Sep_q1_012-085.png}
 
 \begin{options}
@@ -1349,7 +1315,7 @@
 \srcans{B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{117}{Q199; Numerical answer}
+\qhead{114}{Q199; Numerical answer}
 \blockimg{445.0pt}{n_2023Sep_q1_017-122.png}
 
 \srcans{8}
@@ -1357,7 +1323,7 @@
 \newpage
 \examheading{2023 Sept03 ET (AN)}
 \begin{qblock}
-\qhead{118}{Q249; One correct option}
+\qhead{115}{Q249; One correct option}
 \blockimg{445.0pt}{n_2023May_an_004-004.png}
 
 \begin{options}
@@ -1369,19 +1335,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{119}{Q250; One correct option}
-\blockimg{445.0pt}{n_2023May_an_005-014.png}
-
-\begin{options}
-  \item{} The pipeline combines multiple models for better model performance.
-  \item{} The pipeline allows for simultaneous training of the scaler and classifier.
-  \item{} The pipeline simplifies the code by encapsulating preprocessing and modeling steps.
-  \item{} The pipeline ensures that only linear SVM can be used for this classification task.
-\end{options}
-\srcans{C}
-\end{qblock}
-\begin{qblock}
-\qhead{120}{Q253; One correct option}
+\qhead{116}{Q253; One correct option}
 \blockimg{445.0pt}{n_2023May_an_007-035.png}
 
 \begin{options}
@@ -1393,7 +1347,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{121}{Q255; One or more correct options}
+\qhead{117}{Q255; One or more correct options}
 \blockimg{445.0pt}{n_2023May_an_008-047.png}
 
 \begin{options}
@@ -1405,7 +1359,7 @@
 \srcans{A, D}
 \end{qblock}
 \begin{qblock}
-\qhead{122}{Q258; One correct option}
+\qhead{118}{Q258; One correct option}
 \blockimg{445.0pt}{n_2023May_an_010-070.png}
 
 \begin{options}
@@ -1417,7 +1371,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{123}{Q259; One correct option}
+\qhead{119}{Q259; One correct option}
 \blockimg{445.0pt}{n_2023May_an_011-080.png}
 
 \begin{options}
@@ -1431,7 +1385,7 @@
 \newpage
 \examheading{2023 Sept03 ET (FN)}
 \begin{qblock}
-\qhead{124}{Q236; Numerical answer}
+\qhead{120}{Q236; Numerical answer}
 \noindent What will be the output of the following code:
 
 \centredimg{307.5pt}{n_2023May_fn_002-003.png}
@@ -1439,7 +1393,7 @@
 \srcans{-1}
 \end{qblock}
 \begin{qblock}
-\qhead{125}{Q237; Numerical answer}
+\qhead{121}{Q237; Numerical answer}
 \noindent What will be the numerical value in the output array of the following code:
 
 \blockimg{445.0pt}{n_2023May_fn_003-004.png}
@@ -1447,19 +1401,7 @@
 \srcans{3}
 \end{qblock}
 \begin{qblock}
-\qhead{126}{Q238; One correct option}
-\blockimg{445.0pt}{n_2023May_fn_004-005.png}
-
-\begin{options}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{216.8pt}{n_2023May_fn_004-008.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{246.8pt}{n_2023May_fn_004-010.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{204.0pt}{n_2023May_fn_004-012.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{238.5pt}{n_2023May_fn_004-014.png}
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{127}{Q240; One correct option}
+\qhead{122}{Q240; One correct option}
 \blockimg{445.0pt}{n_2023May_fn_005-021.png}
 
 \begin{options}
@@ -1469,35 +1411,10 @@
   \item{} (15,3)
 \end{options}
 \srcans{C}
+\notebox{Source note: the two sentences have 16 different words, so the code prints (2, 16).}
 \end{qblock}
 \begin{qblock}
-\qhead{128}{Q247; One correct option}
-\noindent Given the following code snippet that preprocesses a dataset with both continuous and categorical features using sklearn.preprocessing tools, what will be the first row of the X transformed array after preprocessing?
-
-\blockimg{424.2pt}{n_2023May_fn_010-064.png}
-
-\begin{options}
-  \item{} \inlineimg{75.8pt}{n_2023May_fn_010-067.png}
-  \item{} \inlineimg{70.5pt}{n_2023May_fn_010-069.png}
-  \item{} \inlineimg{57.8pt}{n_2023May_fn_010-071.png}
-  \item{} \inlineimg{57.8pt}{n_2023May_fn_010-073.png}
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{129}{Q248; One correct option}
-\blockimg{445.0pt}{n_2023May_fn_011-074.png}
-
-\begin{options}
-  \item{} (20640, 8)
-  \item{} (20640, 5)
-  \item{} (20640, 44)
-  \item{} (20640, 49)
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{130}{Q250; One correct option}
+\qhead{123}{Q250; One correct option}
 \blockimg{445.0pt}{n_2023May_fn_012-085.png}
 
 \begin{options}
@@ -1511,7 +1428,7 @@
 \newpage
 \examheading{2023 Aug06 Quiz-2}
 \begin{qblock}
-\qhead{131}{Q183; One correct option}
+\qhead{124}{Q183; One correct option}
 \blockimg{445.0pt}{n_2023May_q2_008-035.png}
 
 \begin{options}
@@ -1523,7 +1440,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{132}{Q194; Numerical answer}
+\qhead{125}{Q194; Numerical answer}
 \blockimg{445.0pt}{n_2023May_q2_015-128.png}
 
 \srcans{12}
@@ -1531,7 +1448,7 @@
 \newpage
 \examheading{2023 July16 Quiz-1}
 \begin{qblock}
-\qhead{133}{Q184; One or more correct options}
+\qhead{126}{Q184; One or more correct options}
 \noindent Which of the following are use cases of ColumnTransformer?
 
 \begin{options}
@@ -1543,7 +1460,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{134}{Q186; One or more correct options}
+\qhead{127}{Q186; One or more correct options}
 \noindent Which of the following options is/are correct?
 
 \begin{options}
@@ -1555,7 +1472,7 @@
 \srcans{A, B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{135}{Q188; One correct option}
+\qhead{128}{Q188; One correct option}
 \blockimg{445.0pt}{n_2023May_q1_006-041.png}
 
 \begin{options}
@@ -1567,7 +1484,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{136}{Q189; One correct option}
+\qhead{129}{Q189; One correct option}
 \blockimg{445.0pt}{n_2023May_q1_007-051.png}
 
 \begin{options}
@@ -1579,19 +1496,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{137}{Q190; One correct option}
-\blockimg{445.0pt}{n_2023May_q1_008-061.png}
-
-\begin{options}
-  \item{} (7,5)
-  \item{} (3,5)
-  \item{} (5,3)
-  \item{} (5,7)
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{138}{Q203; One or more correct options}
+\qhead{130}{Q203; One or more correct options}
 \noindent Which of the following are correct statements?
 
 \begin{options}
@@ -1605,7 +1510,7 @@
 \newpage
 \examheading{2023 Apr30 ET (AN)}
 \begin{qblock}
-\qhead{139}{Q257; One correct option}
+\qhead{131}{Q257; One correct option}
 \noindent Why is data preprocessing necessary?
 
 \begin{options}
@@ -1616,7 +1521,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{140}{Q268; One correct option}
+\qhead{132}{Q268; One correct option}
 \noindent Which of the following APIs only supports conjoining transformers and estimators in series (i.e. one after another)?
 
 \begin{options}
@@ -1628,7 +1533,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{141}{Q269; One correct option}
+\qhead{133}{Q269; One correct option}
 \noindent Consider the following ML task/steps for a regression dataset:
 
 \noindent 1. Read the data from a file (named ‘dataset.csv’). It has 7 columns. The last column is the target variable, all 6 features numerical. 2. Remove rows which have target values missing. 3. Fill the missing values in the features by KNN using 3 nearest neighbours. 4. Split the data into training and test sets. Take randomly the 70\% of rows in the training set and the rest of them into the test set. 5. Train a simple linear regression model, with intercept, on the training set. 6. Report R2 score on the test set.
@@ -1644,9 +1549,10 @@
   \item{} \inlineimg{84.0pt}{n_2023Jan_an_013-111.png}
 \end{options}
 \srcans{A}
+\notebox{Source note: test\_size=0.7 in option (A) puts 70\% of the data in the test set, not in the training set.}
 \end{qblock}
 \begin{qblock}
-\qhead{142}{Q286; One or more correct options}
+\qhead{134}{Q286; One or more correct options}
 \blockimg{445.0pt}{n_2023Jan_an_025-228.png}
 
 \begin{options}
@@ -1658,7 +1564,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{143}{Q287; One or more correct options}
+\qhead{135}{Q287; One or more correct options}
 \noindent Which of the following ways can help in feature selection?
 
 \begin{options}
@@ -1672,7 +1578,7 @@
 \newpage
 \examheading{2023 Apr30 ET (FN)}
 \begin{qblock}
-\qhead{144}{Q256; One correct option}
+\qhead{136}{Q256; One correct option}
 \noindent Why is data preprocessing necessary?
 
 \begin{options}
@@ -1683,21 +1589,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{145}{Q263; One correct option}
-\noindent What will the output for below code
-
-\blockimg{445.0pt}{n_2023Jan_fn_008-072.png}
-
-\begin{options}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{257.2pt}{n_2023Jan_fn_008-075.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{377.2pt}{n_2023Jan_fn_008-077.png}
-  \item{} \inlineimg{75.0pt}{n_2023Jan_fn_008-079.png}
-  \item{} \inlineimg{68.2pt}{n_2023Jan_fn_008-081.png}
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{146}{Q264; One correct option}
+\qhead{137}{Q264; One correct option}
 \noindent Which of the following APIs can be used to construct an ML pipeline that has numerical and categorical features both? Choose the most suitable answer.
 
 \begin{options}
@@ -1709,7 +1601,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{147}{Q265; One correct option}
+\qhead{138}{Q265; One correct option}
 \noindent Consider the following preprocessing steps:
 
 \noindent 1. Read the data from a file (named ‘dataset.csv’). It has 4 columns, with following column names ‘city’, ‘title’, ‘expert\_rating’ and ‘user\_rating’ in this order. 2. Drop rows with missing values. 3. Apply ‘CountVectorizer’ on ‘title’. 4. Apply one hot encoding to ‘city’. 5. Drop the remaining columns. 6. Fit and transform the data and print it.
@@ -1725,24 +1617,12 @@
   \item{} \inlineimg{88.5pt}{n_2023Jan_fn_010-098.png}
 \end{options}
 \srcans{A}
-\notebox{Note: the official paper prints no code for option (A); it is blank in the source paper. The official key marks (A).}
-\end{qblock}
-\begin{qblock}
-\qhead{148}{Q281; One or more correct options}
-\noindent Which of the following processes should be done if we get an imbalanced dataset? Data is imbalanced when the target class has an uneven distribution of label values.
-
-\begin{options}
-  \item{} Remove all the minority classes
-  \item{} Remove all the majority classes
-  \item{} Up-sample the minority classes
-  \item{} down-sample the majority classes
-\end{options}
-\srcans{C, D}
+\notebox{Source note: the official paper prints no code for option (A); it is blank in the source paper. The official key marks (A).}
 \end{qblock}
 \newpage
 \examheading{2023 Jan-Term Quiz-2}
 \begin{qblock}
-\qhead{149}{Q179; One correct option}
+\qhead{139}{Q179; One correct option}
 \noindent What might be the possible output of the following code:
 
 \blockimg{435.8pt}{n_2023Jan_q2_006-037.png}
@@ -1756,7 +1636,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{150}{Q180; One correct option}
+\qhead{140}{Q180; One correct option}
 \noindent Consider following code snippet:
 
 \blockimg{445.0pt}{n_2023Jan_q2_007-047.png}
@@ -1772,7 +1652,7 @@
 \newpage
 \examheading{2023 Feb26 Quiz-1}
 \begin{qblock}
-\qhead{151}{Q195; One correct option}
+\qhead{141}{Q195; One correct option}
 \noindent Which of the following APIs can be used to construct an ML pipeline for data preprocessing and modeling?
 
 \begin{options}
@@ -1784,21 +1664,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{152}{Q196; One correct option}
-\noindent Consider following data:
-
-\centredimg{252.8pt}{n_2023Jan_q1_004-013.png}
-\noindent Which one of the following APIs can be used to extract features from the above data?
-
-\begin{options}
-  \item{} DictVectorizer
-  \item{} HashingVectorizer
-  \item{} FeatureHasher
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{153}{Q197; One correct option}
+\qhead{142}{Q197; One correct option}
 \noindent Consider following data:
 
 \blockimg{445.0pt}{n_2023Jan_q1_004-018.png}
@@ -1812,7 +1678,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{154}{Q202; One correct option}
+\qhead{143}{Q202; One correct option}
 \noindent Consider the following ML task/steps for a regression dataset:
 
 \noindent 1. Read the data from a file (named ‘dataset.csv’). It has 7 columns. The last column is the target variable, the rest of them are numerical features. 2. Drop rows with missing values. 3. After removing samples with missing values split the data into training and test sets. Take about the first 80\% of rows in the training set and the rest of them into the test set. 4. Train a simple linear regression model, with intercept, on the training set. 5. Report R2 score on the test set.
@@ -1829,22 +1695,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{155}{Q206; One correct option}
-\noindent Consider following dataset:
-
-\centredimg{392.2pt}{n_2023Jan_q1_011-081.png}
-\noindent Which one of the following code snippets will correctly preprocess above data? Assume necessary imports. The data is stored in a dataframe named X.
-
-\begin{options}
-  \item{} \mbox{}\par\nopagebreak\optimg{413.2pt}{n_2023Jan_q1_012-084.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{387.0pt}{n_2023Jan_q1_012-086.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{405.0pt}{n_2023Jan_q1_013-088.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{409.5pt}{n_2023Jan_q1_013-090.png}
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{156}{Q215; One or more correct options}
+\qhead{144}{Q215; One or more correct options}
 \noindent Why is data preprocessing necessary?
 
 \begin{options}
@@ -1858,7 +1709,7 @@
 \newpage
 \examheading{2022 Dec11 ET (AN)}
 \begin{qblock}
-\qhead{157}{Q207; One correct option}
+\qhead{145}{Q207; One correct option}
 \noindent Which of the following options represents the correct output for the following block of code?
 
 \blockimg{445.0pt}{n_2022Sep_an_018-152.png}
@@ -1872,7 +1723,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{158}{Q208; One correct option}
+\qhead{146}{Q208; One correct option}
 \noindent Which of the following options represents the correct output for the following block of code?
 
 \centredimg{379.5pt}{n_2022Sep_an_019-158.png}
@@ -1888,7 +1739,7 @@
 \newpage
 \examheading{2022 Dec11 ET (FN)}
 \begin{qblock}
-\qhead{159}{Q193; One or more correct options}
+\qhead{147}{Q193; One or more correct options}
 \noindent Which of the following options represents the major difference between HashingVectorizer and CountVectorizer?
 
 \begin{options}
@@ -1900,21 +1751,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{160}{Q203; One correct option}
-\noindent Which of the following options represents the correct output for the following block of code?
-
-\blockimg{445.0pt}{n_2022Sep_fn_015-148.png}
-
-\begin{options}
-  \item{} (11, 1)
-  \item{} (1, 11)
-  \item{} (10, 1)
-  \item{} (1, 10)
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{161}{Q204; One correct option}
+\qhead{148}{Q204; One correct option}
 \noindent Which of the following options represents the correct output for the following block of code?
 
 \blockimg{445.0pt}{n_2022Sep_fn_016-154.png}
@@ -1930,7 +1767,7 @@
 \newpage
 \examheading{2022 Sep-Term Quiz-2}
 \begin{qblock}
-\qhead{162}{Q220; One correct option}
+\qhead{149}{Q220; One correct option}
 \noindent \hfil\penalty0\hfilneg \inlineimg{379.5pt}{n_2022Sep_q2_010-074.png}
 
 \begin{options}
@@ -1944,7 +1781,7 @@
 \newpage
 \examheading{2022 Oct16 Quiz-1}
 \begin{qblock}
-\qhead{163}{Q192; One correct option}
+\qhead{150}{Q192; One correct option}
 \noindent Which of the following options is likely to be the correct output of the code snippet given below?
 
 \centredimg{349.5pt}{n_2022Sep_q1_005-035.png}
@@ -1958,7 +1795,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{164}{Q196; One correct option}
+\qhead{151}{Q196; One correct option}
 \noindent Which of the following is likely to be the correct output of the code given below?
 
 \blockimg{445.0pt}{n_2022Sep_q1_008-068.png}
@@ -1972,7 +1809,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{165}{Q201; One correct option}
+\qhead{152}{Q201; One correct option}
 \noindent Which of the following is likely to be the correct output of the code given below?
 
 \centredimg{344.2pt}{n_2022Sep_q1_011-110.png}
@@ -1988,7 +1825,7 @@
 \newpage
 \examheading{2022 Aug07 ET}
 \begin{qblock}
-\qhead{166}{Q238; One correct option}
+\qhead{153}{Q238; One correct option}
 \noindent Which of the following options represent the main purpose of using the FeatureUnion?
 
 \begin{options}
@@ -2000,7 +1837,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{167}{Q241; One correct option}
+\qhead{154}{Q241; One correct option}
 \noindent What is the output of the following block of code?
 
 \centredimg{343.5pt}{n_2022May_fn_005-039.png}
@@ -2014,7 +1851,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{168}{Q242; One correct option}
+\qhead{155}{Q242; One correct option}
 \noindent What is the output of the following code snippet?
 
 \centredimg{366.0pt}{n_2022May_fn_006-049.png}
@@ -2028,7 +1865,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{169}{Q243; One correct option}
+\qhead{156}{Q243; One correct option}
 \noindent Which of the options will be the correct output for the following code snippet?
 
 \centredimg{389.2pt}{n_2022May_fn_006-055.png}
@@ -2042,7 +1879,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{170}{Q244; One correct option}
+\qhead{157}{Q244; One correct option}
 \noindent Which of the options will be the correct output for the following code snippet?
 
 \centredimg{398.2pt}{n_2022May_fn_007-065.png}
@@ -2056,7 +1893,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{171}{Q245; One correct option}
+\qhead{158}{Q245; One correct option}
 \noindent Which of the following options is correct explained variance score for the following code snippet applying PCA technique.
 
 \centredimg{282.8pt}{n_2022May_fn_008-075.png}
@@ -2072,7 +1909,7 @@
 \newpage
 \examheading{2022 July10 Quiz-2}
 \begin{qblock}
-\qhead{172}{Q189; One correct option}
+\qhead{159}{Q189; One correct option}
 \noindent Which of the following vectorizer techniques can help to convert a large collection of text documents to a matrix?
 
 \begin{options}
@@ -2084,7 +1921,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{173}{Q193; One correct option}
+\qhead{160}{Q193; One correct option}
 \blockimg{445.0pt}{n_2022May_q2_005-035.png}
 
 \begin{options}
@@ -2096,7 +1933,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{174}{Q198; One correct option}
+\qhead{161}{Q198; One correct option}
 \blockimg{445.0pt}{n_2022May_q2_008-069.png}
 
 \begin{options}
@@ -2110,7 +1947,7 @@
 \newpage
 \examheading{2022 Jun05 Quiz-1}
 \begin{qblock}
-\qhead{175}{Q203; One correct option}
+\qhead{162}{Q203; One correct option}
 \centredimg{398.2pt}{n_2022May_q1_007-060.png}
 
 \begin{options}
@@ -2122,7 +1959,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{176}{Q204; One correct option}
+\qhead{163}{Q204; One correct option}
 \blockimg{445.0pt}{n_2022May_q1_008-066.png}
 
 \begin{options}
@@ -2134,7 +1971,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{177}{Q205; One correct option}
+\qhead{164}{Q205; One correct option}
 \blockimg{442.7pt}{n_2022May_q1_008-072.png}
 
 \begin{options}
@@ -2146,7 +1983,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{178}{Q206; One correct option}
+\qhead{165}{Q206; One correct option}
 \blockimg{445.0pt}{n_2022May_q1_009-078.png}
 
 \begin{options}
@@ -2158,7 +1995,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{179}{Q213; One correct option}
+\qhead{166}{Q213; One correct option}
 \centredimg{381.0pt}{n_2022May_q1_014-126.png}
 
 \begin{options}
@@ -2172,7 +2009,7 @@
 \newpage
 \examheading{2022 Apr03 ET}
 \begin{qblock}
-\qhead{180}{Q297; One correct option}
+\qhead{167}{Q297; One correct option}
 \noindent What is the output of the following block of the code?
 
 \centredimg{385.5pt}{n_2022Jan_fn_011-096.png}
@@ -2186,7 +2023,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{181}{Q298; One correct option}
+\qhead{168}{Q298; One correct option}
 \noindent What is the output of the following block of code?
 
 \centredimg{341.2pt}{n_2022Jan_fn_012-102.png}
@@ -2202,7 +2039,7 @@
 \newpage
 \examheading{2022 Jan-Term Quiz-2}
 \begin{qblock}
-\qhead{182}{Q85; One correct option}
+\qhead{169}{Q85; One correct option}
 \noindent Which of the following numerical value should be at the place of ”?” symbol in the output? (Assume necessary imports)
 
 \blockimg{445.0pt}{n_2022Jan_q2_007-049.png}
@@ -2216,7 +2053,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{183}{Q91; One correct option}
+\qhead{170}{Q91; One correct option}
 \noindent Rahul is working on a large dataset where he needs to Convert a collection of text documents to a matrix. Which of the following vectorizer would you suggest him to use?
 
 \begin{options}
@@ -2230,7 +2067,7 @@
 \newpage
 \examheading{2022 Jan-Term Quiz-1}
 \begin{qblock}
-\qhead{184}{Q186; One correct option}
+\qhead{171}{Q186; One correct option}
 \blockimg{445.0pt}{n_2022Jan_q1_002-009.png}
 
 \begin{options}
@@ -2242,7 +2079,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{185}{Q189; One correct option}
+\qhead{172}{Q189; One correct option}
 \centredimg{381.0pt}{n_2022Jan_q1_004-035.png}
 
 \begin{options}
@@ -2254,7 +2091,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{186}{Q194; One correct option}
+\qhead{173}{Q194; One correct option}
 \blockimg{445.0pt}{n_2022Jan_q1_007-069.png}
 
 \begin{options}
@@ -2266,7 +2103,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{187}{Q198; One or more correct options}
+\qhead{174}{Q198; One or more correct options}
 \noindent Which of the following statements is/are correct?
 
 \begin{options}

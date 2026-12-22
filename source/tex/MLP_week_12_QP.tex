@@ -285,7 +285,7 @@
 \examheading{2025 Dec21 ET (AN)}
 \begin{qblock}
 \qhead{21}{Q2; One correct option}
-\noindent The function in is used to test: adfuller() statsmodels
+\noindent The adfuller() function in statsmodels is used to test:
 
 \begin{options}
   \item{} Whether a time series has seasonal patterns
@@ -386,7 +386,7 @@
 \examheading{2025 Dec21 ET (FN)}
 \begin{qblock}
 \qhead{29}{Q16; One correct option}
-\noindent If for the following code, which of the option is correct at the 5\% level? pval = 0.03
+\noindent If pval = 0.03 for the following code, which of the option is correct at the 5\% level?
 
 \centredimg{357.0pt}{n_2025Sep_fn_013-074.png}
 
@@ -425,7 +425,7 @@
 \end{qblock}
 \begin{qblock}
 \qhead{32}{Q23; One correct option}
-\noindent You are using to forecast a time series. Which of the following represents the correct statsmodels sequence of code to define an model, train it, and view the results? ARIMA
+\noindent You are using statsmodels to forecast a time series. Which of the following represents the correct sequence of code to define an ARIMA model, train it, and view the results?
 
 \begin{options}
   \item{} \mbox{}\par\nopagebreak\optimg{270.0pt}{n_2025Sep_fn_017-116.png}
@@ -454,6 +454,7 @@
 \noindent \hfil\penalty0\hfilneg \inlineimg{157.5pt}{n_2025Sep_fn_019-134.png}
 
 \srcans{0.61 to 0.65}
+\notebox{Source note: the cosine similarity of the printed vectors is 5/\ensuremath{\sqrt{70}} \ensuremath{\approx} 0.598, just below the official range.}
 \end{qblock}
 \newpage
 \examheading{2025 Aug31 ET (AN)}
@@ -713,7 +714,7 @@
 
 \begin{options}
   \item{} Plotting the sum of the squared distances of samples to their closest cluster center
-  \item{} by Changing the distance metric for\textbf{KMeans}
+  \item{} by Changing the distance metric for \textbf{KMeans}
   \item{} By initialising clustering centroids very far from each other
   \item{} All of these
 \end{options}
@@ -782,7 +783,7 @@
 \begin{options}
   \item{} It only finds spherical clusters.
   \item{} The output of the algorithms depends upon initial cluster centroids.
-  \item{} It can automatically detect most appropriate value of\emph{k}.
+  \item{} It can automatically detect most appropriate value of \emph{k}.
   \item{} None of these.
 \end{options}
 \srcans{A, B}
@@ -815,25 +816,13 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{66}{Q265; One correct option}
-\noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_fn_011-096.png}
-
-\begin{options}
-  \item{} The distance between cluster centroids
-  \item{} The number of clusters formed
-  \item{} Sum of squared distances of samples to their closest cluster center.
-  \item{} The silhouette coefficient
-\end{options}
-\srcans{C}
-\end{qblock}
-\begin{qblock}
-\qhead{67}{Q276; One or more correct options}
+\qhead{66}{Q276; One or more correct options}
 \noindent Which of the following approaches is(are) helpful to find a good value for \emph{k} in \emph{k}$-$means clustering algorithm?
 
 \begin{options}
   \item{} Plotting an Elbow curve.
   \item{} Using classifiers before making clusters.
-  \item{} Plotting Silhouette coefficient for various values of\emph{k}.
+  \item{} Plotting Silhouette coefficient for various values of \emph{k}.
   \item{} Using k-fold cross validation
 \end{options}
 \srcans{A, C}
@@ -841,7 +830,7 @@
 \newpage
 \examheading{2023 Dec24 ET (AN)}
 \begin{qblock}
-\qhead{68}{Q181; One correct option}
+\qhead{67}{Q181; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_007-046.png}
 
 \begin{options}
@@ -854,7 +843,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{69}{Q194; One or more correct options}
+\qhead{68}{Q194; One or more correct options}
 \noindent Choose the correct statements.
 
 \begin{options}
@@ -865,9 +854,10 @@
   \item{} None of these
 \end{options}
 \srcans{A, C}
+\notebox{Source note: agglomerative and divisive are types of hierarchical clustering, not K-means, so (D) is the true statement in place of (C).}
 \end{qblock}
 \begin{qblock}
-\qhead{70}{Q200; One correct option}
+\qhead{69}{Q200; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_022-213.png}
 
 \begin{options}
@@ -882,7 +872,7 @@
 \newpage
 \examheading{2023 Dec24 ET (FN)}
 \begin{qblock}
-\qhead{71}{Q184; One correct option}
+\qhead{70}{Q184; One correct option}
 \noindent Which of the following is/are Clustering Method.
 
 \begin{options}
@@ -894,7 +884,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{72}{Q185; One correct option}
+\qhead{71}{Q185; One correct option}
 \noindent You’re working with a large image and want to group similarly coloured segments in the image together. No other information is provided with the image. Which of the following techniques will you use to accomplish the task?
 
 \begin{options}
@@ -906,7 +896,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{73}{Q192; One correct option}
+\qhead{72}{Q192; One correct option}
 \noindent Which of the following code snippet can correctly plot the elbow graph for feature matrix X (k value is taken from 1 to 10)?
 
 \begin{options}
@@ -921,19 +911,7 @@
 \newpage
 \examheading{2023 Sept03 ET (AN)}
 \begin{qblock}
-\qhead{74}{Q266; One correct option}
-\noindent You’re applying the K-means clustering algorithm to a dataset with a large number of data points. You decide to use the K-means++ initialization method for better convergence and clustering quality. What is the primary advantage of using K-means ++ initialization over random initialization?
-
-\begin{options}
-  \item{} K-means++ initialization guarantees finding the global optimum of the clustering solution.
-  \item{} K-means++ initialization speeds up the convergence of the algorithm.
-  \item{} K-means++ initialization reduces the number of clusters needed for accurate results.
-  \item{} K-means++ initialization helps avoid local optima during clustering.
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{75}{Q281; One correct option}
+\qhead{73}{Q281; One correct option}
 \noindent You’re evaluating the results of a clustering algorithm and you calculate the silhouette score for the clustering solution. The obtained silhouette score is -0.15. What can you infer from this silhouette score?
 
 \begin{options}
@@ -947,7 +925,7 @@
 \newpage
 \examheading{2023 Sept03 ET (FN)}
 \begin{qblock}
-\qhead{76}{Q242; One correct option}
+\qhead{74}{Q242; One correct option}
 \noindent You’re working with a dataset of geographical locations and want to group similar locations together based on their distances. The dataset includes latitude and longitude coordinates for each location. Which linkage method would be most appropriate for this scenario?
 
 \begin{options}
@@ -959,7 +937,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{77}{Q243; One correct option}
+\qhead{75}{Q243; One correct option}
 \noindent You’re analyzing a dataset of customer transaction histories. Each transaction includes the purchase amount and timestamp. You want to identify groups of customers based on their spending behavior. Which clustering approach would be most appropriate for this scenario?
 
 \begin{options}
@@ -968,24 +946,10 @@
 \end{options}
 \srcans{A}
 \end{qblock}
-\begin{qblock}
-\qhead{78}{Q269; One correct option}
-\noindent You’re working with a dataset of customer purchase behavior, including attributes “Total Amount Spent” and “Number of Items Purchased.” You decide to use K-means clustering to segment customers into groups based on these features. The following code snippet demonstrates the K-means clustering process:
-
-\blockimg{445.0pt}{n_2023May_fn_027-206.png}
-
-\begin{options}
-  \item{} The total amount spent by each customer.
-  \item{} The cluster assignments indicating which group each customer belongs to.
-  \item{} The number of items purchased by each customer.
-  \item{} The centroid coordinates of the clusters formed.
-\end{options}
-\srcans{B}
-\end{qblock}
 \newpage
 \examheading{2023 Apr30 ET (AN)}
 \begin{qblock}
-\qhead{79}{Q280; One correct option}
+\qhead{76}{Q280; One correct option}
 \noindent Suppose that we have 10000 samples in a dataset. Suppose further we use the \emph{K} $-$ means algorithm to find clusters in the dataset. Then, the statement that K-Means algorithm always converges with zero inertia (or zero Sums Square Error) for some value of \emph{K} is
 
 \begin{options}
@@ -996,7 +960,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{80}{Q281; One correct option}
+\qhead{77}{Q281; One correct option}
 \noindent Suppose that we use k-means clustering for a dataset having 100 samples. The initial centroids for \emph{k} clusters can be initialized in multiple ways. One such as way is shown below
 
 \blockimg{445.0pt}{n_2023Jan_an_022-186.png}
@@ -1010,7 +974,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{81}{Q289; One or more correct options}
+\qhead{78}{Q289; One or more correct options}
 \noindent The code given below attempts to find the clusters in the dataset, \emph{X} using the K-means algorithm.
 
 \blockimg{445.0pt}{n_2023Jan_an_028-253.png}
@@ -1026,31 +990,19 @@
 \newpage
 \examheading{2023 Apr30 ET (FN)}
 \begin{qblock}
-\qhead{82}{Q286; One or more correct options}
+\qhead{79}{Q286; One or more correct options}
 \noindent Suppose we want to choose the best value of \emph{k} in \emph{k}$-$means clustering algorithm using Silhouette Coefficient values. Which of the following are required to compute the coefficient value? Note: Labels (cluster number) of the samples are random. There is no functional relationship between a sample and its label
 
 \begin{options}
   \item{} All the samples in the dataset
   \item{} A few randomly selected samples in the dataset
-  \item{} The number of clusters\emph{k}, such that \emph{k} $\geq$ 2
-  \item{} The number of clusters\emph{k}, such that \emph{k} $\geq$ 1
+  \item{} The number of clusters \emph{k}, such that \emph{k} $\geq$ 2
+  \item{} The number of clusters \emph{k}, such that \emph{k} $\geq$ 1
 \end{options}
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{83}{Q287; One or more correct options}
-\noindent Which of the following approach(es) is(are) helpful to find a good value for \emph{k} in \emph{k}$-$means clustering algorithm?
-
-\begin{options}
-  \item{} Plotting an Elbow curve
-  \item{} Using GridSearchCV or RandomizedSearchCV for various values of\emph{k}
-  \item{} Plotting Silhouette coefficient for various values of\emph{k}
-  \item{} Using\emph{k}-fold cross validation
-\end{options}
-\srcans{A, C}
-\end{qblock}
-\begin{qblock}
-\qhead{84}{Q290; Numerical answer}
+\qhead{80}{Q290; Numerical answer}
 \noindent The plot below shows a distribution of 200 samples with 2 features in Euclidean space. Suppose we use the K-means clustering algorithm to group these data points into individual clusters. Enter the value of \emph{K} for which the inertia (Sum Square Error) will be zero. If you conclude, there is no such value for K, then enter -1.
 
 \blockimg{418.0pt}{n_2023Jan_fn_028-278.png}
@@ -1060,7 +1012,7 @@
 \newpage
 \examheading{2022 Dec11 ET (AN)}
 \begin{qblock}
-\qhead{85}{Q191; One correct option}
+\qhead{81}{Q191; One correct option}
 \noindent Which of the following is/are Correct for K-means algorithm.
 
 \begin{options}
@@ -1072,7 +1024,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{86}{Q192; One correct option}
+\qhead{82}{Q192; One correct option}
 \noindent Hierarchical Clustering can also be called:
 
 \begin{options}
@@ -1086,7 +1038,7 @@
 \newpage
 \examheading{2022 Dec11 ET (FN)}
 \begin{qblock}
-\qhead{87}{Q191; One correct option}
+\qhead{83}{Q191; One correct option}
 \noindent Consider following statements: 1. The K-means algorithm aims to choose centroids that minimise the inertia. 2. The K-Means algorithm requires the number of clusters to be specified
 
 \noindent Choose the correct option of the following:
@@ -1102,7 +1054,7 @@
 \newpage
 \examheading{2022 Oct16 Quiz-1}
 \begin{qblock}
-\qhead{88}{Q188; One correct option}
+\qhead{84}{Q188; One correct option}
 \noindent Which of the following options represent the possible type of machine learning algorithm does the cluster plot shown in Figure 2 demonstrate?
 
 \centredimg{347.2pt}{n_2022Sep_q1_002-004.png}
@@ -1118,7 +1070,7 @@
 \newpage
 \examheading{2022 Aug07 ET}
 \begin{qblock}
-\qhead{89}{Q253; One correct option}
+\qhead{85}{Q253; One correct option}
 \noindent Consider the following code block and mark the correct output.
 
 \blockimg{445.0pt}{n_2022May_fn_013-134.png}
@@ -1132,7 +1084,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{90}{Q265; One correct option}
+\qhead{86}{Q265; One correct option}
 \noindent Consider the following code snippet. What value should we fill at the blank place, so that given code block creates graph as shown below:
 
 \centredimg{375.0pt}{n_2022May_fn_022-217.png}
@@ -1147,7 +1099,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{91}{Q268; Numerical answer}
+\qhead{87}{Q268; Numerical answer}
 \noindent Code snippet written below plots a graph for some dataset X as shown below.
 
 \centredimg{371.2pt}{n_2022May_fn_025-226.png}
@@ -1158,37 +1110,7 @@
 \newpage
 \examheading{2022 Apr03 ET}
 \begin{qblock}
-\qhead{92}{Q283; One correct option}
-\noindent Output of the following code snippet is mentioned below.
-
-\centredimg{372.0pt}{n_2022Jan_fn_002-004.png}
-\noindent Considering the above code, Which of the following do you think as correct output of Print(kmeans.predict([[6, 5]]))
-
-\begin{options}
-  \item{} 0
-  \item{} 1
-  \item{} 5
-  \item{} 10
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{93}{Q284; One correct option}
-\noindent Rahul is working on an unsupervised machine learning algorithm. He is not able to choose the optimum number of clusters(k) for his model (model is based on K-means algorithm). He tried to plot the elbow chart which is shown below. By looking at this chart, which option would you recommend Rahul as the most suitable value of number of clusters (k).
-
-\centredimg{320.2pt}{n_2022Jan_fn_003-010.png}
-
-\begin{options}
-  \item{} 4
-  \item{} 8
-  \item{} 12
-  \item{} 40
-  \item{} 44
-\end{options}
-\srcans{C}
-\end{qblock}
-\begin{qblock}
-\qhead{94}{Q311; One correct option}
+\qhead{88}{Q311; One correct option}
 \noindent Consider the following code snippet for some dataset X. Its output is a graph as shown below.
 
 \centredimg{397.5pt}{n_2022Jan_fn_021-189.png}

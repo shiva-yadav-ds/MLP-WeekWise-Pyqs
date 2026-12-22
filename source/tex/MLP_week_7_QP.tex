@@ -25,7 +25,12 @@
 \qhead{3}{Q12; Numerical answer}
 \noindent What is the output of the following code? (Round Upto one decmimal)
 
-\noindent X = [[0], [1], [2], [3]] y = [0, 0, 1, 1] from sklearn.neighbors import RadiusNeighborsRegressor neigh = RadiusNeighborsRegressor(radius=1.0) neigh.fit(X, y) print(neigh.predict([[1.5]]))
+\noindent {\ttfamily\small X = [[0], [1], [2], [3]]\\
+y = [0, 0, 1, 1]\\
+from sklearn.neighbors import RadiusNeighborsRegressor\\
+neigh = RadiusNeighborsRegressor(radius=1.0)\\
+neigh.fit(X, y)\\
+print(neigh.predict([[1.5]]))}
 
 \srcans{0.5}
 \end{qblock}
@@ -123,10 +128,10 @@
 \end{qblock}
 \begin{qblock}
 \qhead{12}{Q30; One correct option}
-\noindent Given below a list which consists of coffee order's preference by the customers in a cafe. y\_train
+\noindent Given below a y\_train list which consists of coffee order's preference by the customers in a cafe.
 
 \centredimg{241.5pt}{n_2025Sep_fn_022-150.png}
-\noindent from sklearn library has been used to convert the into numbers, so which of MultiLabelBinarizer y\_train the following option matches with the output of the following code ?
+\noindent MultiLabelBinarizer from sklearn library has been used to convert the y\_train into numbers, so which of the following option matches with the output of the following code ?
 
 \blockimg{445.0pt}{n_2025Sep_fn_022-151.png}
 
@@ -215,7 +220,19 @@
 \newpage
 \examheading{2025 Apr13 ET (FN)}
 \begin{qblock}
-\qhead{19}{Q51; One correct option}
+\qhead{19}{Q50; One correct option}
+\blockimg{445.0pt}{n_2025Jan_fn_007-060.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{152.2pt}{n_2025Jan_fn_007-062.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{156.0pt}{n_2025Jan_fn_007-064.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{149.2pt}{n_2025Jan_fn_007-067.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{82.5pt}{n_2025Jan_fn_008-069.png}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{20}{Q51; One correct option}
 \blockimg{432.7pt}{n_2025Jan_fn_008-070.png}
 
 \begin{options}
@@ -227,7 +244,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{20}{Q57; Numerical answer}
+\qhead{21}{Q57; Numerical answer}
 \blockimg{445.0pt}{n_2025Jan_fn_012-122.png}
 
 \srcans{0.659 to 0.680}
@@ -235,7 +252,7 @@
 \newpage
 \examheading{2024 Dec22 ET (AN)}
 \begin{qblock}
-\qhead{21}{Q342; One correct option}
+\qhead{22}{Q342; One correct option}
 \noindent Consider the following two statements and select the correct answer: 1. Statement 1: The multinomial Naive Bayes classifier is suitable for classification with discrete features 2. Statement 2: Two dependent features do not impact GaussianNB performance because internally it calculates the conditional probability independently for each feature.
 
 \begin{options}
@@ -247,7 +264,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{22}{Q355; One or more correct options}
+\qhead{23}{Q355; One or more correct options}
 \blockimg{422.6pt}{n_2024Sep_an_014-182.png}
 
 \begin{options}
@@ -259,7 +276,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{23}{Q358; One or more correct options}
+\qhead{24}{Q358; One or more correct options}
 \blockimg{445.0pt}{n_2024Sep_an_016-211.png}
 
 \begin{options}
@@ -271,7 +288,7 @@
 \srcans{A, C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{24}{Q365; Numerical answer}
+\qhead{25}{Q365; Numerical answer}
 \blockimg{414.1pt}{n_2024Sep_an_020-266.png}
 
 \srcans{0}
@@ -279,7 +296,7 @@
 \newpage
 \examheading{2024 Dec01 Quiz-2}
 \begin{qblock}
-\qhead{25}{Q134; One correct option}
+\qhead{26}{Q134; One correct option}
 \blockimg{445.0pt}{n_2024Sep_q2_004-038.png}
 
 \begin{options}
@@ -291,7 +308,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{26}{Q138; One correct option}
+\qhead{27}{Q138; One correct option}
 \blockimg{445.0pt}{n_2024Sep_q2_007-071.png}
 
 \begin{options}
@@ -303,7 +320,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{27}{Q148; Numerical answer}
+\qhead{28}{Q148; Numerical answer}
 \blockimg{445.0pt}{n_2024Sep_q2_012-153.png}
 
 \srcans{60}
@@ -311,7 +328,7 @@
 \newpage
 \examheading{2024 Sept01 ET (AN)}
 \begin{qblock}
-\qhead{28}{Q367; One correct option}
+\qhead{29}{Q367; One correct option}
 \noindent Consider following two statements: Statement 1: The GaussianNB classifier can incrementally learn using partial\_fit. Statement 2: GaussianNB performance suffers when features are dependent, as it assumes independence in calculating conditional probabilities.
 
 \begin{options}
@@ -323,7 +340,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{29}{Q368; One correct option}
+\qhead{30}{Q368; One correct option}
 \blockimg{445.0pt}{n_2024May_an_006-063.png}
 
 \begin{options}
@@ -335,7 +352,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{30}{Q384; One or more correct options}
+\qhead{31}{Q384; One or more correct options}
 \noindent Which of the following models are inherently multiclass models?
 
 \begin{options}
@@ -347,7 +364,7 @@
 \srcans{B, C}
 \end{qblock}
 \begin{qblock}
-\qhead{31}{Q388; One or more correct options}
+\qhead{32}{Q388; One or more correct options}
 \noindent Which of the following is true about Naive Bayes algorithm ?
 
 \begin{options}
@@ -359,7 +376,7 @@
 \srcans{B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{32}{Q389; One or more correct options}
+\qhead{33}{Q389; One or more correct options}
 \noindent Which of the following is/are correct regarding RadiusNeighborsClassifier
 
 \begin{options}
@@ -371,7 +388,7 @@
 \srcans{B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{33}{Q390; One or more correct options}
+\qhead{34}{Q390; One or more correct options}
 \blockimg{430.3pt}{n_2024May_an_016-230.png}
 
 \begin{options}
@@ -385,7 +402,7 @@
 \newpage
 \examheading{2024 Sept01 ET (FN)}
 \begin{qblock}
-\qhead{34}{Q321; One or more correct options}
+\qhead{35}{Q321; One or more correct options}
 \noindent Which of the following statements are true?
 
 \begin{options}
@@ -397,7 +414,7 @@
 \srcans{B, C}
 \end{qblock}
 \begin{qblock}
-\qhead{35}{Q326; Numerical answer}
+\qhead{36}{Q326; Numerical answer}
 \blockimg{445.0pt}{n_2024May_fn_019-204.png}
 
 \srcans{3}
@@ -405,7 +422,7 @@
 \newpage
 \examheading{2024 Aug04 Quiz-2}
 \begin{qblock}
-\qhead{36}{Q124; One correct option}
+\qhead{37}{Q124; One correct option}
 \noindent What is ‘naive’ assumption in classifiers based on Naive Bayes?
 
 \begin{options}
@@ -417,7 +434,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{37}{Q129; One correct option}
+\qhead{38}{Q129; One correct option}
 \noindent Which of the following types of classification problems is being solved when a model predicts multiple labels(greater than 2) for each instance?
 
 \begin{options}
@@ -429,19 +446,19 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{38}{Q132; One correct option}
+\qhead{39}{Q132; One correct option}
 \blockimg{445.0pt}{n_2024May_q2_006-055.png}
 
 \begin{options}
-  \item{} Trains a single\textbf{Logistic Regression} model for all labels.
-  \item{} Combines\textbf{Logistic Regression} with another model.
-  \item{} Trains a separate\textbf{Logistic Regression} model for each label.
-  \item{} Applies\textbf{Logistic Regression} in a one-vs-rest strategy for multi-class classification.
+  \item{} Trains a single \textbf{Logistic Regression} model for all labels.
+  \item{} Combines \textbf{Logistic Regression} with another model.
+  \item{} Trains a separate \textbf{Logistic Regression} model for each label.
+  \item{} Applies \textbf{Logistic Regression} in a one-vs-rest strategy for multi-class classification.
 \end{options}
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{39}{Q136; One correct option}
+\qhead{40}{Q136; One correct option}
 \blockimg{445.0pt}{n_2024May_q2_007-077.png}
 
 \begin{options}
@@ -454,7 +471,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{40}{Q138; One correct option}
+\qhead{41}{Q138; One correct option}
 \blockimg{445.0pt}{n_2024May_q2_008-089.png}
 
 \begin{options}
@@ -466,13 +483,13 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{41}{Q140; Numerical answer}
+\qhead{42}{Q140; Numerical answer}
 \blockimg{445.0pt}{n_2024May_q2_009-096.png}
 
 \srcans{2}
 \end{qblock}
 \begin{qblock}
-\qhead{42}{Q143; One or more correct options}
+\qhead{43}{Q143; One or more correct options}
 \noindent Which of the following \textbf{scikit-learn} model supports incremental learning through partial\_fit method ?
 
 \begin{options}
@@ -486,7 +503,7 @@
 \newpage
 \examheading{2024 Apr28 ET (FN)}
 \begin{qblock}
-\qhead{43}{Q252; One correct option}
+\qhead{44}{Q252; One correct option}
 \noindent Select multilabel multiclass classification problems:
 
 \begin{options}
@@ -498,7 +515,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{44}{Q258; One correct option}
+\qhead{45}{Q258; One correct option}
 \noindent Which assumption does Naive Bayes make about the features?
 
 \begin{options}
@@ -511,7 +528,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{45}{Q273; One or more correct options}
+\qhead{46}{Q273; One or more correct options}
 \noindent Which of the following statements are true?
 
 \begin{options}
@@ -523,13 +540,13 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{46}{Q281; Numerical answer}
+\qhead{47}{Q281; Numerical answer}
 \blockimg{445.0pt}{n_2024Jan_fn_023-209.png}
 
 \srcans{0.32 to 0.35}
 \end{qblock}
 \begin{qblock}
-\qhead{47}{Q282; Numerical answer}
+\qhead{48}{Q282; Numerical answer}
 \blockimg{445.0pt}{n_2024Jan_fn_024-210.png}
 
 \srcans{1}
@@ -537,7 +554,7 @@
 \newpage
 \examheading{2024 Mar24 Quiz-2}
 \begin{qblock}
-\qhead{48}{Q206; One correct option}
+\qhead{49}{Q206; One correct option}
 \blockimg{445.0pt}{n_2024Jan_q2_003-016.png}
 
 \begin{options}
@@ -549,7 +566,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{49}{Q218; One or more correct options}
+\qhead{50}{Q218; One or more correct options}
 \noindent Which of the following is/are correct regarding RadiusNeighborsClassifier
 
 \begin{options}
@@ -559,18 +576,6 @@
   \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2024Jan_q2_013-127.png}
 \end{options}
 \srcans{B, C}
-\end{qblock}
-\begin{qblock}
-\qhead{50}{Q221; One or more correct options}
-\noindent Which of the following statements are true?
-
-\begin{options}
-  \item{} KNeighborsClassifier with low values of n\_neighbors produces complex decision boundaries.
-  \item{} KNeighborsClassifier with low values of n\_neighbors produces smooth decision boundaries.
-  \item{} In KNeighborsClassifier the scale of the features(columns) can impact the decision boundaries.
-  \item{} None of these
-\end{options}
-\srcans{A, C}
 \end{qblock}
 \begin{qblock}
 \qhead{51}{Q227; Numerical answer}
@@ -648,6 +653,7 @@
   \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023Sep_fn_022-185.png}
 \end{options}
 \srcans{A, C}
+\notebox{Source note: (B) is also generally true: a very small n\_neighbors makes KNN overfit.}
 \end{qblock}
 \begin{qblock}
 \qhead{58}{Q208; Numerical answer}
@@ -664,7 +670,19 @@
 \newpage
 \examheading{2023 Dec03 Quiz-2}
 \begin{qblock}
-\qhead{60}{Q200; One correct option}
+\qhead{60}{Q194; One correct option}
+\blockimg{445.0pt}{n_2023Sep_q2_003-003.png}
+
+\begin{options}
+  \item{} 1
+  \item{} 2
+  \item{} 10
+  \item{} 500
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{61}{Q200; One correct option}
 \noindent Which method of classification needs more than \emph{n} classifiers, where \emph{n} is the number of classes?
 
 \begin{options}
@@ -676,7 +694,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{61}{Q202; One correct option}
+\qhead{62}{Q202; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q2_009-064.png}
 
 \begin{options}
@@ -688,7 +706,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{62}{Q210; One or more correct options}
+\qhead{63}{Q210; One or more correct options}
 \blockimg{445.0pt}{n_2023Sep_q2_016-131.png}
 
 \begin{options}
@@ -702,13 +720,13 @@
 \newpage
 \examheading{2023 Sept03 ET (AN)}
 \begin{qblock}
-\qhead{63}{Q272; Numerical answer}
+\qhead{64}{Q272; Numerical answer}
 \blockimg{445.0pt}{n_2023May_an_021-160.png}
 
 \srcans{2}
 \end{qblock}
 \begin{qblock}
-\qhead{64}{Q274; One or more correct options}
+\qhead{65}{Q274; One or more correct options}
 \noindent \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023May_an_022-168.png}
 
 \begin{options}
@@ -722,7 +740,7 @@
 \newpage
 \examheading{2023 Sept03 ET (FN)}
 \begin{qblock}
-\qhead{65}{Q245; One or more correct options}
+\qhead{66}{Q245; One or more correct options}
 \blockimg{422.6pt}{n_2023May_fn_008-051.png}
 
 \begin{options}
@@ -736,7 +754,7 @@
 \newpage
 \examheading{2023 Aug06 Quiz-2}
 \begin{qblock}
-\qhead{66}{Q180; One correct option}
+\qhead{67}{Q180; One correct option}
 \blockimg{445.0pt}{n_2023May_q2_006-019.png}
 
 \begin{options}
@@ -748,7 +766,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{67}{Q181; One correct option}
+\qhead{68}{Q181; One correct option}
 \noindent How does strong correlation between features given the labels impact the classification performance in Naive Bayes?
 
 \begin{options}
@@ -760,7 +778,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{68}{Q184; One correct option}
+\qhead{69}{Q184; One correct option}
 \noindent Which of the following parameters learned by the KNN(KNeighborRegressor) model while training?
 
 \begin{options}
@@ -772,7 +790,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{69}{Q186; One correct option}
+\qhead{70}{Q186; One correct option}
 \blockimg{430.3pt}{n_2023May_q2_010-060.png}
 
 \begin{options}
@@ -784,7 +802,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{70}{Q192; One or more correct options}
+\qhead{71}{Q192; One or more correct options}
 \noindent Which of the following option is true?
 
 \begin{options}
@@ -798,7 +816,7 @@
 \newpage
 \examheading{2023 Apr30 ET (AN)}
 \begin{qblock}
-\qhead{71}{Q263; One correct option}
+\qhead{72}{Q263; One correct option}
 \blockimg{417.2pt}{n_2023Jan_an_008-060.png}
 
 \begin{options}
@@ -810,7 +828,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{72}{Q267; One correct option}
+\qhead{73}{Q267; One correct option}
 \centredimg{393.8pt}{n_2023Jan_an_010-088.png}
 
 \begin{options}
@@ -822,7 +840,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{73}{Q272; One correct option}
+\qhead{74}{Q272; One correct option}
 \noindent Consider an image classification task: an image can have dogs, birds and trees. An image can have any combination of these three. The classifier is expected to report all these three for every sample. What kind of classification problem is this?
 
 \begin{options}
@@ -834,7 +852,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{74}{Q273; One correct option}
+\qhead{75}{Q273; One correct option}
 \noindent Consider following code snippets, assuming necessary imports.
 
 \centredimg{315.0pt}{n_2023Jan_an_016-129.png}
@@ -846,11 +864,12 @@
   \item{} \hfil\penalty0\hfilneg \inlineimg{420.0pt}{n_2023Jan_an_016-138.png}
 \end{options}
 \srcans{A}
+\notebox{Source note: a larger n\_neighbors gives a smoother boundary, so model2 (n\_neighbors=5) is smoother, option (B).}
 \end{qblock}
 \newpage
 \examheading{2023 Apr30 ET (FN)}
 \begin{qblock}
-\qhead{75}{Q260; One correct option}
+\qhead{76}{Q260; One correct option}
 \noindent Consider following two statements:
 
 \noindent Statement 1: The multinomial Naive Bayes classifier is suitable for classification with discrete features Statement 2: Two dependent features impact GaussianNB performance because internally it calculates the conditional probability.
@@ -864,7 +883,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{76}{Q269; One correct option}
+\qhead{77}{Q269; One correct option}
 \noindent If we need quick results during the testing phase, then which classification techniques may not be appropriate?
 
 \begin{options}
@@ -874,18 +893,6 @@
   \item{} \hfil\penalty0\hfilneg \inlineimg{226.5pt}{n_2023Jan_fn_014-134.png}
 \end{options}
 \srcans{B}
-\end{qblock}
-\begin{qblock}
-\qhead{77}{Q276; One or more correct options}
-\noindent Which of the following models are inherently multiclass models?
-
-\begin{options}
-  \item{} KNN
-  \item{} Decision trees
-  \item{} Perceptron
-  \item{} Logistic regression
-\end{options}
-\srcans{A, B}
 \end{qblock}
 \begin{qblock}
 \qhead{78}{Q278; One or more correct options}
@@ -1284,6 +1291,7 @@
   \item{} 1000
 \end{options}
 \srcans{A}
+\notebox{Source note: iter starts at 1 and increases once for each of the 10 chunks, so the last line prints 11. The number of chunks is 10.}
 \end{qblock}
 \newpage
 \examheading{2022 Jan-Term Quiz-2}

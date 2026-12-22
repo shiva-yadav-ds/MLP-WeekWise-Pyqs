@@ -18,6 +18,7 @@
 \centredimg{352.5pt}{n_2026Jan_fn_006-032.png}
 
 \srcans{24}
+\notebox{Source note: 24 counts the cross-validation fits (6 combinations \ensuremath{\times} 4 folds). With the default refit=True, the best model is trained once more.}
 \end{qblock}
 \newpage
 \examheading{2025 Dec21 ET (AN)}
@@ -145,6 +146,7 @@
   \item{} Number of samples at node N = 7. If it is split, it will result in 4 samples in the left child node and 3 samples in the right child node.
 \end{options}
 \srcans{A, D}
+\notebox{Source note: in (D) the right child would have 3 samples, fewer than min\_samples\_leaf = 4, so that split cannot happen. Only (A) fits the printed code.}
 \end{qblock}
 \newpage
 \examheading{2024 Sept01 ET (FN)}
@@ -333,19 +335,7 @@
 \newpage
 \examheading{2023 Aug06 Quiz-2}
 \begin{qblock}
-\qhead{27}{Q187; One correct option}
-\noindent Which of these may NOT help in handling overfitting in decision trees?
-
-\begin{options}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{256.5pt}{n_2023May_q2_010-071.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{288.0pt}{n_2023May_q2_011-073.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{255.8pt}{n_2023May_q2_011-075.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{198.0pt}{n_2023May_q2_011-078.png}
-\end{options}
-\srcans{D}
-\end{qblock}
-\begin{qblock}
-\qhead{28}{Q196; One correct option}
+\qhead{27}{Q196; One correct option}
 \blockimg{445.0pt}{n_2023May_q2_017-135.png}
 
 \begin{options}
@@ -357,7 +347,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{29}{Q197; One or more correct options}
+\qhead{28}{Q197; One or more correct options}
 \blockimg{445.0pt}{n_2023May_q2_018-141.png}
 
 \begin{options}
@@ -371,21 +361,7 @@
 \newpage
 \examheading{2023 Apr30 ET (AN)}
 \begin{qblock}
-\qhead{30}{Q275; One correct option}
-\noindent Consider the following code:
-
-\centredimg{369.0pt}{n_2023Jan_an_017-144.png}
-
-\begin{options}
-  \item{} dtc1
-  \item{} dtc2
-  \item{} dtc3
-  \item{} dtc4
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{31}{Q277; One correct option}
+\qhead{29}{Q277; One correct option}
 \noindent Consider the following code. How many DecisionTreeClassifier models will be trained internally?
 
 \blockimg{445.0pt}{n_2023Jan_an_019-162.png}
@@ -401,7 +377,7 @@
 \srcans{F}
 \end{qblock}
 \begin{qblock}
-\qhead{32}{Q278; One correct option}
+\qhead{30}{Q278; One correct option}
 \noindent Consider two classifiers as shown in the following block of code:
 
 \blockimg{445.0pt}{n_2023Jan_an_020-170.png}
@@ -415,7 +391,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{33}{Q279; One correct option}
+\qhead{31}{Q279; One correct option}
 \noindent Consider the following code:
 
 \centredimg{367.5pt}{n_2023Jan_an_021-176.png}
@@ -429,7 +405,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{34}{Q288; One or more correct options}
+\qhead{32}{Q288; One or more correct options}
 \noindent Consider the following block of code:
 
 \blockimg{445.0pt}{n_2023Jan_an_027-245.png}
@@ -445,51 +421,24 @@
 \newpage
 \examheading{2023 Apr30 ET (FN)}
 \begin{qblock}
-\qhead{35}{Q271; One correct option}
-\noindent The following code produces an output of 0.9125. How is the output expected to change if we increase the max\_depth value?:
+\qhead{33}{Q272; One correct option}
+\noindent Consider the following code. How many DecisionTreeClassifier models will be trained internally?
 
-\blockimg{445.0pt}{n_2023Jan_fn_016-146.png}
-
-\begin{options}
-  \item{} Output score is likely to increase.
-  \item{} Output score is likely to decrease.
-  \item{} Output score may increase or decrease.
-  \item{} Output score will remain the same.
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{36}{Q273; One correct option}
-\noindent Consider two classifiers as shown in the following block of code:
-
-\blockimg{445.0pt}{n_2023Jan_fn_017-159.png}
+\centredimg{386.2pt}{n_2023Jan_fn_016-152.png}
 
 \begin{options}
-  \item{} depth(clf1) $\geq$ depth(clf2)
-  \item{} depth(clf1) $\leq$ depth(clf2)
-  \item{} depth(clf1) = depth(clf2)
-  \item{} Insufficient Information
+  \item{} 20
+  \item{} 75
+  \item{} 8
+  \item{} 15
+  \item{} 40
 \end{options}
 \srcans{B}
-\end{qblock}
-\begin{qblock}
-\qhead{37}{Q285; One or more correct options}
-\noindent Consider the following block of code:
-
-\blockimg{445.0pt}{n_2023Jan_fn_025-250.png}
-
-\begin{options}
-  \item{} Number of samples at node N = 15. If it is split, it will result in 9 nodes in the left child and 6 nodes in the right child.
-  \item{} Number of samples at node N = 5. If it is split, it will result in 4 nodes in the left child and 2 nodes in the right child.
-  \item{} Number of samples at node N = 7. If it is split, it will result in 4 nodes in the left child and 3 nodes in the right child.
-  \item{} Number of samples at node N = 12. If it is split, it will result in 3 nodes in the left child and 9 nodes in the right child.
-\end{options}
-\srcans{A, C}
 \end{qblock}
 \newpage
 \examheading{2023 Jan-Term Quiz-2}
 \begin{qblock}
-\qhead{38}{Q187; One correct option}
+\qhead{34}{Q187; One correct option}
 \noindent Consider the following code. How many DecisionTreeClassifier models will be trained internally?
 
 \blockimg{445.0pt}{n_2023Jan_q2_011-086.png}
@@ -504,7 +453,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{39}{Q194; One or more correct options}
+\qhead{35}{Q194; One or more correct options}
 \noindent Which of the following is/are correct?
 
 \begin{options}
@@ -518,7 +467,7 @@
 \srcans{F}
 \end{qblock}
 \begin{qblock}
-\qhead{40}{Q196; One or more correct options}
+\qhead{36}{Q196; One or more correct options}
 \noindent Consider the following block of code:
 
 \blockimg{445.0pt}{n_2023Jan_q2_016-149.png}
@@ -532,7 +481,7 @@
 \srcans{C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{41}{Q197; One correct option}
+\qhead{37}{Q197; One correct option}
 \noindent Consider the following code with respect to some feature matrix X and target vector y:
 
 \blockimg{445.0pt}{n_2023Jan_q2_017-156.png}
@@ -548,7 +497,7 @@
 \newpage
 \examheading{2022 Dec11 ET (AN)}
 \begin{qblock}
-\qhead{42}{Q190; One correct option}
+\qhead{38}{Q190; One correct option}
 \noindent When a node is split further in a decision tree:
 
 \begin{options}
@@ -560,7 +509,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{43}{Q195; One or more correct options}
+\qhead{39}{Q195; One or more correct options}
 \noindent Which of the following are hyper parameters in a decision tree?
 
 \begin{options}
@@ -572,7 +521,7 @@
 \srcans{B, C}
 \end{qblock}
 \begin{qblock}
-\qhead{44}{Q210; One correct option}
+\qhead{40}{Q210; One correct option}
 \noindent Consider following statements regarding a decision tree model?
 
 \noindent 1. It is a parametric model. 2. It has a tendency to overfit if allowed to grow unconditionally. 3. It can be used for regression, classification and clustering problems. 4. It is one of the easiest machine learning models to interpret. 5. For classification problems, decision tree’s loss function is same as evaluation metric.
@@ -588,11 +537,12 @@
   \item{} 1, 2, 4
 \end{options}
 \srcans{A}
+\notebox{Source note: statement 3 includes clustering, which is not what a decision tree model is used for, and statement 4 is true. That gives 2 and 4, option (D).}
 \end{qblock}
 \newpage
 \examheading{2022 Dec11 ET (FN)}
 \begin{qblock}
-\qhead{45}{Q189; One correct option}
+\qhead{41}{Q189; One correct option}
 \noindent Consider following statements regarding a decision tree model:
 
 \noindent 1. It is a non-parametric model. 2. It has a tendency to underfit if allowed to grow unconditionally. 3. It can be used for regression and classification problems only, but not for clustering. 4. It is one of the most difficult machine learning models to interpret. 5. For regression problems, decision tree’s loss function and evaluation metric can be same.
@@ -612,7 +562,7 @@
 \newpage
 \examheading{2022 Sep-Term Quiz-2}
 \begin{qblock}
-\qhead{46}{Q223; One or more correct options}
+\qhead{42}{Q223; One or more correct options}
 \blockimg{445.0pt}{n_2022Sep_q2_012-090.png}
 
 \begin{options}
@@ -624,7 +574,7 @@
 \srcans{A, B}
 \end{qblock}
 \begin{qblock}
-\qhead{47}{Q224; One or more correct options}
+\qhead{43}{Q224; One or more correct options}
 \noindent Which of the following are correct statements regarding cost complexity pruning?
 
 \begin{options}
@@ -636,7 +586,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{48}{Q232; Numerical answer}
+\qhead{44}{Q232; Numerical answer}
 \blockimg{445.0pt}{n_2022Sep_q2_018-148.png}
 
 \srcans{4}
@@ -644,7 +594,7 @@
 \newpage
 \examheading{2022 Aug07 ET}
 \begin{qblock}
-\qhead{49}{Q263; One correct option}
+\qhead{45}{Q263; One correct option}
 \noindent For the following block of code, we get the output as 0.9875. How would the output change if we decrease max depth value ?:
 
 \blockimg{445.0pt}{n_2022May_fn_020-205.png}
@@ -658,7 +608,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{50}{Q264; One correct option}
+\qhead{46}{Q264; One correct option}
 \noindent Consider the following block of code and mark the correct option.
 
 \blockimg{445.0pt}{n_2022May_fn_021-211.png}
@@ -672,7 +622,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{51}{Q267; Numerical answer}
+\qhead{47}{Q267; Numerical answer}
 \noindent In the given block of code, the Iris dataset having shape (150,4) has been loaded for model training. What do you think will be the output of the code given below?
 
 \blockimg{445.0pt}{n_2022May_fn_024-225.png}
@@ -682,7 +632,7 @@
 \newpage
 \examheading{2022 Apr03 ET}
 \begin{qblock}
-\qhead{52}{Q290; One correct option}
+\qhead{48}{Q290; One correct option}
 \noindent In the following code, for what value of max\_depth, nodes are expanded until all leaves are pure or until all leaves contain less than min\_samples\_split samples?:
 
 \blockimg{445.0pt}{n_2022Jan_fn_006-051.png}
@@ -697,7 +647,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{53}{Q291; One correct option}
+\qhead{49}{Q291; One correct option}
 \noindent We are working on an extremely large dataset. Which of the following options is more likely to reduce the difference between train and test error?
 
 \blockimg{444.3pt}{n_2022Jan_fn_007-058.png}
@@ -710,7 +660,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{54}{Q309; One correct option}
+\qhead{50}{Q309; One correct option}
 \noindent What can you say about the following code?:
 
 \blockimg{445.0pt}{n_2022Jan_fn_020-177.png}
@@ -723,7 +673,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{55}{Q313; One correct option}
+\qhead{51}{Q313; One correct option}
 \noindent Consider the following code:
 
 \blockimg{445.0pt}{n_2022Jan_fn_023-201.png}
@@ -738,7 +688,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{56}{Q316; One or more correct options}
+\qhead{52}{Q316; One or more correct options}
 \noindent Select the correct options with respect to the following code:
 
 \blockimg{445.0pt}{n_2022Jan_fn_025-226.png}

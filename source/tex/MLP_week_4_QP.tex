@@ -15,14 +15,14 @@
 \end{qblock}
 \begin{qblock}
 \qhead{2}{Q22; One or more correct options}
-\noindent Consider two regularization models, Model A (Ridge) and Model B (Lasso), trained on a dataset where two input features are highly collinear ( \emph{X}1$\approx$\emph{X}2 ).
+\noindent Consider two regularization models, Model A (Ridge) and Model B (Lasso), trained on a dataset where two input features are highly collinear ( \emph{X} 1$\approx$\emph{X} 2 ).
 
 \centredimg{362.2pt}{n_2026May_an_014-117.png}
 \noindent Which of the following statements accurately describe the expected behavior of these models and their evaluation metrics under severe collinearity?
 
 \begin{options}
-  \item{} Model B (Lasso) will distribute the regression coefficients evenly across both \emph{X}1 and \emph{X}2 to balance the penalty, while Model A (Ridge) will force one of the coefficients to be exactly zero.
-  \item{} Model A (Ridge) will shrink the coefficients of \emph{X}1 and \emph{X}2 toward zero but keep them roughly equal, whereas Model B (Lasso) will unstablely select one feature to keep and drive the coefficient of the other exactly to zero.
+  \item{} Model B (Lasso) will distribute the regression coefficients evenly across both \emph{X} 1 and \emph{X} 2 to balance the penalty, while Model A (Ridge) will force one of the coefficients to be exactly zero.
+  \item{} Model A (Ridge) will shrink the coefficients of \emph{X} 1 and \emph{X} 2 toward zero but keep them roughly equal, whereas Model B (Lasso) will unstablely select one feature to keep and drive the coefficient of the other exactly to zero.
   \item{} If the target variable \emph{y} contains extreme outliers, evaluating these models using Mean Squared Error (MSE) will penalize those large errors more heavily than Mean Absolute Error (MAE).
   \item{} Minimizing the MSE loss function during the training of Model A and Model B mathematically guarantees that the sum of the residual errors ( \emph{y}$-$\emph{ŷ} ) will always equal zero.
 \end{options}
@@ -171,10 +171,10 @@
 \blockimg{445.0pt}{n_2025Sep_fn_002-006.png}
 
 \begin{options}
-  \item{} has to be kept true for polynomial features. include\_bias
-  \item{} should be used for simple Models MinMaxScalar LinearRegression
-  \item{} should be replace with model.fit\_transform model.fit
-  \item{} should be replaced with model.predict model.predict\_proba
+  \item{} include\_bias has to be kept true for polynomial features.
+  \item{} MinMaxScalar should be used for simple LinearRegression Models
+  \item{} model.fit\_transform should be replace with model.fit
+  \item{} model.predict should be replaced with model.predict\_proba
 \end{options}
 \srcans{C}
 \end{qblock}
@@ -183,11 +183,11 @@
 \noindent Select the correct statements from the following regarding GridSearchCV:
 
 \begin{options}
-  \item{} parameter of grid search returns the mean cross validated score of all best\_score the cross validation folds.
-  \item{} parameter of grid search returns the max cross validated score of all best\_score the cross validation folds.
+  \item{} best\_score parameter of grid search returns the mean cross validated score of all the cross validation folds.
+  \item{} best\_score parameter of grid search returns the max cross validated score of all the cross validation folds.
   \item{} If there are 2 parameter sets A and B with A having 3 values and B having 4 values the total parameter combinations grid search will try is 7.
   \item{} If there are 2 parameter sets A and B with A having 3 values and B having 4 values the total parameter combinations grid search will try is 12.
-  \item{} No other scoring metric other than R2 score and can be used mean\_squared\_error as the scoring metric for in case of regression problems. GridSearchCV
+  \item{} No other scoring metric other than R2 score and mean\_squared\_error can be used as the scoring metric for GridSearchCV in case of regression problems.
 \end{options}
 \srcans{A, D}
 \end{qblock}
@@ -211,10 +211,10 @@
 \noindent Which of the following is a hyper parameter?
 
 \begin{options}
-  \item{} in intercept\_ LinearRegression
-  \item{} in degree PolynomialFeatures
-  \item{} in n\_neighbors Ridge
-  \item{} in min\_samples\_split DecisionTreeClassifier
+  \item{} intercept\_ in LinearRegression
+  \item{} degree in PolynomialFeatures
+  \item{} n\_neighbors in Ridge
+  \item{} min\_samples\_split in DecisionTreeClassifier
 \end{options}
 \srcans{B, D}
 \end{qblock}
@@ -459,22 +459,10 @@
 \end{options}
 \srcans{A}
 \end{qblock}
-\begin{qblock}
-\qhead{33}{Q383; One or more correct options}
-\noindent Which of the following is a hyper parameter?
-
-\begin{options}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{204.8pt}{n_2024May_an_014-178.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{207.8pt}{n_2024May_an_014-181.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{241.5pt}{n_2024May_an_014-184.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{294.0pt}{n_2024May_an_014-187.png}
-\end{options}
-\srcans{B, C, D}
-\end{qblock}
 \newpage
 \examheading{2024 Sept01 ET (FN)}
 \begin{qblock}
-\qhead{34}{Q302; One correct option}
+\qhead{33}{Q302; One correct option}
 \blockimg{445.0pt}{n_2024May_fn_007-047.png}
 
 \begin{options}
@@ -486,7 +474,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{35}{Q304; One correct option}
+\qhead{34}{Q304; One correct option}
 \blockimg{445.0pt}{n_2024May_fn_008-059.png}
 
 \begin{options}
@@ -498,7 +486,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{36}{Q305; One correct option}
+\qhead{35}{Q305; One correct option}
 \blockimg{445.0pt}{n_2024May_fn_008-069.png}
 
 \begin{options}
@@ -512,7 +500,7 @@
 \newpage
 \examheading{2024 Aug04 Quiz-2}
 \begin{qblock}
-\qhead{37}{Q123; One correct option}
+\qhead{36}{Q123; One correct option}
 \blockimg{445.0pt}{n_2024May_q2_002-003.png}
 
 \begin{options}
@@ -524,21 +512,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{38}{Q125; One correct option}
-\blockimg{445.0pt}{n_2024May_q2_003-014.png}
-
-\begin{options}
-  \item{} cv
-  \item{} reg\_rate
-  \item{} alpha
-  \item{} tol
-  \item{} lambda
-  \item{} None of these
-\end{options}
-\srcans{C}
-\end{qblock}
-\begin{qblock}
-\qhead{39}{Q126; One correct option}
+\qhead{37}{Q126; One correct option}
 \noindent What is the effect of increasing the regularization parameter alpha in \textbf{Ridge Regression}?
 
 \begin{options}
@@ -550,19 +524,19 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{40}{Q128; One correct option}
+\qhead{38}{Q128; One correct option}
 \noindent How can we use both \textbf{Ridge} and \textbf{Lasso} Regularization in a machine learning model?
 
 \begin{options}
-  \item{} By setting\textbf{penalty} parameter to \textbf{l2}
-  \item{} By setting\textbf{penalty} parameter to \textbf{l1}
-  \item{} By setting\textbf{penalty} parameter to \textbf{elasticnet}
-  \item{} By setting\textbf{penalty} parameter to \textbf{l3}
+  \item{} By setting \textbf{penalty} parameter to \textbf{l2}
+  \item{} By setting \textbf{penalty} parameter to \textbf{l1}
+  \item{} By setting \textbf{penalty} parameter to \textbf{elasticnet}
+  \item{} By setting \textbf{penalty} parameter to \textbf{l3}
 \end{options}
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{41}{Q133; One correct option}
+\qhead{39}{Q133; One correct option}
 \noindent What is the main advantage of using \textbf{RandomizedSearchCV} over \textbf{GridSearchCV} ?
 
 \begin{options}
@@ -576,7 +550,7 @@
 \newpage
 \examheading{2024 Apr28 ET (FN)}
 \begin{qblock}
-\qhead{42}{Q270; One or more correct options}
+\qhead{40}{Q270; One or more correct options}
 \noindent What is the solution for overfitting?
 
 \begin{options}
@@ -589,7 +563,7 @@
 \srcans{B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{43}{Q274; One or more correct options}
+\qhead{41}{Q274; One or more correct options}
 \noindent Which of the following options are correct regarding regularization?
 
 \begin{options}
@@ -603,7 +577,7 @@
 \newpage
 \examheading{2024 Mar24 Quiz-2}
 \begin{qblock}
-\qhead{44}{Q209; One correct option}
+\qhead{42}{Q209; One correct option}
 \blockimg{445.0pt}{n_2024Jan_q2_005-041.png}
 
 \begin{options}
@@ -615,7 +589,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{45}{Q215; One correct option}
+\qhead{43}{Q215; One correct option}
 \blockimg{445.0pt}{n_2024Jan_q2_010-093.png}
 
 \begin{options}
@@ -629,7 +603,7 @@
 \newpage
 \examheading{2024 Feb25 Quiz-1}
 \begin{qblock}
-\qhead{46}{Q206; One correct option}
+\qhead{44}{Q206; One correct option}
 \blockimg{445.0pt}{n_2024Jan_q1_012-095.png}
 
 \begin{options}
@@ -643,7 +617,7 @@
 \newpage
 \examheading{2023 Dec24 ET (AN)}
 \begin{qblock}
-\qhead{47}{Q178; One correct option}
+\qhead{45}{Q178; One correct option}
 \noindent Consider the Ridge regression model in scikit-learn, represented by the Ridge class.
 
 \noindent Which of the following statements about Ridge regression is correct?
@@ -657,7 +631,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{48}{Q191; One or more correct options}
+\qhead{46}{Q191; One or more correct options}
 \blockimg{445.0pt}{n_2023Sep_an_016-137.png}
 
 \begin{options}
@@ -669,7 +643,7 @@
 \srcans{A, C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{49}{Q196; One correct option}
+\qhead{47}{Q196; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_019-185.png}
 
 \begin{options}
@@ -681,7 +655,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{50}{Q197; One correct option}
+\qhead{48}{Q197; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_020-191.png}
 
 \begin{options}
@@ -693,7 +667,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{51}{Q198; One correct option}
+\qhead{49}{Q198; One correct option}
 \blockimg{445.0pt}{n_2023Sep_an_021-201.png}
 
 \begin{options}
@@ -707,7 +681,7 @@
 \newpage
 \examheading{2023 Dec24 ET (FN)}
 \begin{qblock}
-\qhead{52}{Q179; One correct option}
+\qhead{50}{Q179; One correct option}
 \noindent Consider the Ridge regression model in scikit-learn, represented by the Ridge class. Which of the following statements about Ridge regression is correct?
 
 \begin{options}
@@ -719,7 +693,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{53}{Q188; One correct option}
+\qhead{51}{Q188; One correct option}
 \blockimg{445.0pt}{n_2023Sep_fn_011-085.png}
 
 \begin{options}
@@ -731,7 +705,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{54}{Q193; One correct option}
+\qhead{52}{Q193; One correct option}
 \blockimg{445.0pt}{n_2023Sep_fn_016-128.png}
 
 \begin{options}
@@ -741,11 +715,12 @@
   \item{} Adjusting the learning rate to control convergence speed.
 \end{options}
 \srcans{C}
+\notebox{Source note: alpha is the strength of the L2 penalty, so a larger alpha means stronger regularization, which is option (B).}
 \end{qblock}
 \newpage
 \examheading{2023 Dec03 Quiz-2}
 \begin{qblock}
-\qhead{55}{Q198; One correct option}
+\qhead{53}{Q198; One correct option}
 \centredimg{370.5pt}{n_2023Sep_q2_007-035.png}
 
 \begin{options}
@@ -757,7 +732,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{56}{Q205; One correct option}
+\qhead{54}{Q205; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q2_012-086.png}
 
 \begin{options}
@@ -771,7 +746,7 @@
 \newpage
 \examheading{2023 Oct29 Quiz-1}
 \begin{qblock}
-\qhead{57}{Q190; One correct option}
+\qhead{55}{Q190; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q1_009-063.png}
 
 \begin{options}
@@ -783,7 +758,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{58}{Q191; One correct option}
+\qhead{56}{Q191; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q1_009-069.png}
 
 \begin{options}
@@ -795,11 +770,11 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{59}{Q192; One correct option}
+\qhead{57}{Q192; One correct option}
 \blockimg{445.0pt}{n_2023Sep_q1_010-075.png}
 
 \begin{options}
-  \item{} Optimize the model’s complexity by automatically determining the best\emph{$\alpha$} through cross-validation.
+  \item{} Optimize the model’s complexity by automatically determining the best \emph{$\alpha$} through cross-validation.
   \item{} Reduce overfitting by incorporating 10-fold cross-validation during model selection.
   \item{} Make predictions using an ensemble of 10 different Lasso models trained on different subsets of the data.
   \item{} Maximize the number of features retained in the model, ensuring a complex model representation.
@@ -807,7 +782,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{60}{Q197; One or more correct options}
+\qhead{58}{Q197; One or more correct options}
 \blockimg{445.0pt}{n_2023Sep_q1_015-110.png}
 
 \begin{options}
@@ -819,7 +794,7 @@
 \srcans{B, C}
 \end{qblock}
 \begin{qblock}
-\qhead{61}{Q201; Numerical answer}
+\qhead{59}{Q201; Numerical answer}
 \blockimg{445.0pt}{n_2023Sep_q1_018-124.png}
 
 \srcans{36}
@@ -827,7 +802,7 @@
 \newpage
 \examheading{2023 Sept03 ET (AN)}
 \begin{qblock}
-\qhead{62}{Q252; One correct option}
+\qhead{60}{Q252; One correct option}
 \blockimg{445.0pt}{n_2023May_an_006-029.png}
 
 \begin{options}
@@ -839,7 +814,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{63}{Q257; One or more correct options}
+\qhead{61}{Q257; One or more correct options}
 \noindent Which of the following option(s) are correct regarding regularization?
 
 \begin{options}
@@ -851,7 +826,7 @@
 \srcans{C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{64}{Q261; One correct option}
+\qhead{62}{Q261; One correct option}
 \blockimg{445.0pt}{n_2023May_an_013-095.png}
 
 \begin{options}
@@ -863,7 +838,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{65}{Q262; One correct option}
+\qhead{63}{Q262; One correct option}
 \centredimg{395.2pt}{n_2023May_an_013-101.png}
 
 \begin{options}
@@ -877,7 +852,7 @@
 \newpage
 \examheading{2023 Sept03 ET (FN)}
 \begin{qblock}
-\qhead{66}{Q251; One correct option}
+\qhead{64}{Q251; One correct option}
 \centredimg{366.8pt}{n_2023May_fn_013-091.png}
 
 \begin{options}
@@ -889,23 +864,9 @@
 \srcans{B}
 \end{qblock}
 \newpage
-\examheading{2023 Aug06 Quiz-2}
-\begin{qblock}
-\qhead{67}{Q195; One correct option}
-\blockimg{445.0pt}{n_2023May_q2_016-129.png}
-
-\begin{options}
-  \item{} 12
-  \item{} 80
-  \item{} 60
-  \item{} 19
-\end{options}
-\srcans{D}
-\end{qblock}
-\newpage
 \examheading{2023 July16 Quiz-1}
 \begin{qblock}
-\qhead{68}{Q192; One correct option}
+\qhead{65}{Q192; One correct option}
 \blockimg{445.0pt}{n_2023May_q1_009-072.png}
 
 \begin{options}
@@ -917,7 +878,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{69}{Q196; One correct option}
+\qhead{66}{Q196; One correct option}
 \blockimg{445.0pt}{n_2023May_q1_013-104.png}
 
 \begin{options}
@@ -929,7 +890,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{70}{Q197; One correct option}
+\qhead{67}{Q197; One correct option}
 \blockimg{445.0pt}{n_2023May_q1_013-110.png}
 
 \begin{options}
@@ -941,7 +902,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{71}{Q198; One correct option}
+\qhead{68}{Q198; One correct option}
 \blockimg{445.0pt}{n_2023May_q1_014-116.png}
 
 \begin{options}
@@ -955,7 +916,7 @@
 \newpage
 \examheading{2023 Apr30 ET (AN)}
 \begin{qblock}
-\qhead{72}{Q262; One correct option}
+\qhead{69}{Q262; One correct option}
 \noindent Which of the following is a hyperparameter?
 
 \begin{options}
@@ -967,7 +928,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{73}{Q270; One correct option}
+\qhead{70}{Q270; One correct option}
 \blockimg{445.0pt}{n_2023Jan_an_014-112.png}
 
 \begin{options}
@@ -980,7 +941,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{74}{Q291; Numerical answer}
+\qhead{71}{Q291; Numerical answer}
 \noindent Consider the following code block:
 
 \blockimg{445.0pt}{n_2023Jan_an_029-268.png}
@@ -990,7 +951,7 @@
 \newpage
 \examheading{2023 Apr30 ET (FN)}
 \begin{qblock}
-\qhead{75}{Q259; One correct option}
+\qhead{72}{Q259; One correct option}
 \noindent Which of the following is not a hyper parameter?
 
 \begin{options}
@@ -1002,21 +963,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{76}{Q266; One correct option}
-\noindent Consider the following code block:
-
-\blockimg{445.0pt}{n_2023Jan_fn_011-099.png}
-
-\begin{options}
-  \item{} \inlineimg{56.2pt}{n_2023Jan_fn_011-101.png}
-  \item{} \inlineimg{63.8pt}{n_2023Jan_fn_011-103.png}
-  \item{} \inlineimg{49.5pt}{n_2023Jan_fn_011-106.png}
-  \item{} \inlineimg{67.5pt}{n_2023Jan_fn_011-108.png}
-\end{options}
-\srcans{C}
-\end{qblock}
-\begin{qblock}
-\qhead{77}{Q267; One correct option}
+\qhead{73}{Q267; One correct option}
 \noindent What will be the output of the following code?:
 
 \blockimg{445.0pt}{n_2023Jan_fn_012-109.png}
@@ -1029,23 +976,10 @@
 \end{options}
 \srcans{B}
 \end{qblock}
-\begin{qblock}
-\qhead{78}{Q270; One correct option}
-\noindent Following is the code to tune the degree parameter of a polynomial regression model.
-
-\begin{options}
-  \item{} \inlineimg{60.0pt}{n_2023Jan_fn_015-136.png}
-  \item{} \inlineimg{87.8pt}{n_2023Jan_fn_015-138.png}
-  \item{} \inlineimg{92.2pt}{n_2023Jan_fn_015-140.png}
-  \item{} \inlineimg{79.5pt}{n_2023Jan_fn_015-142.png}
-  \item{} \inlineimg{87.8pt}{n_2023Jan_fn_015-145.png}
-\end{options}
-\srcans{E}
-\end{qblock}
 \newpage
 \examheading{2023 Jan-Term Quiz-2}
 \begin{qblock}
-\qhead{79}{Q184; One correct option}
+\qhead{74}{Q184; One correct option}
 \noindent By using all features of a dataset accuracy score of 100\% is achieved on the training set, but accuracy score of 70\% on test set, which of the following statements is most relevant?
 
 \begin{options}
@@ -1056,7 +990,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{80}{Q191; One or more correct options}
+\qhead{75}{Q191; One or more correct options}
 \noindent Which of the following option(s) are correct regarding regularization?
 
 \begin{options}
@@ -1070,7 +1004,7 @@
 \newpage
 \examheading{2023 Feb26 Quiz-1}
 \begin{qblock}
-\qhead{81}{Q210; One correct option}
+\qhead{76}{Q210; One correct option}
 \noindent We know that applying polynomial transformation to the samples is often helpful. Assume we imported all the required modules.
 
 \centredimg{357.8pt}{n_2023Jan_q1_016-116.png}
@@ -1087,8 +1021,8 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{82}{Q211; One correct option}
-\noindent A team has built a dataset for a regression problem. It contains 1000 samples. Each sample \textbf{x} is of size 2. All the features are binary, that is, \emph{x}\emph{i} $\in$ \{0, 1\}. The team decided to use polynomial feature transformation of degree 2 as follows,
+\qhead{77}{Q211; One correct option}
+\noindent A team has built a dataset for a regression problem. It contains 1000 samples. Each sample \textbf{x} is of size 2. All the features are binary, that is, \emph{x}\textsubscript{i} $\in$ \{0, 1\}. The team decided to use polynomial feature transformation of degree 2 as follows,
 
 \blockimg{445.0pt}{n_2023Jan_q1_016-125.png}
 
@@ -1102,7 +1036,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{83}{Q212; One correct option}
+\qhead{78}{Q212; One correct option}
 \noindent Consider a regression problem with L2 regularization. Suppose we instantiate the model as shown below,
 
 \centredimg{280.5pt}{n_2023Jan_q1_017-132.png}
@@ -1119,7 +1053,7 @@
 \newpage
 \examheading{2022 Dec11 ET (AN)}
 \begin{qblock}
-\qhead{84}{Q202; One correct option}
+\qhead{79}{Q202; One correct option}
 \noindent Consider the following code snippet:
 
 \blockimg{434.2pt}{n_2022Sep_an_015-119.png}
@@ -1134,22 +1068,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{85}{Q203; One correct option}
-\noindent Which of the following is likely to be the correct output of the code given below?
-
-\blockimg{413.3pt}{n_2022Sep_an_016-125.png}
-
-\begin{options}
-  \item{} [0.95238095, 0. ]
-  \item{} [0.85,0.1,0.05]
-  \item{} [2,3,1]
-  \item{} [0.85,0]
-  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce error.
-\end{options}
-\srcans{A}
-\end{qblock}
-\begin{qblock}
-\qhead{86}{Q204; One correct option}
+\qhead{80}{Q204; One correct option}
 \noindent Which of the following is likely to be the correct output of the code given below?
 
 \blockimg{445.0pt}{n_2022Sep_an_017-132.png}
@@ -1163,7 +1082,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{87}{Q216; One or more correct options}
+\qhead{81}{Q216; One or more correct options}
 \noindent Go through the code snippet given below and answer the subquestions.
 
 \blockimg{445.0pt}{n_2022Sep_an_027-217.png}
@@ -1179,7 +1098,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{88}{Q217; One correct option}
+\qhead{82}{Q217; One correct option}
 \noindent Which of the following could be the possible output of print(results.best\_score\_)?
 
 \begin{options}
@@ -1193,7 +1112,7 @@
 \newpage
 \examheading{2022 Dec11 ET (FN)}
 \begin{qblock}
-\qhead{89}{Q187; One correct option}
+\qhead{83}{Q187; One correct option}
 \noindent Which of the following options implements largest measure of regularization, i.e. which of these models will have lowest overfitting?
 
 \begin{options}
@@ -1205,7 +1124,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{90}{Q198; One correct option}
+\qhead{84}{Q198; One correct option}
 \noindent Consider the following code snippet:
 
 \blockimg{431.9pt}{n_2022Sep_fn_012-116.png}
@@ -1219,7 +1138,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{91}{Q199; One correct option}
+\qhead{85}{Q199; One correct option}
 \noindent Which of the following is likely to be the correct output of the code given below?
 
 \centredimg{399.8pt}{n_2022Sep_fn_013-122.png}
@@ -1233,7 +1152,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{92}{Q200; One correct option}
+\qhead{86}{Q200; One correct option}
 \noindent Which of the following is likely to be the correct output of the code given below?
 
 \centredimg{366.0pt}{n_2022Sep_fn_014-128.png}
@@ -1247,7 +1166,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{93}{Q216; One or more correct options}
+\qhead{87}{Q216; One or more correct options}
 \noindent Go through the code snippet given below and answer the given subquestions.
 
 \blockimg{445.0pt}{n_2022Sep_fn_027-217.png}
@@ -1263,7 +1182,7 @@
 \srcans{B, C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{94}{Q217; One correct option}
+\qhead{88}{Q217; One correct option}
 \noindent Which of the following could be the possible output of print(results.best\_score\_)?
 
 \begin{options}
@@ -1277,7 +1196,7 @@
 \newpage
 \examheading{2022 Sep-Term Quiz-2}
 \begin{qblock}
-\qhead{95}{Q226; One or more correct options}
+\qhead{89}{Q226; One or more correct options}
 \noindent Mention which of the following statements are correct:
 
 \begin{options}
@@ -1291,7 +1210,7 @@
 \newpage
 \examheading{2022 Oct16 Quiz-1}
 \begin{qblock}
-\qhead{96}{Q195; One correct option}
+\qhead{90}{Q195; One correct option}
 \noindent Which of the following is likely to be the correct output of the code given below?
 
 \blockimg{445.0pt}{n_2022Sep_q1_007-061.png}
@@ -1306,7 +1225,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{97}{Q197; One correct option}
+\qhead{91}{Q197; One correct option}
 \noindent Consider the following code snippet:
 
 \blockimg{434.2pt}{n_2022Sep_q1_009-078.png}
@@ -1321,7 +1240,7 @@
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{98}{Q198; One correct option}
+\qhead{92}{Q198; One correct option}
 \noindent Which of the following options will be the correct output of print(clf.coef\_)?
 
 \blockimg{427.2pt}{n_2022Sep_q1_010-088.png}
@@ -1335,7 +1254,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{99}{Q203; One correct option}
+\qhead{93}{Q203; One correct option}
 \noindent Go through the code snippet given below and answer the following questions.
 
 \blockimg{445.0pt}{n_2022Sep_q1_013-129.png}
@@ -1353,7 +1272,7 @@
 \newpage
 \examheading{2022 Aug07 ET}
 \begin{qblock}
-\qhead{100}{Q249; One correct option}
+\qhead{94}{Q249; One correct option}
 \blockimg{445.0pt}{n_2022May_fn_011-106.png}
 
 \begin{options}
@@ -1365,7 +1284,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{101}{Q256; One or more correct options}
+\qhead{95}{Q256; One or more correct options}
 \noindent Which of the following options represent(s) the correct method(s) to search for the best regularization parameter for ridge regression?
 
 \begin{options}
@@ -1377,7 +1296,7 @@
 \srcans{A, C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{102}{Q258; One correct option}
+\qhead{96}{Q258; One correct option}
 \noindent What will be the output of the following code block:
 
 \centredimg{393.0pt}{n_2022May_fn_016-167.png}
@@ -1393,7 +1312,7 @@
 \newpage
 \examheading{2022 Jun05 Quiz-1}
 \begin{qblock}
-\qhead{103}{Q210; One correct option}
+\qhead{97}{Q210; One correct option}
 \blockimg{445.0pt}{n_2022May_q1_011-106.png}
 
 \begin{options}
@@ -1405,7 +1324,7 @@
 \srcans{C}
 \end{qblock}
 \begin{qblock}
-\qhead{104}{Q217; One correct option}
+\qhead{98}{Q217; One correct option}
 \blockimg{440.4pt}{n_2022May_q1_017-148.png}
 
 \begin{options}
@@ -1417,7 +1336,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{105}{Q218; One correct option}
+\qhead{99}{Q218; One correct option}
 \noindent Consider the following code snippet, and answer the given subquestions.
 
 \blockimg{445.0pt}{n_2022May_q1_018-154.png}
@@ -1432,7 +1351,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{106}{Q219; One correct option}
+\qhead{100}{Q219; One correct option}
 \centredimg{293.2pt}{n_2022May_q1_019-161.png}
 
 \begin{options}
@@ -1446,21 +1365,7 @@
 \newpage
 \examheading{2022 Apr03 ET}
 \begin{qblock}
-\qhead{107}{Q288; One correct option}
-\noindent Which of the following is likely to be the correct output of the code given below?
-
-\blockimg{445.0pt}{n_2022Jan_fn_005-039.png}
-
-\begin{options}
-  \item{} [0.85,0.1,0.05]
-  \item{} [1.05,0.35]
-  \item{} [3,2,1]
-  \item{} There are some mistakes in the 3rd /4th line of code, hence it will produce error.
-\end{options}
-\srcans{B}
-\end{qblock}
-\begin{qblock}
-\qhead{108}{Q299; One correct option}
+\qhead{101}{Q299; One correct option}
 \noindent What is the shape of the matrix ’Y’ after executing the following block of code?
 
 \centredimg{375.8pt}{n_2022Jan_fn_012-108.png}
@@ -1474,7 +1379,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{109}{Q300; One correct option}
+\qhead{102}{Q300; One correct option}
 \noindent Consider the following code snippet:
 
 \blockimg{421.1pt}{n_2022Jan_fn_013-114.png}
@@ -1489,7 +1394,7 @@
 \srcans{D}
 \end{qblock}
 \begin{qblock}
-\qhead{110}{Q319; One correct option}
+\qhead{103}{Q319; One correct option}
 \noindent Go through the code snippet given below and answer the given subquestions.
 
 \blockimg{445.0pt}{n_2022Jan_fn_027-235.png}
@@ -1504,7 +1409,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{111}{Q320; One or more correct options}
+\qhead{104}{Q320; One or more correct options}
 \noindent Which of the following options can not be the possible output of print(results.best\_score\_ )?
 
 \begin{options}
@@ -1518,7 +1423,7 @@
 \newpage
 \examheading{2022 Jan-Term Quiz-1}
 \begin{qblock}
-\qhead{112}{Q191; One correct option}
+\qhead{105}{Q191; One correct option}
 \blockimg{445.0pt}{n_2022Jan_q1_005-050.png}
 
 \begin{options}
@@ -1531,7 +1436,7 @@
 \srcans{E}
 \end{qblock}
 \begin{qblock}
-\qhead{113}{Q192; One correct option}
+\qhead{106}{Q192; One correct option}
 \blockimg{445.0pt}{n_2022Jan_q1_006-057.png}
 
 \begin{options}
@@ -1543,7 +1448,7 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{114}{Q196; One or more correct options}
+\qhead{107}{Q196; One or more correct options}
 \noindent Which of the following list of functions are used for hyper-parameter tuning in sklearn?
 
 \begin{options}
@@ -1555,7 +1460,7 @@
 \srcans{A, B}
 \end{qblock}
 \begin{qblock}
-\qhead{115}{Q197; One or more correct options}
+\qhead{108}{Q197; One or more correct options}
 \noindent Which of the following statements are true about hyper-parameter tuning?
 
 \begin{options}
@@ -1567,7 +1472,7 @@
 \srcans{C, D}
 \end{qblock}
 \begin{qblock}
-\qhead{116}{Q201; One or more correct options}
+\qhead{109}{Q201; One or more correct options}
 \blockimg{414.9pt}{n_2022Jan_q1_011-118.png}
 
 \begin{options}
@@ -1579,7 +1484,7 @@
 \srcans{A, C}
 \end{qblock}
 \begin{qblock}
-\qhead{117}{Q203; One or more correct options}
+\qhead{110}{Q203; One or more correct options}
 \noindent Consider the following code and select the correct options. Assume that all the necessary libraries are imported.
 
 \blockimg{445.0pt}{n_2022Jan_q1_012-132.png}
