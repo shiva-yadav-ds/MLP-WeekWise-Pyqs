@@ -3,7 +3,7 @@
 .qa-bar button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0 8px; font-size: 13px; font-weight: 500; background: none; border: 0; border-radius: var(--radius-control); }
 .qa-bar button:hover { background: var(--hover); }
 .qa-weeks { display: none !important; }
-.qa-bar h1 { flex: 1; min-width: 0; font-family: var(--font); font-size: 14px; font-weight: 600; letter-spacing: 0; word-spacing: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qa-bar h1 { flex: 1; min-width: 0; font-family: var(--font); font-size: 14px; font-weight: 600; line-height: 1.25; letter-spacing: 0; word-spacing: 0; }
 .qa-bar label { font-size: 13px; color: var(--text-2); }
 .qa-bar select { height: 34px; padding: 0 28px 0 10px; font-size: 13px; font-weight: 500; border: 1px solid var(--field); border-radius: var(--radius-control); cursor: pointer; appearance: none; -webkit-appearance: none; background: var(--surface) var(--arrow) no-repeat right 9px center; }
 .qa-bar select:hover { border-color: var(--text); }
@@ -79,7 +79,7 @@
 .qa-scroll { margin-top: 14px; overflow-x: auto; }
 .qa-scroll table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
 .qa-scroll :is(th, td) { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--row); }
-.qa-scroll thead th { font-size: 13px; font-weight: 500; color: var(--text-2); vertical-align: bottom; border-bottom-color: var(--border); }
+.qa-scroll thead th { font-size: 13px; font-weight: 500; color: var(--text-2); vertical-align: bottom; border-bottom-color: #aeb1b0; }
 .qa-scroll tbody th { font-weight: 500; white-space: nowrap; }
 .qa-scroll .num { text-align: right; font-variant-numeric: tabular-nums; }
 .qa-sum td { font-weight: 500; color: var(--text-2); }

@@ -51,7 +51,7 @@
     .filter select:hover:not(:disabled) { border-color: var(--ink); }
     .filter select:disabled { opacity: .55; cursor: default; }
     #view { flex: none; }
-    #topic { flex: 0 1 280px; width: 280px; }
+    #topic { flex: 0 1 460px; width: 460px; }
     [data-view="topics"] .filter { flex: 0 1 auto; }
 
     /* writing tools: a row of their own under the bar, so the page starts below them */
@@ -79,7 +79,7 @@
     .page > canvas.sheet, .page > canvas.ink { position: absolute; inset: 0; width: 100%; height: 100%; }
     .page > canvas.detail { position: absolute; }
     .page > canvas.ink { z-index: 3; pointer-events: none; mix-blend-mode: multiply; }
-    .page > .note { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ink); background: var(--error); }
+    .page > .note { position: absolute; inset: 0; z-index: 4; padding: min(25%, 160px) 16px 16px; text-align: center; color: var(--ink); background: var(--error); }
     .cover { position: absolute; z-index: 2; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
     /* fingers: an invisible edge around each cover that also starts a scratch */
     @media (pointer: coarse) { .cover { box-sizing: content-box; border: 10px solid transparent; margin: -10px; } }
@@ -92,19 +92,25 @@
     #message { position: fixed; inset: var(--head) 0 0; display: grid; place-content: start center; justify-items: center; padding: 24px 16px; font-size: 15px; background: var(--desk); }
     .card { width: min(440px, calc(100vw - 32px)); padding: 20px; color: var(--ink-2); font-weight: 400; line-height: 1.5; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; }
     .loading .card { animation: appear 0s .2s both; }      /* a week that opens at once shows no card */
+    #message[data-now] .card { animation: none; }          /* the portal showed this card already: no gap */
     @keyframes appear { from { visibility: hidden; } to { visibility: visible; } }
+    .starting .track i { width: 35%; animation: starting 1.2s ease-in-out infinite; }      /* how much there is to load is not known yet */
+    @keyframes starting { from { transform: translateX(-100%); } to { transform: translateX(290%); } }
+    @keyframes breathe { 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { .card .track i { transition: none; } .starting .track i { width: 100%; animation: breathe 2.4s ease-in-out infinite; } }
     #message:not(.loading) .card { background: var(--error); }      /* something went wrong */
     .card h1 { font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif; font-size: 17px; font-weight: 700; word-spacing: .06em; line-height: 1.4; color: var(--ink); }
     .card .track { height: 10px; margin: 12px 0 6px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
     .card .track i { display: block; height: 100%; width: 0; background: var(--done); transition: width .2s linear; }
     .card .count { font-size: 14px; font-variant-numeric: tabular-nums; }
     .card .hint { margin-top: 4px; font-size: 14px; }
-    .card .choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .card :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; font: 500 15px/1.2 "Inter", system-ui, sans-serif; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; text-decoration: none; cursor: pointer; }
-    .card :is(a, button):hover { background: var(--hover); }
-    .card .first { background: var(--selected); }
-    .card .first:hover { background: var(--selected-strong); }
-    .page > .wait { position: absolute; left: 0; right: 0; text-align: center; color: var(--ink-2); }
+    .choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .page .choices { justify-content: center; }
+    .choices :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; font: 500 15px/1.2 "Inter", system-ui, sans-serif; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; text-decoration: none; cursor: pointer; }
+    .choices :is(a, button):hover { background: var(--hover); }
+    .choices .first { background: var(--selected); }
+    .choices .first:hover { background: var(--selected-strong); }
+    .page > .wait { position: absolute; left: 0; right: 0; z-index: 4; padding: 0 12px; text-align: center; color: var(--ink-2); }
 
     #openPdf, #report { padding: 0; width: 34px; }
     #toast button { margin-left: 6px; padding: 4px 6px; font: inherit; color: inherit; background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
@@ -116,7 +122,7 @@
       :root { --row2: var(--row); }
       .filter { position: absolute; left: 0; right: 0; top: var(--bar); height: var(--row2); padding: 0 10px 8px; }
       .filter label { display: block; }
-      #topic { flex: 1 1 0; width: 0; max-width: 460px; }
+      #topic { flex: 1 1 0; width: 0; max-width: 520px; }
       .study { flex: 1 0 auto; }
       .nav { flex: none; }
     }
@@ -124,7 +130,7 @@
       :root[data-view="topics"] { --row2: var(--row); }
       [data-view="topics"] .filter { position: absolute; left: 0; right: 0; top: var(--bar); height: var(--row2); padding: 0 10px 8px; }
       [data-view="topics"] .filter label { display: block; }
-      [data-view="topics"] #topic { flex: 1 1 0; width: 0; max-width: 460px; }
+      [data-view="topics"] #topic { flex: 1 1 0; width: 0; max-width: 520px; }
       [data-view="topics"] .study { flex: 1 0 auto; }
       [data-view="topics"] .nav { flex: none; }
     }
@@ -164,6 +170,13 @@
     }
     @media (max-width: 340px) { .bar { gap: 2px; padding-inline: 3px; } .nav .btn { min-width: 34px; width: 34px; } .week { font-size: 13px; } }
     @media (max-width: 400px) { .panel > div { gap: 0; padding: 0 3px; } .panel .btn.icon { min-width: 30px; width: 32px; } .panel .swatch { width: 24px; height: 24px; } }
+    /* fingers: the same buttons, but the room around them counts too */
+    @media (pointer: coarse) {
+      .btn, .swatch { position: relative; }
+      .btn::after { content: ""; position: absolute; inset: -4px -1px; }
+      .swatch::after { content: ""; position: absolute; inset: -13px -4px; }
+      .jump input { height: 38px; }
+    }
   </style>
 </head>
 <body data-tool="move">
@@ -211,7 +224,14 @@
     </div>
   </header>
   <main id="pages" tabindex="-1"></main>
-  <div id="message" class="loading" role="status"><div class="card"><h1>Loading questions</h1><div class="track" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i></div><p class="count" aria-hidden="true"></p><p class="hint">Preparing the PDF for reading.</p></div></div>
+  <div id="message" class="loading starting" role="status"><div class="card"><h1>Loading questions</h1><div class="track" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i></div><p class="count" aria-hidden="true"></p><p class="hint">Preparing the PDF for reading.</p></div></div>
+  <script>
+    // The portal shows the same card until this page is here: take over from it
+    try {
+      var waited = parent !== window && parent.readerStarted && parent.readerStarted();
+      if (waited) { document.querySelector("#message h1").textContent = waited; document.getElementById("message").setAttribute("data-now", ""); }
+    } catch (error) { /* opened inside another site */ }
+  </script>
   <noscript><style>#message { display: none; }</style><p style="padding: 72px 20px">This reader needs JavaScript. You can download the PDF from the <a href="index.html">course page</a> instead.</p></noscript>
   <script>
     // An old browser cannot run the reader below: then say so, instead of loading for ever.
@@ -263,10 +283,10 @@
 
     const choice = (tag, text, props) => Object.assign(document.createElement(tag), { textContent: text, ...props });
     // the two ways on when loading is slow or has failed
-    const choices = url => {
+    const choices = (url, retry = () => { host?.readerWaits?.(); location.reload(); }) => {
       const row = Object.assign(document.createElement("p"), { className: "choices" });
       const again = choice("button", "Try again", { type: "button", className: "first" });
-      again.addEventListener("click", () => location.reload());
+      again.addEventListener("click", retry);
       row.append(again, choice("a", "Open PDF", { href: url, target: "_blank", rel: "noopener" }), choice("a", "Download PDF", { href: url, download: "" }));
       return row;
     };
@@ -287,7 +307,7 @@
     const wire = [];                // running and finished downloads: { got, size }
     const track = size => { const part = { got: 0, size }; wire.push(part); pages.forEach(p => p.wait?.parts.push(part)); return part; };
     const sum = (parts, key) => parts.reduce((all, part) => all + part[key], 0);
-    const pause = ms => new Promise(done => {  // cut short when the browser says it is online again
+    const pause = ms => new Promise(done => {  // cut short when the browser says it is online again, or by "Try again"
       const end = () => { clearTimeout(timer); window.removeEventListener("online", end); done(); };
       const timer = setTimeout(end, ms);
       window.addEventListener("online", end);
@@ -361,7 +381,7 @@
         } catch (error) {           // the server said no: ask again a little later
           console.error(error);
           lost = true;
-          setTimeout(() => { queue.push(piece); next(); }, 15000);
+          pause(15000).then(() => { queue.push(piece); next(); });
         }
         running--;
         next();
@@ -396,7 +416,7 @@
         : "Only the pages you open are downloaded, so it stays light on slow internet.";
       const line = message.querySelector(".hint");
       if (line.textContent !== hint) line.textContent = hint;
-      if (Date.now() - card.since > 10000 && !message.querySelector(".choices")) message.querySelector(".card").append(choices(card.url));
+      if (Date.now() - card.since > (lost ? 3000 : 10000) && !message.querySelector(".choices")) message.querySelector(".card").append(choices(card.url));
     }
     function closeCard() {
       if (!card) return;
@@ -416,9 +436,17 @@
         if (Date.now() - since < 300 || r.bottom < 0 || r.top > window.innerHeight) continue;
         const size = sum(parts, "size");
         p.wait.shown = Math.max(p.wait.shown, size ? Math.min(99, Math.floor(sum(parts, "got") / size * 100)) : 0);
-        p.wait.note ??= p.el.appendChild(Object.assign(document.createElement("p"), { className: "wait" }));
-        p.wait.note.textContent = lost ? `Page ${pages.indexOf(p) + 1}: the connection was lost. Trying again…` : size && sum(parts, "got") < size ? `Loading page ${pages.indexOf(p) + 1}… ${p.wait.shown}%` : `Drawing page ${pages.indexOf(p) + 1}…`;
-        p.wait.note.style.top = `${Math.min(r.height - 40, Math.max(20, window.innerHeight / 2 - r.top))}px`;
+        p.wait.note ??= p.el.appendChild(Object.assign(document.createElement("div"), { className: "wait" }));
+        p.wait.note.onpointerdown = e => e.stopPropagation();      // not a stroke of the pen
+        const text = lost ? `Page ${pages.indexOf(p) + 1}: the connection was lost. Trying again…` : size && sum(parts, "got") < size ? `Loading page ${pages.indexOf(p) + 1}… ${p.wait.shown}%` : `Drawing page ${pages.indexOf(p) + 1}…`;
+        if (p.wait.text !== text) {
+          p.wait.text = text;
+          const line = p.wait.note.querySelector("p") ?? p.wait.note.appendChild(document.createElement("p"));
+          line.textContent = text;
+        }
+        // once they are there, they stay until the page is: nothing disappears under a finger
+        if (lost && !p.wait.note.querySelector(".choices")) p.wait.note.append(choices($("openPdf").href, () => window.dispatchEvent(new Event("online"))));
+        p.wait.note.style.top = `${Math.max(20, Math.min(r.height - (lost ? 130 : 40), window.innerHeight / 2 - r.top))}px`;
       }
     }
     function startWait(p) {
@@ -868,7 +896,10 @@
         closeCard();
         p.finding = null;
         p.el.querySelector(".note")?.remove();
-        p.el.append(Object.assign(document.createElement("p"), { className: "note", textContent: "This page could not be loaded." }));
+        const note = Object.assign(document.createElement("div"), { className: "note" });
+        note.append(choice("p", "This page could not be loaded."), choices($("openPdf").href, () => { note.remove(); draw(p); }));
+        note.addEventListener("pointerdown", e => e.stopPropagation());      // not a stroke of the pen
+        p.el.append(note);
       }
     }
 
@@ -1057,6 +1088,7 @@
       for (const [key, value] of [["view", view], ["topic", topic]]) value ? next.searchParams.set(key, value) : next.searchParams.delete(key);
       if (saveTimer) save();
       host?.readerChanged?.(view, topic);
+      host?.readerWaits?.();
       location.replace(next);
     }
 

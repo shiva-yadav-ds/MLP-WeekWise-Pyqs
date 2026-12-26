@@ -19,7 +19,7 @@ const WEEKS_DATA = [
 ];
 const PDF_VERSION = "08a201fd8909";
 const pdfUrl = week => `${week.pdf}?v=${PDF_VERSION}`;
-const ANALYSIS_VERSION = "4";
+const ANALYSIS_VERSION = "5";
 const ANALYSIS_ICON = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M8 17v-5"/><path d="M13 17V8"/><path d="M18 17V5"/></svg>`;
 const COURSE = "MLP";
 const WEEKS_CLOSED = "mlp-weeks-closed";      // the week list beside the reader, on wide screens
@@ -139,6 +139,76 @@ function readerChanged(view, topic) {
   setAddress(weekAddress(readerWeekId), true);
 }
 
+/*
+ * Until the reader's own page is there, this card stands in its place: on slow internet it would be an empty area.
+ * If the reader never comes, the card says so and gives a way on.
+ */
+const readerWait = document.createElement("div");
+readerWait.className = "reader-wait";
+readerWait.hidden = true;
+pdfContainer?.appendChild(readerWait);
+let readerWaitTimer = null;
+let readerWaitSince = 0;
+
+// mode: "loading", "slow" (after 10 seconds) or "failed"
+function readerWaitCard(week, mode) {
+  const url = resolvePdf(week), failed = mode === "failed";
+  const hint = mode === "loading" ? "Preparing the PDF for reading."
+    : mode === "slow" ? "This is taking longer than usual. It keeps loading here, or you can open the PDF."
+    : navigator.onLine === false ? "You are offline. Connect to the internet and try again." : "The connection may have dropped. Try again, or open the original PDF.";
+  readerWait.classList.toggle("is-failed", failed);
+  readerWait.innerHTML = `
+    <div class="pdf-status" role="${failed ? "alert" : "status"}">
+      <p class="pdf-status-title">${failed ? "The questions could not be loaded" : `Loading ${weekLabel(week)} questions`}</p>
+      ${failed ? "" : `<div class="pdf-progress is-indeterminate" role="progressbar" aria-label="Loading"><span class="pdf-progress-bar"></span></div>`}
+      <p class="pdf-status-hint">${hint}</p>
+      ${mode === "loading" ? "" : `<div class="pdf-status-actions">
+        <button class="button button-primary" type="button">Try again</button>
+        <a class="button" href="${url}" target="_blank" rel="noopener">Open PDF</a>
+        <a class="button" href="${url}" download="${week.pdf.split("/").pop()}">Download PDF</a>
+      </div>`}
+    </div>`;
+}
+readerWait.addEventListener("click", event => {
+  if (!event.target.closest("button") || !readerWeekId) return;      // "Try again"
+  readerWaits();
+  openFrame(readerUrlFor(readerWeekId));
+});
+
+// The reader is on its way. It also calls this itself before it opens another view or tries again.
+function readerWaits() {
+  const week = WEEKS_DATA.find(w => w.id === readerWeekId);
+  if (!week) return;
+  clearTimeout(readerWaitTimer);
+  readerWaitCard(week, "loading");
+  readerWait.hidden = false;
+  readerWaitSince = Date.now();
+  readerWaitTimer = setTimeout(readerWaitCard, 10000, week, "slow");
+}
+
+function endReaderWait() {
+  clearTimeout(readerWaitTimer);
+  readerWait.hidden = true;
+}
+
+// The reader calls this as soon as it can show its own card. The answer is its title, if the reader was seen waiting here.
+function readerStarted() {
+  const seen = !readerWait.hidden && Date.now() - readerWaitSince > 120;
+  endReaderWait();
+  const week = seen && WEEKS_DATA.find(w => w.id === readerWeekId);
+  return week ? `Loading ${weekLabel(week)} questions` : "";
+}
+
+pdfFrame.addEventListener("load", () => {
+  if (readerWait.hidden) return;
+  let page = null;
+  try { page = pdfFrame.contentDocument; } catch { /* the browser's own error page */ }
+  if (page?.URL === "about:blank") return;
+  if (page?.getElementById("pages")) return endReaderWait();
+  clearTimeout(readerWaitTimer);
+  readerWaitCard(WEEKS_DATA.find(w => w.id === readerWeekId), "failed");
+});
+
 // The frame moves without adding steps to the browser's history, so Back goes to the last page of this site.
 function openFrame(address) {
   if (pdfFrame.contentWindow) pdfFrame.contentWindow.location.replace(address);
@@ -156,6 +226,7 @@ async function loadPdf(week) {
     pdfFrame.hidden = false;
     if (pdfFrame.dataset.src === readerUrl) return; // this week is already open
     pdfFrame.dataset.src = readerUrl;
+    readerWaits();
     openFrame(readerUrl);
     return;
   }
@@ -511,6 +582,7 @@ function returnToCenter() {
   if (pdfFrame.dataset.src) openFrame("about:blank");      // stops the reader and its downloads
   pdfFrame.removeAttribute("src");
   delete pdfFrame.dataset.src;
+  endReaderWait();
   stopPdfLoading();
   markOpen(null);
   setAddress("");
